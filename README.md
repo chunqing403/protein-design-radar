@@ -7,17 +7,11 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-11-21** (`2026-11-21T07:22:01Z`)
+Updated: **2026-11-22** (`2026-11-22T07:02:59Z`)
 
 ### Today's New Papers
 
-| # | Paper | Source | Topics |
-|---|---|---|---|
-| 1 | [EnsemblePAE: A PAE-Guided Structure-Based Model for Efficient Sampling of Protein Conformational Ensembles from AlphaFold Predictions](https://pubs.acs.org/jctcce/article/doi/10.1021/acs.jctc.6c01861/5474389/EnsemblePAE-A-PAE-Guided-Structure-Based-Model-for)<br><sub>Weitong Ren, Aoru Liu, Zhiqiang Yan et al.</sub> | Journal of Chemical Theory and Computation<br>2026-11-21 | General |
-| 2 | [PhageLysClass: Evidence-aware classification of phage lytic proteins using protein language models](https://doi.org/10.64898/2026.11.19.767946)<br><sub>Medina-Ortiz, D., Olivera-Nappa, A., Lienqueo, M. E. et al.</sub> | bioRxiv<br>2026-11-20 | Protein language models |
-| 3 | [Curated annotations locate biological concepts in protein language models from layers to neurons](https://doi.org/10.64898/2026.11.19.767884)<br><sub>Hallee, L., Gleghorn, J. P.</sub> | bioRxiv<br>2026-11-20 | Structure generation, Protein language models, Enzymes and function |
-| 4 | [LINKER-Pred: A Deep Learning Method and Web-Server for the Prediction of Disordered Flexible Linkers in Proteins.](https://pubmed.ncbi.nlm.nih.gov/43064342/)<br><sub>Meng D, Garcia Alvarez HM, Glavina J et al.</sub> | PubMed<br>2026 Nov 20 | Protein language models, Experimental validation |
-| 5 | [Augmenting the CATH database: a synthetic protein database for training biophysical-aware inverse folding models.](https://pubmed.ncbi.nlm.nih.gov/43062557/)<br><sub>Soyturk Patat A, Nalbantoglu OU, Uncu AT</sub> | PubMed<br>2026 Nov 20 | Sequence design, Protein language models, Experimental validation |
+No newly collected high-confidence papers today. The cumulative library below is still preserved.
 
 ### Paper Directory / 文献目录
 
@@ -439,7 +433,7 @@ Updated: **2026-11-21** (`2026-11-21T07:22:01Z`)
 
 ### Archive
 
-- [Daily report for 2026-11-21](outputs/daily/2026-11-21.md)
+- [Daily report for 2026-11-22](outputs/daily/2026-11-22.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->
