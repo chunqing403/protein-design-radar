@@ -1,6 +1,6 @@
-# Protein Design Paper Radar - 2026-11-22
+# Protein Design Paper Radar - 2026-11-23
 
-Generated on 2026-11-22T07:02:59Z.
+Generated on 2026-11-23T07:51:46Z.
 
 No new high-confidence papers were found today.
 

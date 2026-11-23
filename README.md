@@ -7,7 +7,7 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-11-22** (`2026-11-22T07:02:59Z`)
+Updated: **2026-11-23** (`2026-11-23T07:51:46Z`)
 
 ### Today's New Papers
 
@@ -433,7 +433,7 @@ No newly collected high-confidence papers today. The cumulative library below is
 
 ### Archive
 
-- [Daily report for 2026-11-22](outputs/daily/2026-11-22.md)
+- [Daily report for 2026-11-23](outputs/daily/2026-11-23.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->
