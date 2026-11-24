@@ -876,6 +876,12 @@
       "title": "KRstereo: Predicting β-Hydroxy Stereochemistry in Polyketides Using Protein Language Models",
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02706/5430900/KRstereo-Predicting-Hydroxy-Stereochemistry-in"
     },
+    "doi:10.1021/acs.jcim.6c02767": {
+      "first_seen": "2026-11-24",
+      "source": "Journal of Chemical Information and Modeling",
+      "title": "LICA: A Multiview Relation-Aware Equivariant Graph Neural Network with Interfacial Atomic-Pair Attention for Protein–Ligand Binding Affinity Prediction",
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02767/5475150/LICA-A-Multiview-Relation-Aware-Equivariant-Graph"
+    },
     "doi:10.1021/acs.jcim.6c02852": {
       "first_seen": "2026-11-11",
       "source": "Journal of Chemical Information and Modeling",
@@ -1595,6 +1601,12 @@
       "source": "PubMed",
       "title": "An antigen-specific protein language model guides CDR optimization for antibody design.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43013634/"
+    },
+    "doi:10.1371/journal.pcbi.1014932": {
+      "first_seen": "2026-11-24",
+      "source": "PLoS Comput Biol",
+      "title": "AlphaFold models of host-pathogen interactions elucidate the prevalence and structural modes of molecular mimicry",
+      "url": "https://dx.plos.org/10.1371/journal.pcbi.1014932"
     },
     "doi:10.34133/csbj.0220": {
       "first_seen": "2026-09-13",
@@ -2357,6 +2369,24 @@
       "source": "bioRxiv",
       "title": "PhageLysClass: Evidence-aware classification of phage lytic proteins using protein language models",
       "url": "https://doi.org/10.64898/2026.11.19.767946"
+    },
+    "doi:10.64898/2026.11.20.768033": {
+      "first_seen": "2026-11-24",
+      "source": "bioRxiv",
+      "title": "A2Holo: Dual-Stream Flow Matching of 3D Structure and a Protein Language Model for Conformational Transition Prediction",
+      "url": "https://doi.org/10.64898/2026.11.20.768033"
+    },
+    "doi:10.64898/2026.11.20.768078": {
+      "first_seen": "2026-11-24",
+      "source": "bioRxiv",
+      "title": "Predicted templates improve the prediction of antibody-antigen structures by AlphaFold 3 and Boltz-2",
+      "url": "https://doi.org/10.64898/2026.11.20.768078"
+    },
+    "doi:10.64898/2026.11.20.768091": {
+      "first_seen": "2026-11-24",
+      "source": "bioRxiv",
+      "title": "Agreement between structure prediction tools does not indicate biological plausibility in cancer fusion proteins",
+      "url": "https://doi.org/10.64898/2026.11.20.768091"
     }
   }
 }

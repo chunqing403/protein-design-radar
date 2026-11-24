@@ -7,29 +7,36 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-11-23** (`2026-11-23T07:51:46Z`)
+Updated: **2026-11-24** (`2026-11-24T10:03:48Z`)
 
 ### Today's New Papers
 
-No newly collected high-confidence papers today. The cumulative library below is still preserved.
+| # | Paper | Source | Topics |
+|---|---|---|---|
+| 1 | [Predicted templates improve the prediction of antibody-antigen structures by AlphaFold 3 and Boltz-2](https://doi.org/10.64898/2026.11.20.768078)<br><sub>Ziaee, O., Lazou, M., Joseph-McCarthy, D. et al.</sub> | bioRxiv<br>2026-11-23 | Binders and therapeutics |
+| 2 | [A2Holo: Dual-Stream Flow Matching of 3D Structure and a Protein Language Model for Conformational Transition Prediction](https://doi.org/10.64898/2026.11.20.768033)<br><sub>Kim, D., Kim, H., Sim, J. et al.</sub> | bioRxiv<br>2026-11-23 | Structure generation, Protein language models, Experimental validation |
+| 3 | [Agreement between structure prediction tools does not indicate biological plausibility in cancer fusion proteins](https://doi.org/10.64898/2026.11.20.768091)<br><sub>Mc Gettrick, C., Wheeler, G. L.</sub> | bioRxiv<br>2026-11-23 | Experimental validation |
+| 4 | [AlphaFold models of host-pathogen interactions elucidate the prevalence and structural modes of molecular mimicry](https://dx.plos.org/10.1371/journal.pcbi.1014932)<br><sub>Delora Baptista, Lidia Gomez-Lucas, Jürgen Jänes et al.</sub> | PLoS Comput Biol<br>2026-11-23 | Binders and therapeutics, Experimental validation |
+| 5 | [LICA: A Multiview Relation-Aware Equivariant Graph Neural Network with Interfacial Atomic-Pair Attention for Protein–Ligand Binding Affinity Prediction](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02767/5475150/LICA-A-Multiview-Relation-Aware-Equivariant-Graph)<br><sub>Ronghui Zhan, Xin Zeng, Xiaoling Zhang et al.</sub> | Journal of Chemical Information and Modeling<br>2026-11-23 | Binders and therapeutics |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 89 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 90 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 42 |
 | [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 112 |
-| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 66 |
+| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 69 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 19 |
-| [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 6 |
+| [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 7 |
 | [General / 综合](#paper-category-general) | 42 |
 
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (89)
+#### Structure Generation / 结构生成 (90)
 
+- [A2Holo: Dual-Stream Flow Matching of 3D Structure and a Protein Language Model for Conformational Transition Prediction](https://doi.org/10.64898/2026.11.20.768033) (bioRxiv, 2026-11-23; first seen 2026-11-24; Structure generation, Protein language models, Experimental validation)
 - [Curated annotations locate biological concepts in protein language models from layers to neurons](https://doi.org/10.64898/2026.11.19.767884) (bioRxiv, 2026-11-20; first seen 2026-11-21; Structure generation, Protein language models, Enzymes and function)
 - [Breadth over Depth: Predictor-Agnostic Consensus for Improved Antibody--Antigen Structure Prediction](https://doi.org/10.64898/2026.11.17.767212) (bioRxiv, 2026-11-19; first seen 2026-11-20; Structure generation, Binders and therapeutics)
 - [De Novo Design of Single–Crystalline Peptide Frameworks Enables Structure–Encoded Molecular Recognition](https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c18843/5472257/De-Novo-Design-of-Single-Crystalline-Peptide) (Journal of the American Chemical Society, 2026-11-18; first seen 2026-11-19; Structure generation, Binders and therapeutics)
@@ -47,7 +54,7 @@ No newly collected high-confidence papers today. The cumulative library below is
 - [All-Atom Structure Tokenizer: AtomLM-9b for Biomolecular Structure Prediction](https://doi.org/10.64898/2026.11.03.763913) (bioRxiv, 2026-11-09; first seen 2026-11-05; Structure generation)
 - [AlphaFold 3 Prediction Accuracy and Reliability across RNA Structures and Protein-RNA Interfaces](https://doi.org/10.64898/2026.11.02.763690) (bioRxiv, 2026-11-04; first seen 2026-11-05; Structure generation)
 - [CryoID2: deep learning-enhanced identification of protein and RNA from cryoEM maps](https://doi.org/10.64898/2026.11.03.764069) (bioRxiv, 2026-11-04; first seen 2026-11-05; Structure generation, Experimental validation)
-- [Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03837/5463265/Artificial-Intelligence-Aided-Design-of-Peptides) (Journal of Chemical Information and Modeling, 2026-11-03; first seen 2026-11-04; Structure generation, Enzymes and function)
+- [Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets.](https://pubmed.ncbi.nlm.nih.gov/43070950/) (PubMed, 2026 Nov 23; first seen 2026-11-04; Structure generation, Enzymes and function)
 - [Differentiable Spin-Center Diffusion Model Enables DEER-Guided Generative Pipeline of Weighted Protein Ensembles](https://doi.org/10.64898/2026.10.29.762916) (bioRxiv, 2026-11-01; first seen 2026-11-02; Structure generation, Enzymes and function, Experimental validation)
 - [IDPForge: deep learning of proteins with global and local regions of disorder](https://www.nature.com/articles/s41467-026-79191-4) (Nat Commun, 2026-10-30; first seen 2026-10-31; Structure generation, Protein language models, Experimental validation)
 - [Machine Learning Predictions of Experimental Mössbauer Properties of Fe-Containing Molecular Complexes and Protein Models](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02183/5460523/Machine-Learning-Predictions-of-Experimental-Mo) (Journal of Chemical Information and Modeling, 2026-10-29; first seen 2026-10-29; Structure generation, Experimental validation)
@@ -283,8 +290,11 @@ No newly collected high-confidence papers today. The cumulative library below is
 - [Evaluating Protein Language Model Embeddings for Viral Clade Assignment.](https://pubmed.ncbi.nlm.nih.gov/42011844/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Protein language models)
 
 <a id="paper-category-binders-and-therapeutics"></a>
-#### Binders & Therapeutics / 结合蛋白与治疗 (66)
+#### Binders & Therapeutics / 结合蛋白与治疗 (69)
 
+- [Predicted templates improve the prediction of antibody-antigen structures by AlphaFold 3 and Boltz-2](https://doi.org/10.64898/2026.11.20.768078) (bioRxiv, 2026-11-23; first seen 2026-11-24; Binders and therapeutics)
+- [AlphaFold models of host-pathogen interactions elucidate the prevalence and structural modes of molecular mimicry](https://dx.plos.org/10.1371/journal.pcbi.1014932) (PLoS Comput Biol, 2026-11-23; first seen 2026-11-24; Binders and therapeutics, Experimental validation)
+- [LICA: A Multiview Relation-Aware Equivariant Graph Neural Network with Interfacial Atomic-Pair Attention for Protein–Ligand Binding Affinity Prediction](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02767/5475150/LICA-A-Multiview-Relation-Aware-Equivariant-Graph) (Journal of Chemical Information and Modeling, 2026-11-23; first seen 2026-11-24; Binders and therapeutics)
 - [Artificial intelligence-assisted design of affinity peptide ligand for botulinum neurotoxin A](https://linkinghub.elsevier.com/retrieve/pii/S0045206826013350) (Bioorganic Chemistry, 2026-11; first seen 2026-11-20; Binders and therapeutics)
 - [De novo design of peptide-MHC binders targeting histone H3 mutations in pediatric high-grade gliomas](https://linkinghub.elsevier.com/retrieve/pii/S0959804926013699) (European Journal of Cancer, 2026-11; first seen 2026-11-20; Binders and therapeutics)
 - [Antimicrobial Peptide Design on Oral-Related Pathogens Based on Deep Learning](https://linkinghub.elsevier.com/retrieve/pii/S0020653926014425) (International Dental Journal, 2026-10; first seen 2026-11-19; Binders and therapeutics)
@@ -376,8 +386,9 @@ No newly collected high-confidence papers today. The cumulative library below is
 - [EvoSeq-ML: Advancing Data-Centric Machine Learning with Evolutionary-Informed Protein Sequence Representation and Generation](https://doi.org/10.1101/2024.10.02.616302) (biorxiv, 2026-06-27; first seen 2026-06-30; Enzymes and function)
 
 <a id="paper-category-experimental-validation"></a>
-#### Experimental Validation / 实验验证 (6)
+#### Experimental Validation / 实验验证 (7)
 
+- [Agreement between structure prediction tools does not indicate biological plausibility in cancer fusion proteins](https://doi.org/10.64898/2026.11.20.768091) (bioRxiv, 2026-11-23; first seen 2026-11-24; Experimental validation)
 - [DAQplugin: Interactive deep learning-based validation of Cryo-EM protein models in ChimeraX](https://linkinghub.elsevier.com/retrieve/pii/S0969212626003308) (Structure, 2026-11; first seen 2026-11-19; Experimental validation)
 - [Proteome-Wide Identification and Membrane Positioning of Single-Pass Membrane Proteins Using AlphaFold Models](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03090/5468171/Proteome-Wide-Identification-and-Membrane) (Journal of Chemical Information and Modeling, 2026-11-10; first seen 2026-11-11; Experimental validation)
 - ["EXPERT" A Practical and Forward-Looking Guide to Capturing Protein Expression and Purification Metadata to develop Machine Learning Models.](https://pubmed.ncbi.nlm.nih.gov/42810683/) (PubMed, 2026 Sep 29; first seen 2026-09-30; Experimental validation)
@@ -433,7 +444,7 @@ No newly collected high-confidence papers today. The cumulative library below is
 
 ### Archive
 
-- [Daily report for 2026-11-23](outputs/daily/2026-11-23.md)
+- [Daily report for 2026-11-24](outputs/daily/2026-11-24.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

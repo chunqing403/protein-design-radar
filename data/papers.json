@@ -3833,6 +3833,33 @@
       ],
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02706/5430900/KRstereo-Predicting-Hydroxy-Stereochemistry-in"
     },
+    "doi:10.1021/acs.jcim.6c02767": {
+      "abstract": "Abstract Accurate prediction of protein–ligand binding affinity is foundational in structure-based drug design, yet existing 3D graph models often mix heterogeneous chemical relations and dilute sparse interfacial signals through global pooling. We present LICA, a relation-aware equivariant graph neural network that explicitly distinguishes covalent, spatial, and interfacial contacts on a unified 3D graph. A multiview readout extracts complementary information from the ligand, the pocket, and explicit interfacial atom pairs. Trained under a leakage-controlled Tanimoto split and tested independently on CASF-2016, LICA shows that prediction errors concentrate in sparsely sampled extreme-affinity regions, exhibiting a regression-to-the-mean extrapolation bottleneck. Ablation studies demonstrate that the explicit interfacial atom-pair attention provides a meaningful geometric inductive bias rather than merely adding parameters. This bias is particularly effective for spatially directional interactions, such as cation−π contacts. Using structural annotations as a reference, we further show that the learned interface attention highly overlaps with true short-range contacts. However, case studies reveal that these attention weights serve as a qualitative map of physical interactions and should not be interpreted as a quantitative decomposition of binding free energy. Overall, explicit interface pairing improves affinity regression while yielding a chemically verifiable representation of protein–ligand interactions.",
+      "authors": [
+        "Ronghui Zhan",
+        "Xin Zeng",
+        "Xiaoling Zhang",
+        "Xingwen Zhu",
+        "Yi Li"
+      ],
+      "doi": "10.1021/acs.jcim.6c02767",
+      "first_seen": "2026-11-24",
+      "published": "2026-11-23",
+      "reasons": [
+        "graph neural network",
+        "equivariant",
+        "protein",
+        "binding",
+        "structure"
+      ],
+      "source": "Journal of Chemical Information and Modeling",
+      "source_id": "10.1021/acs.jcim.6c02767",
+      "title": "LICA: A Multiview Relation-Aware Equivariant Graph Neural Network with Interfacial Atomic-Pair Attention for Protein–Ligand Binding Affinity Prediction",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02767/5475150/LICA-A-Multiview-Relation-Aware-Equivariant-Graph"
+    },
     "doi:10.1021/acs.jcim.6c02852": {
       "abstract": "Abstract Fusarium pathogens cause substantial crop losses, motivating targeted antifungal peptide discovery. We developed FusioBERT, a 7.52-million-parameter peptide language model incorporating fixed sinusoidal positional encoding, learnable relative position bias, RMSNorm, and SwiGLU. It was pretrained on 19.18 million short sequences and 12,616 candidates mined from 232 Trichoderma genomes. The curated benchmark comprised 210 labeled peptides; evaluation used five balanced 178-sequence subsets with three-seed 5-fold cross-validation. FusioBERT achieved an MCC of 0.948 ± 0.058 and generated continuously differentiated genome-scale rankings, whereas physicochemical classifiers exhibited score saturation. Across nine external peptide tasks, FusioBERT obtained a mean MCC of 0.685, compared with 0.666 for PepBERT-large and 0.654 for ESM2. Fixed-seed residue-order shuffling reduced MCC from 0.947 to 0.874, providing preliminary evidence of sequence-order sensitivity beyond bulk composition. Among the three evaluated prioritization strategies, FusioBERT-only ranking yielded the most favorable descriptive wet-laboratory outcomes, including the strongest broad-spectrum candidates, SR1403–2 and SR1403–3. Their Hill-logistic EC50 values ranged from 1.62 to 7.07 μM; observed MIC end points were 8–32 μM. Physicochemical fusion, docking, and molecular dynamics were treated as auxiliary analyses. FusioBERT supports model-first prioritization but does not directly establish activity probabilities, candidate safety, or universal homology-independent generalization.",
       "authors": [
@@ -3947,15 +3974,15 @@
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03241/5471549/An-Integrated-Coarse-Grained-Simulation-and-Graph"
     },
     "doi:10.1021/acs.jcim.6c03837": {
-      "abstract": "Abstract Proteins are highly diverse functional polymers where the specific sequence of amino acids, selected from a standard genetically encoded alphabet of 20 (C20), determines the structure and ultimately the function of the resulting folded protein. This standard alphabet has been identified to be nonrandomly distributed in physicochemical properties crucial to both structure formation and function, often referred to as coverage theory. While machine learning models have drastically improved protein structure prediction, success of protein design models lags structure prediction, particularly for custom secondary structure motifs and amino acid alphabets. Here, we therefore bridge contemporary biological theory with recent advancements in artificial intelligence (AI) to develop and evaluate a generative AI protein design model, trained on hundreds of thousands of proteins within the RCSB PDB, for custom secondary structure motifs using reduced amino acid alphabets (RAAs). Results indicate an overall success in designing novel proteins with desired secondary structure motifs for a broad range of amino acid alphabets and complexity of designs. Interestingly, for a substantial fraction of designs, ESMFold predicts a fold close to that of the target structure despite training only on physicochemical sequence space and secondary structure information. The development of this model advances research across multiple disciplines, from general scientific AI architecture development to protein design for biotechnology, astrobiology, and early-Earth evolutionary biology.",
+      "abstract": "Proteins are highly diverse functional polymers where the specific sequence of amino acids, selected from a standard genetically encoded alphabet of 20 (C20), determines the structure and ultimately the function of the resulting folded protein. This standard alphabet has been identified to be nonrandomly distributed in physicochemical properties crucial to both structure formation and function, often referred to as coverage theory. While machine learning models have drastically improved protein structure prediction, success of protein design models lags structure prediction, particularly for custom secondary structure motifs and amino acid alphabets. Here, we therefore bridge contemporary biological theory with recent advancements in artificial intelligence (AI) to develop and evaluate a generative AI protein design model, trained on hundreds of thousands of proteins within the RCSB PDB, for custom secondary structure motifs using reduced amino acid alphabets (RAAs). Results indicate an overall success in designing novel proteins with desired secondary structure motifs for a broad range of amino acid alphabets and complexity of designs. Interestingly, for a substantial fraction of designs, ESMFold predicts a fold close to that of the target structure despite training only on physicochemical sequence space and secondary structure information. The development of this model advances research across multiple disciplines, from general scientific AI architecture development to protein design for biotechnology, astrobiology, and early-Earth evolutionary biology.",
       "authors": [
-        "Sean M. Brown",
-        "Ashley B. Cohen",
-        "Scott N. Dean"
+        "Brown SM",
+        "Cohen AB",
+        "Dean SN"
       ],
       "doi": "10.1021/acs.jcim.6c03837",
       "first_seen": "2026-11-04",
-      "published": "2026-11-03",
+      "published": "2026 Nov 23",
       "reasons": [
         "protein design",
         "structure prediction",
@@ -3964,14 +3991,14 @@
         "sequence",
         "structure"
       ],
-      "source": "Journal of Chemical Information and Modeling",
-      "source_id": "10.1021/acs.jcim.6c03837",
-      "title": "Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets",
+      "source": "PubMed",
+      "source_id": "43070950",
+      "title": "Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets.",
       "topics": [
         "Structure generation",
         "Enzymes and function"
       ],
-      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03837/5463265/Artificial-Intelligence-Aided-Design-of-Peptides"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43070950/"
     },
     "doi:10.1021/acs.jctc.6c00574": {
       "abstract": "Implicit solvent models (ISMs) promise to deliver the accuracy of explicit solvent simulations at a fraction of their computational cost. However, despite decades of development, their accuracy has remained insufficient for many critical applications, particularly for simulating protein folding and the behavior of intrinsically disordered proteins. Developing a transferable, data-driven ISM that overcomes the limitations of traditional analytical formulas remains a central challenge in computational chemistry. Here, we address this challenge by introducing a novel strategy that distills the evolutionary information learned by a protein language model, ESM3, into a computationally efficient graph neural network (GNN). We show that this GNN potential, trained on effective energies from ESM3, is robust enough to drive stable, long time-scale molecular dynamics simulations. When combined with a standard electrostatics term, our hybrid model accurately reproduces protein folding free energy landscapes and predicts the structural ensembles of intrinsically disordered proteins. This approach yields a single, unified model that can be transferred across both folded and disordered protein states, resolving a long-standing limitation of conventional ISMs. By successfully distilling evolutionary knowledge into a physical potential, our work delivers a foundational ISM poised to accelerate the development of predictive large-scale simulation tools.",
@@ -7092,6 +7119,35 @@
         "Experimental validation"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43013634/"
+    },
+    "doi:10.1371/journal.pcbi.1014932": {
+      "abstract": "Pathogens exploit host cellular machinery through protein-protein interactions (PPIs), often using molecular mimicry to hijack host cellular processes. While there have been thousands of host-pathogen PPIs determined to date, the lack of structural information for these impedes the study of the prevalence of molecular mimicry and convergent evolution of protein interaction interfaces. To address this, we benchmarked AlphaFold2 and 3 for prediction of structures of host-pathogen interactions observing that accurate models can be retrieved when ranking by modelling confidence, despite an overall low performance. We predicted structures for 6,782 pathogen-human PPIs yielding 803 models of higher confidence. Most pathogen proteins interacting with a common human protein are predicted to do so via the same interface, suggesting a high degree of convergent evolution of protein interaction interfaces. When comparing structural models from host-pathogen and host-host interactions, we observe that a majority of pathogen proteins are predicted to target existing human PPI interfaces. We categorized instances of mimicry into different modes, occurring at different frequencies: 1) via the same domain family (least common); 2) via a similar structural motif; and 3) via a similar linear peptide (most common). We selected examples of linear peptide interactions for binding assay testing, confirming 8 out of 12 predicted interfaces, including 3 viral linear peptide interactions. This validates AlphaFold’s ability to model some host-pathogen interactions and the mechanisms underlying molecular mimicry. This work showcases the value of large-scale structural modelling to study convergent evolution of host-pathogen interactions and how molecular mimicry may contribute to infection or host defense.",
+      "authors": [
+        "Delora Baptista",
+        "Lidia Gomez-Lucas",
+        "Jürgen Jänes",
+        "Nevan J. Krogan",
+        "Maria João Amorim",
+        "Ylva Ivarsson",
+        "Pedro Beltrao"
+      ],
+      "doi": "10.1371/journal.pcbi.1014932",
+      "first_seen": "2026-11-24",
+      "published": "2026-11-23",
+      "reasons": [
+        "AlphaFold",
+        "protein",
+        "peptide",
+        "binding"
+      ],
+      "source": "PLoS Comput Biol",
+      "source_id": "10.1371/journal.pcbi.1014932",
+      "title": "AlphaFold models of host-pathogen interactions elucidate the prevalence and structural modes of molecular mimicry",
+      "topics": [
+        "Binders and therapeutics",
+        "Experimental validation"
+      ],
+      "url": "https://dx.plos.org/10.1371/journal.pcbi.1014932"
     },
     "doi:10.34133/csbj.0220": {
       "abstract": "Human leukocyte antigen (HLA) molecules participate in cellular immune responses by binding to peptide fragments derived from antigens. Exploring this process is crucial to understanding the mechanisms and underlying factors that regulate the cellular immune system. Due to the extreme polymorphism of HLA, the peptides obtained from mass spectrometry of eluted ligand experiments typically correspond to multiple HLA alleles. They are thus poly-specific, providing various options for HLA assignments. This introduces notable challenges for accurate peptide-HLA assignment and interpretation. To address this limitation, we present BeitAI-pHLA, a deep learning framework for predicting peptide-HLA class I binding by integrating protein language model embeddings with an attention-based multi-instance learning mechanism. Our evaluations on benchmark and external datasets indicate that BeitAI-pHLA markedly outperforms other advanced prediction tools across multiple external validation datasets, achieving an area under the precision-recall curve of 0.967 on the multiallele dataset and maintaining robust performance under varying negative peptide proportions. Furthermore, BeitAI-pHLA demonstrates superior motif deconvolution capability, with higher motif similarity (13.6% increase in position-specific scoring matrix correlation coefficient), and achieves the best area under the precision-recall curve in immunogenic neoepitope prediction, offering improved prioritization of candidate peptides for immunogenicity evaluation. BeitAI-pHLA provides a highly accurate tool for binding prediction and deconvolution in multiallele immunopeptidomics data, offering considerable potential for biomedical research and clinical translation. The BeitAI-pHLA prediction tool is accessible at https://phla.kindstarbiotech.com/, and the source code is available at https://github.com/KindstarGlobalInstitute/BeitAI-pHLA.",
@@ -10875,6 +10931,85 @@
         "Protein language models"
       ],
       "url": "https://doi.org/10.64898/2026.11.19.767946"
+    },
+    "doi:10.64898/2026.11.20.768033": {
+      "abstract": "Modelling a ligand-bound holo conformation from a ligand-free apo conformation is essential in structure-based drug discovery. We present A2Holo, which casts apo-to-holo prediction as flow matching between two experimental structures rather than generation from noise. It transplants the dual-stream joint attention of in-context image generation to residue-aligned protein language model embeddings and structure. Without ligand conditioning or stochastic sampling, A2Holo's single deterministic trajectory reaches a median C RMSD of 0.809 [A] on the D3PM benchmark, the lowest among existing methods. Its TM-score exceeds even the best of 10 samples from every stochastic baseline on at least 144 of 150 pairs. Beyond performance, we directly measure the transplanted multimodal mechanism itself. Because sequence and structure are residue-aligned, its joint attention can be measured at residue resolution and tested for reproducibility across independently trained model variants. Within the structure stream, the attention a residue receives recovers moving residues better than the attention it emits, and this asymmetry is learned. A2Holo demonstrates a successful multimodal transplant from in-context image generation to protein conformational change, with strong deterministic apo-to-holo prediction. It also provides a quantitative account of how that mechanism organises residue-aligned sequence and structure around the residues that move.",
+      "authors": [
+        "Kim, D.",
+        "Kim, H.",
+        "Sim, J.",
+        "Kim, M.",
+        "Jang, M.",
+        "Lee, J."
+      ],
+      "doi": "10.64898/2026.11.20.768033",
+      "first_seen": "2026-11-24",
+      "published": "2026-11-23",
+      "reasons": [
+        "protein language model",
+        "flow matching",
+        "protein",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.20.768033",
+      "title": "A2Holo: Dual-Stream Flow Matching of 3D Structure and a Protein Language Model for Conformational Transition Prediction",
+      "topics": [
+        "Structure generation",
+        "Protein language models",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.20.768033"
+    },
+    "doi:10.64898/2026.11.20.768078": {
+      "abstract": "Motivation: In spite of the much improved protein structure prediction methods, the success rate remains low for antibody-antigen complexes. While this can be improved by computationally demanding massive sampling, results are still much poorer than for most other types of protein-protein interactions. In principle, improvement can be achieved by using templates that are close enough to the native structure of the complex, but these are generally not available for antibody-antigen complexes. Results: We explore the use of templates, generated by the computationally inexpensive rigid body docking program PIPER. Applied to a leakage-free antibody-antigen benchmark set, standard AlphaFold 3 with 1000 random seeds yields acceptable or better models as the top predictions for 56.2% of complexes. Adding the PIPER generated templates in the unmasked version of AlphaFold 3 either increases the success rate to 63.4%, or reaches the same 56.2% success rate in about 200 runs. The template-based approach similarly improves antibody-antigen prediction by Boltz-2. This result demonstrates that the space explored by the ML based approach can be expanded by adding templates prepared by traditional docking, compensating for the lack of evolutionary relationship and the limited availability of training data. Availability and Implementation: The ClusPro server (https://cluspro.bu.edu/login.php) containing the PIPER program is free for non-commercial applications and the program is available by request (https://www.vajdalab.org/). All other study data are included in the article and/or supporting information.",
+      "authors": [
+        "Ziaee, O.",
+        "Lazou, M.",
+        "Joseph-McCarthy, D.",
+        "Vajda, S."
+      ],
+      "doi": "10.64898/2026.11.20.768078",
+      "first_seen": "2026-11-24",
+      "published": "2026-11-23",
+      "reasons": [
+        "structure prediction",
+        "AlphaFold",
+        "protein",
+        "antibody",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.20.768078",
+      "title": "Predicted templates improve the prediction of antibody-antigen structures by AlphaFold 3 and Boltz-2",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.20.768078"
+    },
+    "doi:10.64898/2026.11.20.768091": {
+      "abstract": "While protein-folding software has made great strides in recent years, reliability is known to be poorer on novel structures and failure modes are not fully characterised. Cancer fusion proteins present a unique case of proteins absent from model training data but constructed from parents with known structures. This study tests four popular protein-folding tools on three categories of protein: control, cancer-associated, and uncharacterised fusion proteins. We assessed computational performance, accuracy, and distinct failure modes. For well-characterised proteins, all tools tested returned the correct structures in all but one case, with some tools returning an average of two distinct structural forms in the exception. For characterised cancer-associated proteins, most predictions were highly accurate; poorer predictions often still returned some consistent high-confidence domains but produced divergent results in other areas that were both variable between tools and at odds with experimental structures. For cancer fusion proteins having available parent-protein reference structures, results fell into two clear categories. Roughly half contained structures matching to the functional domains of their parent proteins at high confidence, in keeping with biological expectation for these proteins; the others contained little evidence of matching structures, independent of the tool used. Predictions for fusion proteins differed far more between tools than those for characterised proteins with a median inter-tool TM-score 0.272 versus 0.853 respectively. However, agreement between tools did not indicate a more biologically plausible prediction. For example, all tools predicted drastically different structures for fusion protein TMPRSS2-ERG, but all predictions still contained the core ERG functional domains; conversely, all tools produced highly consistent structures for DNAJB1-PRKACA, but none of the predictions contained the expected functional regions. We recommend that users of these tools use care and caution in the assessments of outputs and consider biological knowledge before blindly trusting results.",
+      "authors": [
+        "Mc Gettrick, C.",
+        "Wheeler, G. L."
+      ],
+      "doi": "10.64898/2026.11.20.768091",
+      "first_seen": "2026-11-24",
+      "published": "2026-11-23",
+      "reasons": [
+        "structure prediction",
+        "folding",
+        "protein",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.20.768091",
+      "title": "Agreement between structure prediction tools does not indicate biological plausibility in cancer fusion proteins",
+      "topics": [
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.20.768091"
     }
   }
 }
