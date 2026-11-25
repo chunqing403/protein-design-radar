@@ -261,6 +261,15 @@
       "title": "U.S. Government and Silicon Valley Giants Pour $1.8 Billion into Closing the AI Drug Discovery Data Gap",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52SXIzUHVkSDJMNFltODdNcGZjeG9yY2FRTFZJOTNZbkk1bVRRT2RwWF9kRVhfWTk1ZER5dmlPczByNWJVajVHeWFSa0tLd3BRWDV4dm5JY3p0aWhaZjVrYW4tM2RUVDNFSWljUjVHN29LZmFuZ0E?oc=5"
     },
+    "19fde34f55faf622d343b18664bb9511e89c2c86": {
+      "category": "综合资讯",
+      "first_seen": "2026-11-25",
+      "published": "2026-11-23",
+      "source": "Goodfire Research（网页）",
+      "summary": "Goodfire 与 NVIDIA、Arc Institute 合作开发 BioReason-Pro 2，以 Qwen3.5-9B 为骨干，用可解释性发现原模型过度依赖文本标注、蛋白质与文本嵌入尺度不匹配，据此移除训练输入中的 InterPro 标注、细化推理轨迹并将 ESM3 嵌入重新缩放。",
+      "title": "Goodfire 用可解释性改进 BioReason-Pro 2 生物推理模型并用湿实验验证假设",
+      "url": "https://www.goodfire.com/research/building-stronger-biological-reasoning-models"
+    },
     "1bce5fb7d2179fc5a245cdebd168d35b94e4f4c0": {
       "category": "产业动态",
       "first_seen": "2026-09-30",
@@ -611,6 +620,15 @@
       "summary": "BigHat Biosciences Closes $75M Series C Financing to Advance AI-Designed Therapeutics and Leading Agentic Data Platform for Rapid Protein Design AI Insider",
       "title": "BigHat Biosciences Closes $75M Series C Financing to Advance AI-Designed Therapeutics and Leading Agentic Data Platform for Rapid Protein Design",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYnJwLUNPY1NsWm9sdDdHTDBrNW5IUnJoT0xZa1dYOThwVnZUaEhfY25kRlRFOGRmQThOanJMSTBzR19hWWhqdEtMaWhaTDZvdkNGUkF2QzkyWEVXczJMN3U3S0s1RHlWNHVHTTl0UGNqVTVxRmlSNUpVRzBCUTVWLUJpVVZUTkJMUWJobk1vbUd3VzhpazhEeDNUNXkxRHVJbnc3ZTZpb0ktTEZmNkZxMUpLcjh6RTNoRkV6bXA2ckgxZTYwOUhVa0VhTWhodEtiZkVDRGxzWHVlSl9jeUdFTjN6Uks1Q0VhQTBKMjR0eHlHWURJTVMxUThqZFNzWkRuQTRzOHMycTRKaGxvMlE?oc=5"
+    },
+    "452d30f54678194c267f8f75467bf40165f7db79": {
+      "category": "产业动态",
+      "first_seen": "2026-11-25",
+      "published": "2026-11-24",
+      "source": "explainx.ai",
+      "summary": "GPT-6 Protein Design: 10.9% Minibinder Hits in Lab Tests explainx.ai",
+      "title": "GPT-6 Protein Design: 10.9% Minibinder Hits in Lab Tests",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdEpwZEhRSXQ2SzA3eUVEWXFKM00zT19HWGhUbm5UaXRUbXd5ZTV2STJCbjFCLWVoUHg2ZHVlaU5KcTlPdHNLdExaXy0wcEw1Z0RHTUVRTzMtb2IxVHVUalpyTnJzc3NxZHhCUjRNM2JsMExzS3Z6ZzZob0ZDb0NEQ0pEMlRRWWlyWmswaW0xbG5pNkJTanZ3bTNB?oc=5"
     },
     "4560179ca128664809437af8dd10f6b23b5fb643": {
       "category": "产业动态",
@@ -998,6 +1016,15 @@
       "summary": "Zymo Research Ranks Among Top Performers in International AI Antibody Design Challenge PR Newswire",
       "title": "Zymo Research Ranks Among Top Performers in International AI Antibody Design Challenge",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUnBRZXRySGd5dVJIaEFndFkxQXVHYV9IdUM5Nm9QZnJqRVYzazFPaDZ2QzVJRy1pM3NrdmJRTUFGcV9CWnlYS0dLelRWRlZ4bEZ3X19ZU3JPRE1MeWk5bHR3OUt0a1AwekxyaVJyRVNxMTRxWG84RmNuS3JOWUk4dzBNSkNGc0NhME9ENVRYdWJvWXYxbTZyZFRiWTFlVUlXUjhaUTlZQ0NyM2ZPb0dHZEFFcTNOS0ZCWXhXYmQtUVlsLUpwYm9MVnY4R2czaURhUjMwdTdjeDgyZw?oc=5"
+    },
+    "70125db55c9ea91354935496b753c8c9e346eb0e": {
+      "category": "产业动态",
+      "first_seen": "2026-11-25",
+      "published": "2026-11-25",
+      "source": "36Kr",
+      "summary": "GPT-6 Now Capable of De Novo Protein Design: Advanced AI-Powered Protein Engineering Breakthrough 36Kr",
+      "title": "GPT-6 Now Capable of De Novo Protein Design: Advanced AI-Powered Protein Engineering Breakthrough",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55NV9TNU5DTlkzb2MteERHNHR6TS1jTWJETWxILUxFT2E0cnpfV1JlTjJXNTlWWElfdU5uSGptMGZUSGtBcVBFUmRYdXZ5T2k2bGlv?oc=5"
     },
     "70c87c39138b25c411fdf5cce666f3ead87cc98e": {
       "category": "模型与工具",
@@ -1610,6 +1637,15 @@
       "summary": "Swiss Biotech Nerai Bioscience Develops AI-Powered High-Throughput Protein Engineering for Novel CRISPR Gene Editing Tools | Top 100 Swiss Innovations eu.36kr.com",
       "title": "Swiss Biotech Nerai Bioscience Develops AI-Powered High-Throughput Protein Engineering for Novel CRISPR Gene Editing Tools | Top 100 Swiss Innovations",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mcUVJTmlfVFpqQ3pQUXVmd2JmRFFLN2Z0c0llYTR6VVBYaktZV2VGc2tMTjRyazJGVW1iT056Um5WaVFlZ0ZTYzlza291cTA4OFpR?oc=5"
+    },
+    "b156c6de6097a24acb1e4125f159f9a8c4eb7820": {
+      "category": "产业动态",
+      "first_seen": "2026-11-25",
+      "published": "2026-11-24",
+      "source": "Blockchain News",
+      "summary": "GPT-6 Models Exhibit Protein Design Capabilities Using Reasoning and Code Blockchain News",
+      "title": "GPT-6 Models Exhibit Protein Design Capabilities Using Reasoning and Code",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mYk1xSnVTNFNwN0Z4VkliUUU5dldFYTFxMFlsb2VCUjZCbWVwcGJoQk42VkNsUDMwYWk4MEdMRkJFSy1icFZQNEEzaDlSNjJqaE1sS2dueGVHNWpBaTBuVU8xejVOUWFLUnZjRnB2RQ?oc=5"
     },
     "b2551dca4dedad3a1c936e9037df04fb72ae178c": {
       "category": "产业动态",
@@ -2368,5 +2404,5 @@
       "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.5.1"
     }
   },
-  "updated_at": "2026-11-24T10:03:51+00:00"
+  "updated_at": "2026-11-25T08:47:43+00:00"
 }

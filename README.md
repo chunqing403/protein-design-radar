@@ -7,17 +7,14 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-11-24** (`2026-11-24T10:03:48Z`)
+Updated: **2026-11-25** (`2026-11-25T08:47:40Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Predicted templates improve the prediction of antibody-antigen structures by AlphaFold 3 and Boltz-2](https://doi.org/10.64898/2026.11.20.768078)<br><sub>Ziaee, O., Lazou, M., Joseph-McCarthy, D. et al.</sub> | bioRxiv<br>2026-11-23 | Binders and therapeutics |
-| 2 | [A2Holo: Dual-Stream Flow Matching of 3D Structure and a Protein Language Model for Conformational Transition Prediction](https://doi.org/10.64898/2026.11.20.768033)<br><sub>Kim, D., Kim, H., Sim, J. et al.</sub> | bioRxiv<br>2026-11-23 | Structure generation, Protein language models, Experimental validation |
-| 3 | [Agreement between structure prediction tools does not indicate biological plausibility in cancer fusion proteins](https://doi.org/10.64898/2026.11.20.768091)<br><sub>Mc Gettrick, C., Wheeler, G. L.</sub> | bioRxiv<br>2026-11-23 | Experimental validation |
-| 4 | [AlphaFold models of host-pathogen interactions elucidate the prevalence and structural modes of molecular mimicry](https://dx.plos.org/10.1371/journal.pcbi.1014932)<br><sub>Delora Baptista, Lidia Gomez-Lucas, Jürgen Jänes et al.</sub> | PLoS Comput Biol<br>2026-11-23 | Binders and therapeutics, Experimental validation |
-| 5 | [LICA: A Multiview Relation-Aware Equivariant Graph Neural Network with Interfacial Atomic-Pair Attention for Protein–Ligand Binding Affinity Prediction](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02767/5475150/LICA-A-Multiview-Relation-Aware-Equivariant-Graph)<br><sub>Ronghui Zhan, Xin Zeng, Xiaoling Zhang et al.</sub> | Journal of Chemical Information and Modeling<br>2026-11-23 | Binders and therapeutics |
+| 1 | [APEs: Agentic Prediction of Epitopes to Guide Antibody-Antigen Structure Prediction](https://doi.org/10.64898/2026.11.23.768576)<br><sub>Kang, M., Yoon, M. S., Park, J. et al.</sub> | bioRxiv<br>2026-11-24 | Binders and therapeutics, Experimental validation |
+| 2 | [Cross-attention and language models reveal the interpretability of functional predictions for the human olfactory receptor family](https://doi.org/10.64898/2026.08.10.744067)<br><sub>Zhang, Y., xu, z., Gao, C. et al.</sub> | bioRxiv<br>2026-11-24 | Protein language models, Enzymes and function, Experimental validation |
 
 ### Paper Directory / 文献目录
 
@@ -25,8 +22,8 @@ Updated: **2026-11-24** (`2026-11-24T10:03:48Z`)
 |---|---:|
 | [Structure Generation / 结构生成](#paper-category-structure-generation) | 90 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 42 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 112 |
-| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 69 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 113 |
+| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 70 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 19 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 7 |
 | [General / 综合](#paper-category-general) | 42 |
@@ -174,8 +171,9 @@ Updated: **2026-11-24** (`2026-11-24T10:03:48Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (112)
+#### Protein Language Models / 蛋白质语言模型 (113)
 
+- [Cross-attention and language models reveal the interpretability of functional predictions for the human olfactory receptor family](https://doi.org/10.64898/2026.08.10.744067) (bioRxiv, 2026-11-24; first seen 2026-11-25; Protein language models, Enzymes and function, Experimental validation)
 - [PhageLysClass: Evidence-aware classification of phage lytic proteins using protein language models](https://doi.org/10.64898/2026.11.19.767946) (bioRxiv, 2026-11-20; first seen 2026-11-21; Protein language models)
 - [LINKER-Pred: A Deep Learning Method and Web-Server for the Prediction of Disordered Flexible Linkers in Proteins.](https://pubmed.ncbi.nlm.nih.gov/43064342/) (PubMed, 2026 Nov 20; first seen 2026-11-21; Protein language models, Experimental validation)
 - [Benchmarking Machine Learning Methods for Antimicrobial Peptide Prediction and Discovery in Ancient Microbiomes](https://doi.org/10.64898/2026.11.17.767431) (bioRxiv, 2026-11-18; first seen 2026-11-19; Protein language models, Binders and therapeutics)
@@ -290,11 +288,12 @@ Updated: **2026-11-24** (`2026-11-24T10:03:48Z`)
 - [Evaluating Protein Language Model Embeddings for Viral Clade Assignment.](https://pubmed.ncbi.nlm.nih.gov/42011844/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Protein language models)
 
 <a id="paper-category-binders-and-therapeutics"></a>
-#### Binders & Therapeutics / 结合蛋白与治疗 (69)
+#### Binders & Therapeutics / 结合蛋白与治疗 (70)
 
-- [Predicted templates improve the prediction of antibody-antigen structures by AlphaFold 3 and Boltz-2](https://doi.org/10.64898/2026.11.20.768078) (bioRxiv, 2026-11-23; first seen 2026-11-24; Binders and therapeutics)
-- [AlphaFold models of host-pathogen interactions elucidate the prevalence and structural modes of molecular mimicry](https://dx.plos.org/10.1371/journal.pcbi.1014932) (PLoS Comput Biol, 2026-11-23; first seen 2026-11-24; Binders and therapeutics, Experimental validation)
+- [APEs: Agentic Prediction of Epitopes to Guide Antibody-Antigen Structure Prediction](https://doi.org/10.64898/2026.11.23.768576) (bioRxiv, 2026-11-24; first seen 2026-11-25; Binders and therapeutics, Experimental validation)
 - [LICA: A Multiview Relation-Aware Equivariant Graph Neural Network with Interfacial Atomic-Pair Attention for Protein–Ligand Binding Affinity Prediction](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02767/5475150/LICA-A-Multiview-Relation-Aware-Equivariant-Graph) (Journal of Chemical Information and Modeling, 2026-11-23; first seen 2026-11-24; Binders and therapeutics)
+- [AlphaFold models of host-pathogen interactions elucidate the prevalence and structural modes of molecular mimicry](https://dx.plos.org/10.1371/journal.pcbi.1014932) (PLoS Comput Biol, 2026-11-23; first seen 2026-11-24; Binders and therapeutics, Experimental validation)
+- [Predicted templates improve the prediction of antibody-antigen structures by AlphaFold 3 and Boltz-2](https://doi.org/10.64898/2026.11.20.768078) (bioRxiv, 2026-11-23; first seen 2026-11-24; Binders and therapeutics)
 - [Artificial intelligence-assisted design of affinity peptide ligand for botulinum neurotoxin A](https://linkinghub.elsevier.com/retrieve/pii/S0045206826013350) (Bioorganic Chemistry, 2026-11; first seen 2026-11-20; Binders and therapeutics)
 - [De novo design of peptide-MHC binders targeting histone H3 mutations in pediatric high-grade gliomas](https://linkinghub.elsevier.com/retrieve/pii/S0959804926013699) (European Journal of Cancer, 2026-11; first seen 2026-11-20; Binders and therapeutics)
 - [Antimicrobial Peptide Design on Oral-Related Pathogens Based on Deep Learning](https://linkinghub.elsevier.com/retrieve/pii/S0020653926014425) (International Dental Journal, 2026-10; first seen 2026-11-19; Binders and therapeutics)
@@ -444,7 +443,7 @@ Updated: **2026-11-24** (`2026-11-24T10:03:48Z`)
 
 ### Archive
 
-- [Daily report for 2026-11-24](outputs/daily/2026-11-24.md)
+- [Daily report for 2026-11-25](outputs/daily/2026-11-25.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

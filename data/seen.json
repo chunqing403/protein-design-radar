@@ -1740,6 +1740,12 @@
       "title": "Seed-Guided De Novo Design Expands the Structural Diversity of Antitoxin Protein Binders",
       "url": "https://doi.org/10.64898/2026.08.02.742339"
     },
+    "doi:10.64898/2026.08.10.744067": {
+      "first_seen": "2026-11-25",
+      "source": "bioRxiv",
+      "title": "Cross-attention and language models reveal the interpretability of functional predictions for the human olfactory receptor family",
+      "url": "https://doi.org/10.64898/2026.08.10.744067"
+    },
     "doi:10.64898/2026.08.26.747234": {
       "first_seen": "2026-10-25",
       "source": "bioRxiv",
@@ -2387,6 +2393,12 @@
       "source": "bioRxiv",
       "title": "Agreement between structure prediction tools does not indicate biological plausibility in cancer fusion proteins",
       "url": "https://doi.org/10.64898/2026.11.20.768091"
+    },
+    "doi:10.64898/2026.11.23.768576": {
+      "first_seen": "2026-11-25",
+      "source": "bioRxiv",
+      "title": "APEs: Agentic Prediction of Epitopes to Guide Antibody-Antigen Structure Prediction",
+      "url": "https://doi.org/10.64898/2026.11.23.768576"
     }
   }
 }
