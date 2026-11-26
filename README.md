@@ -7,32 +7,39 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-11-25** (`2026-11-25T08:47:40Z`)
+Updated: **2026-11-26** (`2026-11-26T08:33:47Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [APEs: Agentic Prediction of Epitopes to Guide Antibody-Antigen Structure Prediction](https://doi.org/10.64898/2026.11.23.768576)<br><sub>Kang, M., Yoon, M. S., Park, J. et al.</sub> | bioRxiv<br>2026-11-24 | Binders and therapeutics, Experimental validation |
-| 2 | [Cross-attention and language models reveal the interpretability of functional predictions for the human olfactory receptor family](https://doi.org/10.64898/2026.08.10.744067)<br><sub>Zhang, Y., xu, z., Gao, C. et al.</sub> | bioRxiv<br>2026-11-24 | Protein language models, Enzymes and function, Experimental validation |
+| 1 | [Zero-Shot Generation of Protein Conformational Ensembles Through AlphaFold Latent Flooding](https://doi.org/10.64898/2026.04.16.718914)<br><sub>QIAN, R., Zhan, R., Song, Z. et al.</sub> | bioRxiv<br>2026-11-25 | Enzymes and function, Experimental validation |
+| 2 | [Deep Learning Prediction of DNA Damage Response Protein Signaling from H&E Histopathology and Reverse-Phase Protein Arrays in Pan-Gynecologic and Breast Cancers](https://doi.org/10.64898/2026.11.17.766760)<br><sub>Lane, S. P., Zou, Y. S.</sub> | bioRxiv<br>2026-11-25 | Structure generation, Protein language models |
+| 3 | [De novo design of high-potency dual-target therapeutic peptides with ORIDTP](https://www.nature.com/articles/s41586-026-11338-1)<br><sub>Tianxu Lv, Bing He, Lei Guan et al.</sub> | Nature<br>2026-11-25 | Binders and therapeutics |
+| 4 | [Biophysically grounded deep learning improves protein–protein ΔΔG prediction](https://dx.plos.org/10.1371/journal.pcbi.1014965)<br><sub>Jonathan Feldman, Dianzhuo Wang, Antoine Maechler et al.</sub> | PLoS Comput Biol<br>2026-11-25 | Sequence design, Protein language models |
+| 5 | [Single-sequence, structure-free allosteric residue prediction with protein language models](https://linkinghub.elsevier.com/retrieve/pii/S2405471226002668)<br><sub>Gokul R. Kannan, Chu Zheng, Brian L. Hie et al.</sub> | Cell Systems<br>2026-11 | Protein language models |
+| 6 | [Protein sequence domain annotation using a language model.](https://pubmed.ncbi.nlm.nih.gov/43084639/)<br><sub>Sarkar A, Krishnan K, Eddy SR</sub> | PubMed<br>2026 Nov 25 | Protein language models |
+| 7 | [Deep Learning-Initiated Closed-Loop Engineering of Brazzein for Enhanced Sweet-Taste Receptor Activation.](https://pubmed.ncbi.nlm.nih.gov/43082108/)<br><sub>Liu Y, Tan Y, Zhong B et al.</sub> | PubMed<br>2026 Nov 25 | Structure generation |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 90 |
-| [Sequence Design / 序列设计](#paper-category-sequence-design) | 42 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 113 |
-| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 70 |
-| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 19 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 92 |
+| [Sequence Design / 序列设计](#paper-category-sequence-design) | 43 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 115 |
+| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 71 |
+| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 20 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 7 |
 | [General / 综合](#paper-category-general) | 42 |
 
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (90)
+#### Structure Generation / 结构生成 (92)
 
+- [Deep Learning Prediction of DNA Damage Response Protein Signaling from H&E Histopathology and Reverse-Phase Protein Arrays in Pan-Gynecologic and Breast Cancers](https://doi.org/10.64898/2026.11.17.766760) (bioRxiv, 2026-11-25; first seen 2026-11-26; Structure generation, Protein language models)
+- [Deep Learning-Initiated Closed-Loop Engineering of Brazzein for Enhanced Sweet-Taste Receptor Activation.](https://pubmed.ncbi.nlm.nih.gov/43082108/) (PubMed, 2026 Nov 25; first seen 2026-11-26; Structure generation)
 - [A2Holo: Dual-Stream Flow Matching of 3D Structure and a Protein Language Model for Conformational Transition Prediction](https://doi.org/10.64898/2026.11.20.768033) (bioRxiv, 2026-11-23; first seen 2026-11-24; Structure generation, Protein language models, Experimental validation)
 - [Curated annotations locate biological concepts in protein language models from layers to neurons](https://doi.org/10.64898/2026.11.19.767884) (bioRxiv, 2026-11-20; first seen 2026-11-21; Structure generation, Protein language models, Enzymes and function)
 - [Breadth over Depth: Predictor-Agnostic Consensus for Improved Antibody--Antigen Structure Prediction](https://doi.org/10.64898/2026.11.17.767212) (bioRxiv, 2026-11-19; first seen 2026-11-20; Structure generation, Binders and therapeutics)
@@ -125,8 +132,9 @@ Updated: **2026-11-25** (`2026-11-25T08:47:40Z`)
 - [CFlowAMP: Property controllable De Novo AMP design via integrating ESM-2 with conditional flow matching.](https://pubmed.ncbi.nlm.nih.gov/41941849/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Structure generation, Protein language models, Binders and therapeutics, Experimental validation)
 
 <a id="paper-category-sequence-design"></a>
-#### Sequence Design / 序列设计 (42)
+#### Sequence Design / 序列设计 (43)
 
+- [Biophysically grounded deep learning improves protein–protein ΔΔG prediction](https://dx.plos.org/10.1371/journal.pcbi.1014965) (PLoS Comput Biol, 2026-11-25; first seen 2026-11-26; Sequence design, Protein language models)
 - [Augmenting the CATH database: a synthetic protein database for training biophysical-aware inverse folding models.](https://pubmed.ncbi.nlm.nih.gov/43062557/) (PubMed, 2026 Nov 20; first seen 2026-11-21; Sequence design, Protein language models, Experimental validation)
 - [Designed multiple sequence alignments guide AlphaFold for improved modeling of loop‐mediated protein–protein interactions](https://onlinelibrary.wiley.com/doi/10.1002/pro.70882) (Protein Science, 2026-12; first seen 2026-11-15; Sequence design, Binders and therapeutics)
 - [DynamicsPLM: A Dynamics-Enriched Small Protein Language Model for Protein Variant Effect Prediction](https://doi.org/10.64898/2026.11.11.765945) (bioRxiv, 2026-11-13; first seen 2026-11-14; Sequence design, Protein language models, Enzymes and function, Experimental validation)
@@ -171,8 +179,10 @@ Updated: **2026-11-25** (`2026-11-25T08:47:40Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (113)
+#### Protein Language Models / 蛋白质语言模型 (115)
 
+- [Single-sequence, structure-free allosteric residue prediction with protein language models](https://linkinghub.elsevier.com/retrieve/pii/S2405471226002668) (Cell Systems, 2026-11; first seen 2026-11-26; Protein language models)
+- [Protein sequence domain annotation using a language model.](https://pubmed.ncbi.nlm.nih.gov/43084639/) (PubMed, 2026 Nov 25; first seen 2026-11-26; Protein language models)
 - [Cross-attention and language models reveal the interpretability of functional predictions for the human olfactory receptor family](https://doi.org/10.64898/2026.08.10.744067) (bioRxiv, 2026-11-24; first seen 2026-11-25; Protein language models, Enzymes and function, Experimental validation)
 - [PhageLysClass: Evidence-aware classification of phage lytic proteins using protein language models](https://doi.org/10.64898/2026.11.19.767946) (bioRxiv, 2026-11-20; first seen 2026-11-21; Protein language models)
 - [LINKER-Pred: A Deep Learning Method and Web-Server for the Prediction of Disordered Flexible Linkers in Proteins.](https://pubmed.ncbi.nlm.nih.gov/43064342/) (PubMed, 2026 Nov 20; first seen 2026-11-21; Protein language models, Experimental validation)
@@ -288,8 +298,9 @@ Updated: **2026-11-25** (`2026-11-25T08:47:40Z`)
 - [Evaluating Protein Language Model Embeddings for Viral Clade Assignment.](https://pubmed.ncbi.nlm.nih.gov/42011844/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Protein language models)
 
 <a id="paper-category-binders-and-therapeutics"></a>
-#### Binders & Therapeutics / 结合蛋白与治疗 (70)
+#### Binders & Therapeutics / 结合蛋白与治疗 (71)
 
+- [De novo design of high-potency dual-target therapeutic peptides with ORIDTP](https://www.nature.com/articles/s41586-026-11338-1) (Nature, 2026-11-25; first seen 2026-11-26; Binders and therapeutics)
 - [APEs: Agentic Prediction of Epitopes to Guide Antibody-Antigen Structure Prediction](https://doi.org/10.64898/2026.11.23.768576) (bioRxiv, 2026-11-24; first seen 2026-11-25; Binders and therapeutics, Experimental validation)
 - [LICA: A Multiview Relation-Aware Equivariant Graph Neural Network with Interfacial Atomic-Pair Attention for Protein–Ligand Binding Affinity Prediction](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02767/5475150/LICA-A-Multiview-Relation-Aware-Equivariant-Graph) (Journal of Chemical Information and Modeling, 2026-11-23; first seen 2026-11-24; Binders and therapeutics)
 - [AlphaFold models of host-pathogen interactions elucidate the prevalence and structural modes of molecular mimicry](https://dx.plos.org/10.1371/journal.pcbi.1014932) (PLoS Comput Biol, 2026-11-23; first seen 2026-11-24; Binders and therapeutics, Experimental validation)
@@ -362,8 +373,9 @@ Updated: **2026-11-25** (`2026-11-25T08:47:40Z`)
 - [Structural feature-based machine learning benchmarking for protein interface prediction.](https://pubmed.ncbi.nlm.nih.gov/42365029/) (PubMed, 2026 Jun 27; first seen 2026-06-30; Binders and therapeutics)
 
 <a id="paper-category-enzymes-and-function"></a>
-#### Enzymes & Function / 酶与功能 (19)
+#### Enzymes & Function / 酶与功能 (20)
 
+- [Zero-Shot Generation of Protein Conformational Ensembles Through AlphaFold Latent Flooding](https://doi.org/10.64898/2026.04.16.718914) (bioRxiv, 2026-11-25; first seen 2026-11-26; Enzymes and function, Experimental validation)
 - [De Novo Design of C-H Hydroxylation Enzymes with Programmed Selectivities](https://doi.org/10.64898/2026.11.12.766315) (bioRxiv, 2026-11-16; first seen 2026-11-17; Enzymes and function, Experimental validation)
 - [From static structures to conformational ensembles: Artificial intelligence for protein sampling and dynamics.](https://pubmed.ncbi.nlm.nih.gov/43044348/) (PubMed, 2026 Nov 17; first seen 2026-11-17; Enzymes and function, Experimental validation)
 - [De Novo Design of Catalytically Active Salen-Binding Proteins](https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c08768/5466131/De-Novo-Design-of-Catalytically-Active-Salen) (Journal of the American Chemical Society, 2026-11-07; first seen 2026-11-07; Enzymes and function, Experimental validation)
@@ -443,7 +455,7 @@ Updated: **2026-11-25** (`2026-11-25T08:47:40Z`)
 
 ### Archive
 
-- [Daily report for 2026-11-25](outputs/daily/2026-11-25.md)
+- [Daily report for 2026-11-26](outputs/daily/2026-11-26.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

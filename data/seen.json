@@ -372,6 +372,12 @@
       "title": "Sampling protein language models for functional protein design",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S2405471226001961"
     },
+    "doi:10.1016/j.cels.2026.101784": {
+      "first_seen": "2026-11-26",
+      "source": "Cell Systems",
+      "title": "Single-sequence, structure-free allosteric residue prediction with protein language models",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2405471226002668"
+    },
     "doi:10.1016/j.chroma.2026.467271": {
       "first_seen": "2026-07-18",
       "source": "PubMed",
@@ -762,6 +768,12 @@
       "title": "Enzyme Engineering: From Classical Strategies to AI-Driven Biocatalyst Design.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42616438/"
     },
+    "doi:10.1021/acs.jafc.6c11441": {
+      "first_seen": "2026-11-26",
+      "source": "PubMed",
+      "title": "Deep Learning-Initiated Closed-Loop Engineering of Brazzein for Enhanced Sweet-Taste Receptor Activation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43082108/"
+    },
     "doi:10.1021/acs.jcim.6c00582": {
       "first_seen": "2026-09-04",
       "source": "Journal of Chemical Information and Modeling",
@@ -1133,6 +1145,12 @@
       "source": "PubMed",
       "title": "Dual tumour-myeloid targeting of glioblastoma with GPNMB CAR-T cells.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42386964/"
+    },
+    "doi:10.1038/s41586-026-11338-1": {
+      "first_seen": "2026-11-26",
+      "source": "Nature",
+      "title": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP",
+      "url": "https://www.nature.com/articles/s41586-026-11338-1"
     },
     "doi:10.1038/s41587-026-03207-z": {
       "first_seen": "2026-07-31",
@@ -1608,6 +1626,18 @@
       "title": "AlphaFold models of host-pathogen interactions elucidate the prevalence and structural modes of molecular mimicry",
       "url": "https://dx.plos.org/10.1371/journal.pcbi.1014932"
     },
+    "doi:10.1371/journal.pcbi.1014965": {
+      "first_seen": "2026-11-26",
+      "source": "PLoS Comput Biol",
+      "title": "Biophysically grounded deep learning improves protein–protein ΔΔG prediction",
+      "url": "https://dx.plos.org/10.1371/journal.pcbi.1014965"
+    },
+    "doi:10.1371/journal.pcbi.1014969": {
+      "first_seen": "2026-11-26",
+      "source": "PubMed",
+      "title": "Protein sequence domain annotation using a language model.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084639/"
+    },
     "doi:10.34133/csbj.0220": {
       "first_seen": "2026-09-13",
       "source": "PubMed",
@@ -1655,6 +1685,12 @@
       "source": "bioRxiv",
       "title": "A geometry-over-coevolution principle governs protein complex assembly in AlphaFold",
       "url": "https://doi.org/10.64898/2026.04.03.716280"
+    },
+    "doi:10.64898/2026.04.16.718914": {
+      "first_seen": "2026-11-26",
+      "source": "bioRxiv",
+      "title": "Zero-Shot Generation of Protein Conformational Ensembles Through AlphaFold Latent Flooding",
+      "url": "https://doi.org/10.64898/2026.04.16.718914"
     },
     "doi:10.64898/2026.04.29.721692": {
       "first_seen": "2026-10-23",
@@ -2351,6 +2387,12 @@
       "source": "bioRxiv",
       "title": "Pharmacophore-Inspired Virtual Receptor: Generating Realistic Peptide Binding Data for Machine Learning",
       "url": "https://doi.org/10.64898/2026.11.16.766906"
+    },
+    "doi:10.64898/2026.11.17.766760": {
+      "first_seen": "2026-11-26",
+      "source": "bioRxiv",
+      "title": "Deep Learning Prediction of DNA Damage Response Protein Signaling from H&E Histopathology and Reverse-Phase Protein Arrays in Pan-Gynecologic and Breast Cancers",
+      "url": "https://doi.org/10.64898/2026.11.17.766760"
     },
     "doi:10.64898/2026.11.17.767212": {
       "first_seen": "2026-11-20",

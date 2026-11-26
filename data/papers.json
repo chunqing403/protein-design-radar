@@ -1596,6 +1596,31 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42743923/"
     },
+    "doi:10.1016/j.cels.2026.101784": {
+      "abstract": "",
+      "authors": [
+        "Gokul R. Kannan",
+        "Chu Zheng",
+        "Brian L. Hie",
+        "Peter S. Kim"
+      ],
+      "doi": "10.1016/j.cels.2026.101784",
+      "first_seen": "2026-11-26",
+      "published": "2026-11",
+      "reasons": [
+        "protein language model",
+        "protein",
+        "sequence",
+        "structure"
+      ],
+      "source": "Cell Systems",
+      "source_id": "10.1016/j.cels.2026.101784",
+      "title": "Single-sequence, structure-free allosteric residue prediction with protein language models",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2405471226002668"
+    },
     "doi:10.1016/j.chroma.2026.467271": {
       "abstract": "Computational design has emerged as an important approach for the discovery of peptide ligands in development of affinity chromatography. However, fast and efficient identification of high-affinity and specific ligands is still challenging. Here an artificial intelligence (AI)-based strategy for affinity maturation was proposed for improving the binding affinity of peptide ligands of adeno‒associated virus (AAV). To target AAV receptor-binding region on AAV2 capsid, a de novo design method was applied in the development of peptide ligands and three candidate peptides were identified for affinity maturation. We then introduced a multimodal protein language model, ESM3, to guide peptides generation for the maturation of the binding affinity. After three rounds of docking simulations, a high-affinity peptide A4 with a dissociation constant of 3.8 μmol/L was obtained. Molecular dynamics simulation revealed that the binding of A4 was dominated by electrostatic interactions. By coupling A4 onto Sepharose 4 Fast Flow (Sep4FF) gels, Sep4FF‒A4 gels were synthesized and exhibited good selectivity and serotype specificity to AAV2. AAV2 was adsorbed effectively at pH6.0-8.0 and eluted mildly from the affinity column at 500 mmol/L NaCl. Finally, Sep4FF‒A4 chromatography was successfully used to purify AAV2 with a high transduction efficiency from HEK293 cell culture fluids, and it kept stable with AAV2 yields of 67.4-72.7%, DNA clearance ranging from 47.6-58.7% and HCP clearance ranging from 86.3-91.3% in 20 cycles.",
       "authors": [
@@ -3273,6 +3298,34 @@
         "Experimental validation"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42616438/"
+    },
+    "doi:10.1021/acs.jafc.6c11441": {
+      "abstract": "Sweet-protein engineering is constrained by low-throughput functional assays. We developed VenusSweet, a deep learning-initiated workflow combining ProtSSN zero-shot prioritization, supervised LinearSVC ranking, and sweet-taste receptor assays. Four design-build-test-learn rounds evaluated 170 brazzein variants and identified VenusBraz. Across three matched experiments, VenusBraz showed a mean 36.9-fold increase in receptor-activation potency over wild type. It also outperformed H31R/E36D/E41A in side-by-side assays. A separate double-blind evaluation with 15 participants supported greater perceived sweetness; the receptor-derived fold change is not a sensory sweetness ratio. VenusBraz retained receptor activity after thermal treatment and storage for 30 days under acidic or alkaline conditions. No significant protein × pH interaction was detected in two end point experiments. Molecular dynamics suggested altered receptor-associated conformational sampling. VenusBraz warrants further formulation and safety evaluation.",
+      "authors": [
+        "Liu Y",
+        "Tan Y",
+        "Zhong B",
+        "Tan P",
+        "Wu B",
+        "Sun Y",
+        "Zheng L",
+        "Hong L"
+      ],
+      "doi": "10.1021/acs.jafc.6c11441",
+      "first_seen": "2026-11-26",
+      "published": "2026 Nov 25",
+      "reasons": [
+        "protein engineering",
+        "deep learning",
+        "protein"
+      ],
+      "source": "PubMed",
+      "source_id": "43082108",
+      "title": "Deep Learning-Initiated Closed-Loop Engineering of Brazzein for Enhanced Sweet-Taste Receptor Activation.",
+      "topics": [
+        "Structure generation"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43082108/"
     },
     "doi:10.1021/acs.jcim.6c00582": {
       "abstract": "Abstract Multidrug resistance (MDR) mediated by ATP-binding cassette transporter G2 (ABCG2) remains a major clinical challenge in breast cancer chemotherapy, primarily due to its role in reducing intracellular adriamycin (ADR) concentrations. To address this challenge, we developed an integrated computational strategy for the rapid identification of potent ABCG2 inhibitors capable of reversing ADR resistance. We first established the Prediction of Protein–Ligand’s pKd (PPLK), a specialized deep learning model that employs multimodal sequence-ligand representations and feedforward neural networks to accelerate the discovery of ABCG2 inhibitors. Next, computational virtual screening of a compound library (∼1.58 million) was conducted, coupled with molecular dynamics simulations, focusing on the key binding residues THR542, PHE439, ASN436, and SER440. Among the top-ranked candidates, reserpine was validated as a potent ABCG2 inhibitor, achieving 1.90-fold sensitization in ADR-resistant cells, thereby confirming the predictive accuracy of the PPLK model. Notably, we identified a small-molecule compound, F0161-0219, as a promising ABCG2 inhibitor, which led to a 1.94-fold sensitization enhancement in ADR-resistant cells. Direct target engagement of F0161-0219 with ABCG2 was confirmed by biolayer interferometry, DARTS, and CETSA assays. Collectively, our research underscores the potential of leveraging deep learning models and computational screening for the discovery of ABCG2 inhibitors.",
@@ -4999,6 +5052,36 @@
         "Protein language models"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42204343/"
+    },
+    "doi:10.1038/s41586-026-11338-1": {
+      "abstract": "",
+      "authors": [
+        "Tianxu Lv",
+        "Bing He",
+        "Lei Guan",
+        "Yao Chen",
+        "Yiru Pu",
+        "Chenchen Qin",
+        "Fang Wang",
+        "Yuran Jia",
+        "Jiale Zhou",
+        "Yang Xiao",
+        "Yeye Guo",
+        "Nianzhou Yu"
+      ],
+      "doi": "10.1038/s41586-026-11338-1",
+      "first_seen": "2026-11-26",
+      "published": "2026-11-25",
+      "reasons": [
+        "de novo design"
+      ],
+      "source": "Nature",
+      "source_id": "10.1038/s41586-026-11338-1",
+      "title": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://www.nature.com/articles/s41586-026-11338-1"
     },
     "doi:10.1038/s41587-026-03207-z": {
       "abstract": "No principled framework exists for conditioning sequence generative models for protein engineering on auxiliary information, such as experimental data, without additional training of a generative model. Here we present ProteinGuide, a method for such 'on-the-fly' conditioning. ProteinGuide is amenable to a broad class of protein generative models including masked language models such as ESM3, any-order autoregressive models such as ProteinMPNN and diffusion and flow-matching models on discrete state-spaces such as MultiFlow. ProteinGuide stems from a unifying statistical framework for these model classes. As proof of principle, pretrained generative models are used to design proteins with user-specified properties, such as higher stability or activity. Proteins are additionally designed to optimize for two desired properties that are in tension with each other. Lastly, we apply ProteinGuide jointly with wet-lab data generation to increase the editing activity of an adenine base editor in vivo, resulting in a base editor with higher editing efficiency than was previously achieved using seven rounds of directed evolution.",
@@ -7149,6 +7232,58 @@
       ],
       "url": "https://dx.plos.org/10.1371/journal.pcbi.1014932"
     },
+    "doi:10.1371/journal.pcbi.1014965": {
+      "abstract": "Accurate prediction of mutation-induced changes in protein–protein binding free energy ( Δ Δ G ) remains limited by small, redundant datasets and train–test homology leakage. We show that commonly used SKEMPI2 splits inflate model performance, with every tested AI predictor declining under a stringent split that controls homology at the level of individual chains (60% sequence identity). We introduce ProtBFF, a modular framework that integrates five residue-level biophysical descriptors into pretrained protein representations through cross-embedding attention. Under leakage-controlled evaluation, ProtBFF improves performance across five sequence- and structure-based encoders. ESM-C achieves the highest Pearson correlation (0.469), while SaProt achieves the highest Spearman correlation (0.437), surpassing specialized Δ Δ G predictors. Ablations identify interface features as the dominant contribution and show that pretrained embeddings and biophysical features provide complementary information. ProtBFF also improves low-data transfer to SARS-CoV-2 binding datasets, demonstrating the value of explicit biophysical priors for robust Δ Δ G prediction.",
+      "authors": [
+        "Jonathan Feldman",
+        "Dianzhuo Wang",
+        "Antoine Maechler",
+        "Eugene I. Shakhnovich"
+      ],
+      "doi": "10.1371/journal.pcbi.1014965",
+      "first_seen": "2026-11-26",
+      "published": "2026-11-25",
+      "reasons": [
+        "deep learning",
+        "ESM",
+        "protein",
+        "binding",
+        "mutation",
+        "sequence"
+      ],
+      "source": "PLoS Comput Biol",
+      "source_id": "10.1371/journal.pcbi.1014965",
+      "title": "Biophysically grounded deep learning improves protein–protein ΔΔG prediction",
+      "topics": [
+        "Sequence design",
+        "Protein language models"
+      ],
+      "url": "https://dx.plos.org/10.1371/journal.pcbi.1014965"
+    },
+    "doi:10.1371/journal.pcbi.1014969": {
+      "abstract": "Protein domain annotation underlies large-scale functional inference and is commonly performed by scanning sequences against libraries of profile hidden Markov models (profile HMMs). We describe PSALM, a protein domain annotation method that combines (i) a pretrained protein language model (ESM-2) with (ii) a per-residue domain-state classifier and (iii) a structured probabilistic decoder that produces a single, non-overlapping set of domain calls with explicit boundaries and scores. On a benchmark of 76.9M protein sequences with 107M annotated domains, PSALM attains a domain-detection sensitivity-specificity tradeoff comparable to HMMER. We characterize sequence and residue-level coverage on UniProtKB, observing higher coverage for HMMER at stringent expected false positive counts (E-values) and higher coverage for PSALM at relaxed E-values. We release code for data processing, training, and inference, along with the model weights and datasets used for training, validation, and benchmarking.",
+      "authors": [
+        "Sarkar A",
+        "Krishnan K",
+        "Eddy SR"
+      ],
+      "doi": "10.1371/journal.pcbi.1014969",
+      "first_seen": "2026-11-26",
+      "published": "2026 Nov 25",
+      "reasons": [
+        "protein language model",
+        "ESM",
+        "protein",
+        "sequence"
+      ],
+      "source": "PubMed",
+      "source_id": "43084639",
+      "title": "Protein sequence domain annotation using a language model.",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084639/"
+    },
     "doi:10.34133/csbj.0220": {
       "abstract": "Human leukocyte antigen (HLA) molecules participate in cellular immune responses by binding to peptide fragments derived from antigens. Exploring this process is crucial to understanding the mechanisms and underlying factors that regulate the cellular immune system. Due to the extreme polymorphism of HLA, the peptides obtained from mass spectrometry of eluted ligand experiments typically correspond to multiple HLA alleles. They are thus poly-specific, providing various options for HLA assignments. This introduces notable challenges for accurate peptide-HLA assignment and interpretation. To address this limitation, we present BeitAI-pHLA, a deep learning framework for predicting peptide-HLA class I binding by integrating protein language model embeddings with an attention-based multi-instance learning mechanism. Our evaluations on benchmark and external datasets indicate that BeitAI-pHLA markedly outperforms other advanced prediction tools across multiple external validation datasets, achieving an area under the precision-recall curve of 0.967 on the multiallele dataset and maintaining robust performance under varying negative peptide proportions. Furthermore, BeitAI-pHLA demonstrates superior motif deconvolution capability, with higher motif similarity (13.6% increase in position-specific scoring matrix correlation coefficient), and achieves the best area under the precision-recall curve in immunogenic neoepitope prediction, offering improved prioritization of candidate peptides for immunogenicity evaluation. BeitAI-pHLA provides a highly accurate tool for binding prediction and deconvolution in multiallele immunopeptidomics data, offering considerable potential for biomedical research and clinical translation. The BeitAI-pHLA prediction tool is accessible at https://phla.kindstarbiotech.com/, and the source code is available at https://github.com/KindstarGlobalInstitute/BeitAI-pHLA.",
       "authors": [
@@ -7375,6 +7510,34 @@
         "Binders and therapeutics"
       ],
       "url": "https://doi.org/10.64898/2026.04.03.716280"
+    },
+    "doi:10.64898/2026.04.16.718914": {
+      "abstract": "Despite transformative advances in protein structure prediction, generating conformational ensembles directly from sequence in an efficient and accessible manner remains a central challenge. We introduce a heuristic importance sampling framework for the zero-shot prediction of functionally relevant, conformationally diverse structures, bypassing the need for extensive physics-based modeling or prior domain knowledge. Guided by an analysis of massive activations in AlphaFold (AF), we develop a latent flooding algorithm that enables adversarial exploration of the latent space while preserving local geometric integrity. We show that the AF latent flooding (AFLF) method robustly recovers experimental structural fluctuations, captures function-relevant conformational states, and reveals cryptic binding sites across diverse protein systems. These results suggest that the AF latent space encodes functionally relevant conformational variability in a structured form that is readily amenable to post hoc exploration. Finally, we show that AFLF is computationally accessible and interoperable, offering a test-time generalization of AF for investigating protein dynamics and accelerating structure-based ligand discovery.",
+      "authors": [
+        "QIAN, R.",
+        "Zhan, R.",
+        "Song, Z.",
+        "Huang, J."
+      ],
+      "doi": "10.64898/2026.04.16.718914",
+      "first_seen": "2026-11-26",
+      "published": "2026-11-25",
+      "reasons": [
+        "structure prediction",
+        "AlphaFold",
+        "protein",
+        "binding",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.04.16.718914",
+      "title": "Zero-Shot Generation of Protein Conformational Ensembles Through AlphaFold Latent Flooding",
+      "topics": [
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.04.16.718914"
     },
     "doi:10.64898/2026.04.29.721692": {
       "abstract": "Protein dynamics captures the interactions between residues and the conformational changes they undergo. Encoding such information could enhance a deep learning model's ability to predict protein properties. Here we introduce a dynamics-aware protein language model (DPLM) that encodes protein dynamics into a sequence-derived representation. We represent each molecular dynamics (MD) trajectory as a sequence of backbone C contact maps and encode it with a Video Vision Transformer (ViViT). We then align the ViViT-derived dynamics embedding with the ESM2-derived sequence embedding using dual-view contrastive learning. The root-mean-square fluctuation correlation and dynamic cross-correlation matrix reconstruction confirm that contrastive learning incorporates dynamics information into the sequence embedding. We applied DPLM as a protein representation backbone for predicting diverse dynamics-related downstream tasks, including liquid-liquid phase separation, cryptic-site detection, and mutation effect on protein thermal stability. DPLM shows strong performance, especially where the evolutionary or structural signal is weak. These results show that learning the geometry of molecular motion yields transferable dynamic information that complements the evolutionary and structural features of existing PLMs.",
@@ -10854,6 +11017,29 @@
         "Experimental validation"
       ],
       "url": "https://doi.org/10.64898/2026.11.16.766906"
+    },
+    "doi:10.64898/2026.11.17.766760": {
+      "abstract": "Defects in homologous recombination and the DNA damage response (DDR) make gynecologic and breast tumors sensitive to platinum chemotherapy and PARP inhibitors, but identifying them requires costly genomic testing that reads permanent genomic scars rather than current pathway activity. Routine hematoxylin and eosin (H&E) slides are available for nearly every patient. This project asked whether H&E morphology carries information about functional DDR protein signaling across five cancer types in a single model. We matched 1,673 diagnostic whole-slide images from The Cancer Genome Atlas (TCGA) to Level 4 reverse-phase protein array (RPPA) data for 1,527 patients with breast (BRCA, n = 858), endometrial (UCEC, n = 403), cervical (CESC, n = 146), ovarian (OV, n = 72), and uterine carcinosarcoma (UCS, n = 48) tumors. Slides were tiled at 0.5 m/px and Macenko-normalized, yielding 20.4 million tiles. Tiles were embedded with two frozen pathology foundation models, UNI2-h and Virchow2. A gated attention-based multiple instance learning (ABMIL) network jointly regressed six RPPA pathway scores, including a DNA_damage composite of 11 DDR proteins. Performance was assessed by out-of-fold Spearman correlation under 5-fold, cancer-type-stratified, site-grouped cross-validation and compared against a baseline that predicts each patient's cancer-type mean. Predicted DNA_damage correlated with measured values ({rho} = 0.43 for both encoders) and exceeded the cancer-type baseline ({rho} = 0.31; {Delta} {rho} = +0.13). The signal held within cancer types (within-type {rho} = 0.29 for UNI2-h, 0.30 for Virchow2). With the original UNI encoder, it survived site-held-out folds with residualized targets (within-type {rho} = 0.26), and it vanished when targets were shuffled within cancer type (within-type {rho} [≤] 0.00 for all three encoders). All six pathway scores were predicted above baseline; Cell_cycle was strongest ({rho} {approx} 0.59). In interpretability analyses, the top 10 attention tiles per slide contained more tumor (+1.8 SD), larger tumor nuclei (+1.0 to +1.3 SD), and fewer lymphocytes (-0.6 SD) than the bottom 10 tiles; 13 of 14 morphometric features differed (q < 0.05). Attention agreed with Integrated Gradients (median {rho} {approx} 0.70). Routine H&E contains a moderate, reproducible signal of DDR protein abundance beyond cancer type, concentrated in tumor-dense regions with enlarged nuclei. Separating this signal from proliferation and predicting phosphorylated CHK1 and CHK2 directly are the next steps toward a functional, slide-based DDR biomarker.",
+      "authors": [
+        "Lane, S. P.",
+        "Zou, Y. S."
+      ],
+      "doi": "10.64898/2026.11.17.766760",
+      "first_seen": "2026-11-26",
+      "published": "2026-11-25",
+      "reasons": [
+        "deep learning",
+        "foundation model",
+        "protein"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.17.766760",
+      "title": "Deep Learning Prediction of DNA Damage Response Protein Signaling from H&E Histopathology and Reverse-Phase Protein Arrays in Pan-Gynecologic and Breast Cancers",
+      "topics": [
+        "Structure generation",
+        "Protein language models"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.17.766760"
     },
     "doi:10.64898/2026.11.17.767212": {
       "abstract": "Antibody-antigen structure prediction commonly relies on sampling a single co-folding predictor deeply and selecting its highest-confidence output using model-specific confidence scores. We introduce AbPoolRank, a predictor-agnostic structural selector that ranks mixed pools using cross-pose agreement, within-source reproducibility and interface geometry, without native confidence, predictor identities or predictor-specific parameters. On 103 cluster-disjoint, post-2021 antibody-antigen complexes from SAbDab2, three structures each from Boltz-2, Promera, Protenix-v2, ESMFold2-Fast and OpenDDE form a 15-structure pool that reaches 58.0% medium-or-better Success@1 (DockQ [≥] 0.49), exceeding confidence-based selection from every individual predictor sampled 100 times (26-52%). Existing ranking methods did not rescue deep single-predictor sampling or surpass our selector on mixed pools, with no method exceeding 51.5% on 100 structures from one co-folder and AbPoolRank matching the strongest single-structure methods while significantly outperforming consensus methods. AbPoolRank trained without one predictor lost at most 3.0 percentage points, and the frozen model accepted full MSA-conditioned ESMFold2, a sixth predictor absent from method development, without retraining or loss of accuracy. Diversification also improved the accuracy-compute frontier, with the 15-structure pool using 1.8-fold less aggregate GPU time than the most accurate single-predictor setting in our compute benchmark and 3.3-fold less than sampling that predictor 100 times. Together, these results show that shallow sampling across complementary co-folders, coupled with a confidence-free selector, provides an accurate and computationally efficient inference strategy for antibody-antigen structure prediction.",
