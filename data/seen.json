@@ -1218,6 +1218,12 @@
       "title": "CBAT-Net: a unified CNN–BiLSTM–MultiHead transformer architecture for joint Q3/Q8 protein secondary structure prediction",
       "url": "https://www.nature.com/articles/s41598-026-77507-4"
     },
+    "doi:10.1038/s41598-026-80097-w": {
+      "first_seen": "2026-11-27",
+      "source": "Sci Rep",
+      "title": "An efficient deep learning architecture for classification of SARS-CoV-2 variants using spike protein sequences",
+      "url": "https://www.nature.com/articles/s41598-026-80097-w"
+    },
     "doi:10.1038/s42003-026-10725-8": {
       "first_seen": "2026-09-09",
       "source": "Commun Biol",
@@ -1229,6 +1235,12 @@
       "source": "Commun Biol",
       "title": "Efficient structural information integration into protein language models with implicit mixture-of-experts ProBEiT",
       "url": "https://www.nature.com/articles/s42003-026-10816-6"
+    },
+    "doi:10.1038/s42003-026-11388-1": {
+      "first_seen": "2026-11-27",
+      "source": "Commun Biol",
+      "title": "Geometric and evolutionary deep learning prioritizes GPCR ligand interactions across the human metabolome",
+      "url": "https://www.nature.com/articles/s42003-026-11388-1"
     },
     "doi:10.1038/s43018-026-01194-3": {
       "first_seen": "2026-07-02",
@@ -2441,6 +2453,12 @@
       "source": "bioRxiv",
       "title": "APEs: Agentic Prediction of Epitopes to Guide Antibody-Antigen Structure Prediction",
       "url": "https://doi.org/10.64898/2026.11.23.768576"
+    },
+    "doi:10.64898/2026.11.25.762404": {
+      "first_seen": "2026-11-27",
+      "source": "bioRxiv",
+      "title": "Protein docking on DNA surfaces using de novo designed binders",
+      "url": "https://doi.org/10.64898/2026.11.25.762404"
     }
   }
 }

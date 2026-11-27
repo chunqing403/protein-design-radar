@@ -5391,6 +5391,28 @@
       ],
       "url": "https://www.nature.com/articles/s41598-026-77507-4"
     },
+    "doi:10.1038/s41598-026-80097-w": {
+      "abstract": "",
+      "authors": [
+        "Shikha Sharma",
+        "Rinkle Rani",
+        "Nidhi Kalra"
+      ],
+      "doi": "10.1038/s41598-026-80097-w",
+      "first_seen": "2026-11-27",
+      "published": "2026-11-26",
+      "reasons": [
+        "deep learning",
+        "protein"
+      ],
+      "source": "Sci Rep",
+      "source_id": "10.1038/s41598-026-80097-w",
+      "title": "An efficient deep learning architecture for classification of SARS-CoV-2 variants using spike protein sequences",
+      "topics": [
+        "General"
+      ],
+      "url": "https://www.nature.com/articles/s41598-026-80097-w"
+    },
     "doi:10.1038/s42003-026-10725-8": {
       "abstract": "",
       "authors": [
@@ -5445,6 +5467,29 @@
         "Protein language models"
       ],
       "url": "https://www.nature.com/articles/s42003-026-10816-6"
+    },
+    "doi:10.1038/s42003-026-11388-1": {
+      "abstract": "Abstract G protein-coupled receptors (GPCRs) are major drug targets, yet many orphan GPCRs lack well-characterized endogenous ligands, limiting the understanding of their physiological roles and therapeutic exploration. Here we show that G-LEAP, a deep learning framework integrating receptor sequence information with three-dimensional ligand structures, prioritizes receptor–ligand interactions. It performs well under random splits and when ligands or receptors are held out, and outperforms representative prior methods in paired comparisons. G-LEAP distinguishes active ligands from physicochemically matched decoys and rejects misleading docking hits in an independent test. Screening naturally occurring metabolites yields a catalog of more than 120 million predicted receptor–metabolite pairs, ranks known interactions highly, and identifies candidates for poorly characterized receptors. Structural modeling, molecular dynamics simulations, and tissue co-expression analyses support selected predictions. These results position G-LEAP as a scalable computational screening framework that generates testable GPCR–metabolite interaction hypotheses prior to pharmacological mode-of-action characterization, such as agonism versus antagonism.",
+      "authors": [
+        "Tomoya Sakuma",
+        "Yuki Otani",
+        "Hideyuki Shimizu"
+      ],
+      "doi": "10.1038/s42003-026-11388-1",
+      "first_seen": "2026-11-27",
+      "published": "2026-11-26",
+      "reasons": [
+        "deep learning",
+        "protein",
+        "sequence"
+      ],
+      "source": "Commun Biol",
+      "source_id": "10.1038/s42003-026-11388-1",
+      "title": "Geometric and evolutionary deep learning prioritizes GPCR ligand interactions across the human metabolome",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://www.nature.com/articles/s42003-026-11388-1"
     },
     "doi:10.1038/s43588-026-01010-z": {
       "abstract": "Protein language models, as well as models that incorporate structural information or homologous sequences, estimate the sequence likelihood p(sequence), which reflects the protein fitness landscape and is commonly used in mutation effect prediction and protein design. It is widely believed in deep learning field that larger models perform better across tasks. However, for fitness prediction, language model performance declines beyond a certain size, raising concerns about their scalability. Here we showed that model size, training dataset and stochastic elements can bias the predicted p(sequence) away from real fitness. Model performance on fitness prediction depends on how well p(sequence) matches evolutionary patterns in homologs, which is best achieved at a moderate p(sequence) level for most proteins. At extreme predicted wild-type sequence likelihoods, models predict uniformly low or high likelihoods for nearly all mutations, failing to reflect the real fitness landscape. Notably, larger models tend to predict proteins with higher p(sequence), which may exceed the moderate range and thus reduce performance. Our findings clarify the scaling behavior of protein models on fitness prediction and provide practical guidelines for their application and future development.",
@@ -10217,7 +10262,6 @@
       "abstract": "We develop an All-atom Structure Tokenizer that compresses biomolecular geometry into discrete structural tokens and achieves high-accuracy all-atom reconstruction. A hierarchical geometric encoder and finite scalar quantization map chemical units to a shared vocabulary of 8,192 tokens, while a joint coordinate de-tokenizer reconstructs backbone, side-chain, nucleic-acid, and ligand heavy atoms. The tokenizer achieves all-atom lDDT scores of 0.832 and 0.835 on CASP14 and CASP15, respectively. Building on this tokenizer, we train AtomLM-9b, an autoregressive language model based on Qwen3.5-9B that predicts structural tokens from molecular identities and connectivity and decodes them into complete atomic structures. We demonstrate, for the first time, protein structure prediction performance comparable to AlphaFold 3 with an all-atom-tokenizer-based structural language model: on the FoldBench protein-protein task, AtomLM-9b achieves a success rate of 75.01%, compared with the published AlphaFold 3 result of 72.93%. These results establish discrete all-atom tokenization as an effective interface between high-fidelity atomic reconstruction and language-model-based structure prediction.",
       "authors": [
         "Yan, J.",
-        "Liu, S.",
         "Xie, D.",
         "Wang, Z.",
         "Xu, M.",
@@ -10225,7 +10269,7 @@
       ],
       "doi": "10.64898/2026.11.03.763913",
       "first_seen": "2026-11-05",
-      "published": "2026-11-09",
+      "published": "2026-11-26",
       "reasons": [
         "structure prediction",
         "AlphaFold",
@@ -11252,6 +11296,38 @@
         "Experimental validation"
       ],
       "url": "https://doi.org/10.64898/2026.11.23.768576"
+    },
+    "doi:10.64898/2026.11.25.762404": {
+      "abstract": "Positioning proteins on DNA-functionalized surfaces offers a way to organize catalytic, recognition and signaling activities across materials from synthetic particles to programmable nanostructures. However, site-specific attachment typically requires protein-oligonucleotide conjugation. Here we adapt a small, de novo designed protein that binds a six-base-pair sequence from one duplex face into a genetically encoded surface adapter. We define geometric constraints near blunt ends, hairpin loops and crossover junctions, and identify linker and site-spacing combinations that increase tandem cis-dimer affinity. In synthetic macrophage receptors, these dimers trigger phagocytosis of DNA-coated beads, preserve sensitivity to origami ligand spacing, and remain active after a 24-hour delay when DNA-conjugated receptors decline. We also design trans-dimers bridging neighboring origami helices to dock fluorescent proteins, enzymes, an antibody fragment and SpyCatcher cargo. Together, these design rules and binding modes establish a modular framework for genetically encoded protein-DNA interfacing that should generalize to new de novo binders.",
+      "authors": [
+        "Pradeep Narayanan, R.",
+        "Snyder, E.",
+        "Pham, A.",
+        "Gupta, O.",
+        "Raguveer, S.",
+        "Shen, K.",
+        "Glasscock, C. J.",
+        "Morrissey, M.",
+        "Douglas, S. M."
+      ],
+      "doi": "10.64898/2026.11.25.762404",
+      "first_seen": "2026-11-27",
+      "published": "2026-11-26",
+      "reasons": [
+        "de novo design",
+        "protein",
+        "antibody",
+        "binding",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.25.762404",
+      "title": "Protein docking on DNA surfaces using de novo designed binders",
+      "topics": [
+        "Binders and therapeutics",
+        "Enzymes and function"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.25.762404"
     }
   }
 }

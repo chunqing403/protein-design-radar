@@ -7,19 +7,15 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-11-26** (`2026-11-26T08:33:47Z`)
+Updated: **2026-11-27** (`2026-11-27T08:47:07Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Zero-Shot Generation of Protein Conformational Ensembles Through AlphaFold Latent Flooding](https://doi.org/10.64898/2026.04.16.718914)<br><sub>QIAN, R., Zhan, R., Song, Z. et al.</sub> | bioRxiv<br>2026-11-25 | Enzymes and function, Experimental validation |
-| 2 | [Deep Learning Prediction of DNA Damage Response Protein Signaling from H&E Histopathology and Reverse-Phase Protein Arrays in Pan-Gynecologic and Breast Cancers](https://doi.org/10.64898/2026.11.17.766760)<br><sub>Lane, S. P., Zou, Y. S.</sub> | bioRxiv<br>2026-11-25 | Structure generation, Protein language models |
-| 3 | [De novo design of high-potency dual-target therapeutic peptides with ORIDTP](https://www.nature.com/articles/s41586-026-11338-1)<br><sub>Tianxu Lv, Bing He, Lei Guan et al.</sub> | Nature<br>2026-11-25 | Binders and therapeutics |
-| 4 | [Biophysically grounded deep learning improves protein–protein ΔΔG prediction](https://dx.plos.org/10.1371/journal.pcbi.1014965)<br><sub>Jonathan Feldman, Dianzhuo Wang, Antoine Maechler et al.</sub> | PLoS Comput Biol<br>2026-11-25 | Sequence design, Protein language models |
-| 5 | [Single-sequence, structure-free allosteric residue prediction with protein language models](https://linkinghub.elsevier.com/retrieve/pii/S2405471226002668)<br><sub>Gokul R. Kannan, Chu Zheng, Brian L. Hie et al.</sub> | Cell Systems<br>2026-11 | Protein language models |
-| 6 | [Protein sequence domain annotation using a language model.](https://pubmed.ncbi.nlm.nih.gov/43084639/)<br><sub>Sarkar A, Krishnan K, Eddy SR</sub> | PubMed<br>2026 Nov 25 | Protein language models |
-| 7 | [Deep Learning-Initiated Closed-Loop Engineering of Brazzein for Enhanced Sweet-Taste Receptor Activation.](https://pubmed.ncbi.nlm.nih.gov/43082108/)<br><sub>Liu Y, Tan Y, Zhong B et al.</sub> | PubMed<br>2026 Nov 25 | Structure generation |
+| 1 | [Protein docking on DNA surfaces using de novo designed binders](https://doi.org/10.64898/2026.11.25.762404)<br><sub>Pradeep Narayanan, R., Snyder, E., Pham, A. et al.</sub> | bioRxiv<br>2026-11-26 | Binders and therapeutics, Enzymes and function |
+| 2 | [An efficient deep learning architecture for classification of SARS-CoV-2 variants using spike protein sequences](https://www.nature.com/articles/s41598-026-80097-w)<br><sub>Shikha Sharma, Rinkle Rani, Nidhi Kalra</sub> | Sci Rep<br>2026-11-26 | General |
+| 3 | [Geometric and evolutionary deep learning prioritizes GPCR ligand interactions across the human metabolome](https://www.nature.com/articles/s42003-026-11388-1)<br><sub>Tomoya Sakuma, Yuki Otani, Hideyuki Shimizu</sub> | Commun Biol<br>2026-11-26 | Binders and therapeutics |
 
 ### Paper Directory / 文献目录
 
@@ -28,10 +24,10 @@ Updated: **2026-11-26** (`2026-11-26T08:33:47Z`)
 | [Structure Generation / 结构生成](#paper-category-structure-generation) | 92 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 43 |
 | [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 115 |
-| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 71 |
+| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 73 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 20 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 7 |
-| [General / 综合](#paper-category-general) | 42 |
+| [General / 综合](#paper-category-general) | 43 |
 
 ### Categorized Paper Library / 分类文献库
 
@@ -55,7 +51,7 @@ Updated: **2026-11-26** (`2026-11-26T08:33:47Z`)
 - [PFM: perturbed flow matching for structure-based drug design.](https://pubmed.ncbi.nlm.nih.gov/43006909/) (PubMed, 2026 Nov 10; first seen 2026-11-11; Structure generation)
 - [StableProt: Structure-Aware Deep Learning for Protein Thermostability (Tm) and Environmental Adaptation (OGT) Prediction](https://doi.org/10.64898/2026.11.06.764833) (bioRxiv, 2026-11-08; first seen 2026-11-09; Structure generation, Enzymes and function)
 - [Generative Latent Priors for Interpreting and Steering Protein Language Models](http://arxiv.org/abs/2611.09818v1) (arXiv, 2026-11-06; first seen 2026-11-09; Structure generation, Protein language models)
-- [All-Atom Structure Tokenizer: AtomLM-9b for Biomolecular Structure Prediction](https://doi.org/10.64898/2026.11.03.763913) (bioRxiv, 2026-11-09; first seen 2026-11-05; Structure generation)
+- [All-Atom Structure Tokenizer: AtomLM-9b for Biomolecular Structure Prediction](https://doi.org/10.64898/2026.11.03.763913) (bioRxiv, 2026-11-26; first seen 2026-11-05; Structure generation)
 - [AlphaFold 3 Prediction Accuracy and Reliability across RNA Structures and Protein-RNA Interfaces](https://doi.org/10.64898/2026.11.02.763690) (bioRxiv, 2026-11-04; first seen 2026-11-05; Structure generation)
 - [CryoID2: deep learning-enhanced identification of protein and RNA from cryoEM maps](https://doi.org/10.64898/2026.11.03.764069) (bioRxiv, 2026-11-04; first seen 2026-11-05; Structure generation, Experimental validation)
 - [Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets.](https://pubmed.ncbi.nlm.nih.gov/43070950/) (PubMed, 2026 Nov 23; first seen 2026-11-04; Structure generation, Enzymes and function)
@@ -298,8 +294,10 @@ Updated: **2026-11-26** (`2026-11-26T08:33:47Z`)
 - [Evaluating Protein Language Model Embeddings for Viral Clade Assignment.](https://pubmed.ncbi.nlm.nih.gov/42011844/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Protein language models)
 
 <a id="paper-category-binders-and-therapeutics"></a>
-#### Binders & Therapeutics / 结合蛋白与治疗 (71)
+#### Binders & Therapeutics / 结合蛋白与治疗 (73)
 
+- [Protein docking on DNA surfaces using de novo designed binders](https://doi.org/10.64898/2026.11.25.762404) (bioRxiv, 2026-11-26; first seen 2026-11-27; Binders and therapeutics, Enzymes and function)
+- [Geometric and evolutionary deep learning prioritizes GPCR ligand interactions across the human metabolome](https://www.nature.com/articles/s42003-026-11388-1) (Commun Biol, 2026-11-26; first seen 2026-11-27; Binders and therapeutics)
 - [De novo design of high-potency dual-target therapeutic peptides with ORIDTP](https://www.nature.com/articles/s41586-026-11338-1) (Nature, 2026-11-25; first seen 2026-11-26; Binders and therapeutics)
 - [APEs: Agentic Prediction of Epitopes to Guide Antibody-Antigen Structure Prediction](https://doi.org/10.64898/2026.11.23.768576) (bioRxiv, 2026-11-24; first seen 2026-11-25; Binders and therapeutics, Experimental validation)
 - [LICA: A Multiview Relation-Aware Equivariant Graph Neural Network with Interfacial Atomic-Pair Attention for Protein–Ligand Binding Affinity Prediction](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02767/5475150/LICA-A-Multiview-Relation-Aware-Equivariant-Graph) (Journal of Chemical Information and Modeling, 2026-11-23; first seen 2026-11-24; Binders and therapeutics)
@@ -408,8 +406,9 @@ Updated: **2026-11-26** (`2026-11-26T08:33:47Z`)
 - [Transferable Implicit Solvent Machine Learning Potential for Drugs and Proteins Approaching Ab Initio Accuracy](http://arxiv.org/abs/2607.10887v1) (arXiv, 2026-07-12; first seen 2026-07-14; Experimental validation)
 
 <a id="paper-category-general"></a>
-#### General / 综合 (42)
+#### General / 综合 (43)
 
+- [An efficient deep learning architecture for classification of SARS-CoV-2 variants using spike protein sequences](https://www.nature.com/articles/s41598-026-80097-w) (Sci Rep, 2026-11-26; first seen 2026-11-27; General)
 - [EnsemblePAE: A PAE-Guided Structure-Based Model for Efficient Sampling of Protein Conformational Ensembles from AlphaFold Predictions](https://pubs.acs.org/jctcce/article/doi/10.1021/acs.jctc.6c01861/5474389/EnsemblePAE-A-PAE-Guided-Structure-Based-Model-for) (Journal of Chemical Theory and Computation, 2026-11-21; first seen 2026-11-21; General)
 - [ProtFlap: Structure-based Deep Learning Prediction of Protein Flexibility from Atomic Energy Networks](https://doi.org/10.64898/2026.11.13.766391) (bioRxiv, 2026-11-16; first seen 2026-11-17; General)
 - [Single vegetable soybean kernel protein content determination using near-infrared hyperspectral imaging with explainable machine and deep learning](https://linkinghub.elsevier.com/retrieve/pii/S0889157526008471) (Journal of Food Composition and Analysis, 2026-11; first seen 2026-11-17; General)
@@ -455,7 +454,7 @@ Updated: **2026-11-26** (`2026-11-26T08:33:47Z`)
 
 ### Archive
 
-- [Daily report for 2026-11-26](outputs/daily/2026-11-26.md)
+- [Daily report for 2026-11-27](outputs/daily/2026-11-27.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->
