@@ -2418,6 +2418,12 @@
       "title": "Benchmarking Machine Learning Methods for Antimicrobial Peptide Prediction and Discovery in Ancient Microbiomes",
       "url": "https://doi.org/10.64898/2026.11.17.767431"
     },
+    "doi:10.64898/2026.11.18.767501": {
+      "first_seen": "2026-11-28",
+      "source": "bioRxiv",
+      "title": "AI-Driven Prediction of Drug-Target Interactions for New Chemical Entities",
+      "url": "https://doi.org/10.64898/2026.11.18.767501"
+    },
     "doi:10.64898/2026.11.19.767884": {
       "first_seen": "2026-11-21",
       "source": "bioRxiv",
@@ -2459,6 +2465,12 @@
       "source": "bioRxiv",
       "title": "Protein docking on DNA surfaces using de novo designed binders",
       "url": "https://doi.org/10.64898/2026.11.25.762404"
+    },
+    "doi:10.64898/2026.11.25.769162": {
+      "first_seen": "2026-11-28",
+      "source": "bioRxiv",
+      "title": "A Benchmark for Generative Modeling of High-Dimensional Enzyme Kinetic Parameters of Metabolic Networks",
+      "url": "https://doi.org/10.64898/2026.11.25.769162"
     }
   }
 }

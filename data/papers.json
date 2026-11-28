@@ -11143,6 +11143,27 @@
       ],
       "url": "https://doi.org/10.64898/2026.11.17.767431"
     },
+    "doi:10.64898/2026.11.18.767501": {
+      "abstract": "BackgroundModels that Ranking compounds may improve efficiency in drug discovery; however, due to similar chemistry in train/test sets, performance is often measured using random data splits. Here, we assess the predictive performance on completely novel compounds. MethodExact Ki values from BindingDB v202609 were used to create a dataset of 421,968 unique ligand-protein interactions. Interactions were defined as active if Ki [≤] 100 nM (53% active). Fingerprints (MACCS, ECFP4/ECFP6), six physicochemical properties, nine ADMET-AI predicted properties and amino acid composition of proteins were used as features, and interactions were classified with XGBoost. Thresholds were optimised on the validation set. External validation was performed using 1,524 target-compound pairs with no exact match in BindingDB. Compounds were defined as active if pChEMBL [≥] 6. ResultsUsing all three fingerprints, the best performance was achieved with ECFP6 (ROC-AUC 0.9125 [95%CI: 0.9105-0.9145], PR-AUC 0.9222, MCC 0.6613) on 84,394 hidden interactions. Performance dropped significantly on external validation with novel compounds. The lowest drop was seen with ECFP6, with ROC-AUC 0.8040 and MCC 0.4701. All three fingerprints showed a decrease in performance. Performance decreased significantly (by [~]0.11 ROC-AUC and [~]0.19 MCC) when applied to novel compounds compared to performance in random splits. Uncertainty in performance is much less ([~]{+/-}0.02). ConclusionGradient boosting using fingerprints retains some predictive performance in novel compounds. However, performance in random splits overestimates performance in external validation. This is due to several factors including chemical novelty, mismatch between classes and mismatch between ADMET features in train/validation sets. This is discussed",
+      "authors": [
+        "Rontala, V.",
+        "Singh, B."
+      ],
+      "doi": "10.64898/2026.11.18.767501",
+      "first_seen": "2026-11-28",
+      "published": "2026-11-27",
+      "reasons": [
+        "AI-driven",
+        "protein"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.18.767501",
+      "title": "AI-Driven Prediction of Drug-Target Interactions for New Chemical Entities",
+      "topics": [
+        "General"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.18.767501"
+    },
     "doi:10.64898/2026.11.19.767884": {
       "abstract": "Interpretability methods describe what a network has learned, yet their claims are rarely tested against model-independent ground truth. We argue that proteins are an ideal modality for interpretability since curators annotate functional sites residue by residue. Across three ESMC protein language models (300M-6B parameters), we show that conclusions depend on where models are read, how concepts are decoded, which units are examined, and how they are scored. Concepts become linearly readable along depth long before erasure impairs masked-token prediction, and 20-fold scaling shifts concept depth more than peak score. Most of a nonlinear probe's lead over a linear one reflects fitting and readout shape rather than nonlinear encoding. Over whole proteins, saturated metrics render feed-forward neurons indistinguishable from random rotations. At annotated residues, dual-signed neuron poles identify 2.5-5.4 times as many concepts as rotations without training, though sparse autoencoders identify more. Without held-out validation, however, shuffled annotations label nearly every latent, and causal reliance emerges in neuron groups rather than single poles. Reading selected intra-block states exposes binding and active sites that stream probes read poorly and lifts a simple probe 5% above the best published MCC on a leakage-controlled interaction benchmark. We recommend reading a model directly against annotation, scoring units where they fire with a measure that is not saturated, and training a dictionary only where it adds coverage.",
       "authors": [
@@ -11328,6 +11349,31 @@
         "Enzymes and function"
       ],
       "url": "https://doi.org/10.64898/2026.11.25.762404"
+    },
+    "doi:10.64898/2026.11.25.769162": {
+      "abstract": "Large-scale kinetic models predict how metabolism responds to genetic and environmental perturbations, but building them at scale is limited by the scarcity of experimentally determined enzyme kinetic parameters. Generative machine learning has been proposed to address this bottleneck, yet prior work has each introduced a single, bespoke architecture, leaving open which generative paradigm suits this problem and why. We introduce a benchmark suite for generative modeling of high-dimensional enzyme kinetic parameter sets: labeled datasets of kinetically feasible Escherichia coli models paired with a mechanistically grounded evaluation harness that scores generated ensembles on dynamical stability and agreement with experimentally observed phenotypes, rather than statistical realism alone. Using it, we compare three standard architectures at matched capacity, a conditional variational autoencoder, a Wasserstein GAN with gradient penalty, and a RealNVP normalizing flow, each under two conditioning schemes (a discrete high/low label and a continuous, graded key-performance-indicator target), across a difficulty ladder from one mutant phenotype to a stringent class of nine reproduced jointly. Two findings stand out. The architectures trace a consistent concentration-exploration trade-off, the VAE concentrating, the flow exploring and extrapolating, the GAN in between, but this ordering is overturned at high stringency by the conditioning scheme: at the joint class, continuous targets reach 33 to 117-fold enrichment over random sampling for every architecture, whereas discrete labels stay at 1.3 to 15-fold. Beyond the comparison, the suite is an accessible, mechanistically validated reference task for groups outside the kinetic-modeling community to benchmark their own generative algorithms.",
+      "authors": [
+        "Xenios, S.",
+        "Doulaveris, A.",
+        "Mexis, K.",
+        "Kokossis, A."
+      ],
+      "doi": "10.64898/2026.11.25.769162",
+      "first_seen": "2026-11-28",
+      "published": "2026-11-27",
+      "reasons": [
+        "generative model",
+        "stability",
+        "enzyme"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.25.769162",
+      "title": "A Benchmark for Generative Modeling of High-Dimensional Enzyme Kinetic Parameters of Metabolic Networks",
+      "topics": [
+        "Structure generation",
+        "Enzymes and function"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.25.769162"
     }
   }
 }

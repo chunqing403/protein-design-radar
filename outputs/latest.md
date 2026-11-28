@@ -1,38 +1,29 @@
-# Protein Design Paper Radar - 2026-11-27
+# Protein Design Paper Radar - 2026-11-28
 
-Generated on 2026-11-27T08:47:07Z.
+Generated on 2026-11-28T08:00:00Z.
 
-Found 3 recommended papers.
+Found 2 recommended papers.
 
 ## Highlights
 
-### 1. Protein docking on DNA surfaces using de novo designed binders
+### 1. A Benchmark for Generative Modeling of High-Dimensional Enzyme Kinetic Parameters of Metabolic Networks
 
-- **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-11-26
-- **Authors:** Pradeep Narayanan, R., Snyder, E., Pham, A. et al.
-- **Topics:** Binders and therapeutics, Enzymes and function
-- **Why it matched:** de novo design, protein, antibody, binding, sequence
-- **Link:** https://doi.org/10.64898/2026.11.25.762404
-- **DOI:** 10.64898/2026.11.25.762404
+- **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-11-27
+- **Authors:** Xenios, S., Doulaveris, A., Mexis, K. et al.
+- **Topics:** Structure generation, Enzymes and function
+- **Why it matched:** generative model, stability, enzyme
+- **Link:** https://doi.org/10.64898/2026.11.25.769162
+- **DOI:** 10.64898/2026.11.25.769162
 
-Positioning proteins on DNA-functionalized surfaces offers a way to organize catalytic, recognition and signaling activities across materials from synthetic particles to programmable nanostructures. However, site-specific attachment typically requires protein-oligonucleotide conjugation. Here we adapt a small, de novo designed protein that binds a...
+Large-scale kinetic models predict how metabolism responds to genetic and environmental perturbations, but building them at scale is limited by the scarcity of experimentally determined enzyme kinetic parameters. Generative machine learning has been proposed to address this bottleneck, yet prior work has each introduced a single, bespoke architecture,...
 
-### 2. Geometric and evolutionary deep learning prioritizes GPCR ligand interactions across the human metabolome
+### 2. AI-Driven Prediction of Drug-Target Interactions for New Chemical Entities
 
-- **Status:** NEW | **Source:** Commun Biol | **Date:** 2026-11-26
-- **Authors:** Tomoya Sakuma, Yuki Otani, Hideyuki Shimizu
-- **Topics:** Binders and therapeutics
-- **Why it matched:** deep learning, protein, sequence
-- **Link:** https://www.nature.com/articles/s42003-026-11388-1
-- **DOI:** 10.1038/s42003-026-11388-1
-
-Abstract G protein-coupled receptors (GPCRs) are major drug targets, yet many orphan GPCRs lack well-characterized endogenous ligands, limiting the understanding of their physiological roles and therapeutic exploration. Here we show that G-LEAP, a deep learning framework integrating receptor sequence information with three-dimensional ligand structures,...
-
-### 3. An efficient deep learning architecture for classification of SARS-CoV-2 variants using spike protein sequences
-
-- **Status:** NEW | **Source:** Sci Rep | **Date:** 2026-11-26
-- **Authors:** Shikha Sharma, Rinkle Rani, Nidhi Kalra
+- **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-11-27
+- **Authors:** Rontala, V., Singh, B.
 - **Topics:** General
-- **Why it matched:** deep learning, protein
-- **Link:** https://www.nature.com/articles/s41598-026-80097-w
-- **DOI:** 10.1038/s41598-026-80097-w
+- **Why it matched:** AI-driven, protein
+- **Link:** https://doi.org/10.64898/2026.11.18.767501
+- **DOI:** 10.64898/2026.11.18.767501
+
+BackgroundModels that Ranking compounds may improve efficiency in drug discovery; however, due to similar chemistry in train/test sets, performance is often measured using random data splits. Here, we assess the predictive performance on completely novel compounds. MethodExact Ki values from BindingDB v202609 were used to create a dataset of 421,968 unique...
