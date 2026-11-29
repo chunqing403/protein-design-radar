@@ -39,7 +39,7 @@
     "0495ff7d1055b2b3d2df55e77ca0091c286eefe2": {
       "category": "产业动态",
       "first_seen": "2026-09-29",
-      "published": "2026-09-21",
+      "published": "2026-11-02",
       "source": "Fortune Business Insights",
       "summary": "Protein Engineering Market Size, Share, Growth, Report, 2034 Fortune Business Insights",
       "title": "Protein Engineering Market Size, Share, Growth, Report, 2034",
@@ -188,6 +188,15 @@
       "summary": "Nvidia unveils protein design model, expands healthcare AI tools Investing.com",
       "title": "Nvidia unveils protein design model, expands healthcare AI tools",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUWY4YkhBa0xXbHZqSTNxUWkxT082dEVqbzR2cGtuYmlXczQ1d1lRWkw2bXY4dUxnejhZQ2pNcmNJdl91cHVGSGpYRkh6MXZ0c0xrRFNCdUR5S2tNR0RGUTF0U3NURFZXakswOVlxandzNWhkVTAxWjE0WERFbFlFejJpUUxvcldxbldXSHR3SFJwS0VvNWZUZ3dXWWkzaUpKQ1hVcTh5T0hiNTBmdE81Z19lcVlaNU90QXVvbg?oc=5"
+    },
+    "11cf21b43a2f4cef05e411bb8d8e802ec26bb844": {
+      "category": "产业动态",
+      "first_seen": "2026-11-29",
+      "published": "2026-11-27",
+      "source": "CASRAI",
+      "summary": "OpenAI GPT-6 protein designs: 35 of 322 bind CASRAI",
+      "title": "OpenAI GPT-6 protein designs: 35 of 322 bind",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlFfVXVWQXFWRkxxZElZd2VXc09wYnh5SDR1NElveWZaTWg3TUhPREhyMXliTTNJXzA1R3J6cGwyZy0tRkJjRWg0NGhpZUItbzlUdzZvSXVDNU5TSG10OU9Lc1FubnJodXRJdjFQanBtUE1oMkJ0aXdlaXRPLW8ydUFWNzMzdkVX?oc=5"
     },
     "12406dacec6f62868ac7fb4e7755dbcf40002834": {
       "category": "产业动态",
@@ -2340,6 +2349,15 @@
       "title": "Boltz",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ld2tzVVJvaElGVGJaaGZGczZkSmo1OFQ4a05VV29YRVFUQ1doU0cwOHRxOF8tNmNDVjZaQ1lXbmRrZDBUSDlMdjRnckU4X3V6ZFk5cFVqcHdmV202ZzNPNQ?oc=5"
     },
+    "e2e24a5e827586c7070fad297ab89699a1e9d578": {
+      "category": "产业动态",
+      "first_seen": "2026-11-29",
+      "published": "2026-11-28",
+      "source": "Medium",
+      "summary": "AI Just Entered Protein Design. What Happens When Machines Start Creating the Building Blocks of Life? Medium",
+      "title": "AI Just Entered Protein Design. What Happens When Machines Start Creating the Building Blocks of Life?",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR1dTWnQwZWd2aGpZdFRNMnQ3UnZfNVNaMXhpZWIwQ1lmanJ4eExIdEJmZWtFb1dONWE2ZTlRMFFvMXhET19JZHM4WHRXREJOTndUbDUtTWJUQkNocV9NRkRTOHhWVWducFhYZkYxOG40Y3FHRkFCaWF1ckJWemRQVXZOUFdqa2ZhQURSWVJiSklHUQ?oc=5"
+    },
     "e2eced612a472aaa22a73276d23217294b3ce307": {
       "category": "产业动态",
       "first_seen": "2026-10-24",
@@ -2611,5 +2629,5 @@
       "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.5.1"
     }
   },
-  "updated_at": "2026-11-28T08:00:02+00:00"
+  "updated_at": "2026-11-29T07:40:12+00:00"
 }

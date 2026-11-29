@@ -5413,6 +5413,31 @@
       ],
       "url": "https://www.nature.com/articles/s41598-026-80097-w"
     },
+    "doi:10.1038/s41598-026-81809-y": {
+      "abstract": "",
+      "authors": [
+        "Bihter Das",
+        "Sahin Atakan Emre",
+        "Sinem Akyol",
+        "Harun Uslu",
+        "Bunyamin Goktas",
+        "Venhar Celik"
+      ],
+      "doi": "10.1038/s41598-026-81809-y",
+      "first_seen": "2026-11-29",
+      "published": "2026-11-28",
+      "reasons": [
+        "AI-driven",
+        "binding"
+      ],
+      "source": "Sci Rep",
+      "source_id": "10.1038/s41598-026-81809-y",
+      "title": "AI-driven design of plastic-binding peptides toward analytical recognition of multiple microplastic types",
+      "topics": [
+        "General"
+      ],
+      "url": "https://www.nature.com/articles/s41598-026-81809-y"
+    },
     "doi:10.1038/s42003-026-10725-8": {
       "abstract": "",
       "authors": [
@@ -11292,6 +11317,63 @@
       ],
       "url": "https://doi.org/10.64898/2026.11.20.768091"
     },
+    "doi:10.64898/2026.11.22.768079": {
+      "abstract": "Antibiotic resistance poses a major global health threat, underscoring the need for faster approaches to antimicrobial discovery. Antimicrobial peptides (AMPs) are promising therapeutic candidates, but experimental activity screening remains costly and time-consuming. We introduce TW-GMProt, a trust-weighted semi-supervised gated modulation protein language model for quantitative AMP activity prediction. It integrates pretrained protein language model representations with convolutional neural networks through a gated modulation strategy, complemented by biophysical priors. To address the scarcity of experimental data, the framework further employs trust-weighted semi-supervised learning to leverage a large collection of unlabeled antimicrobial peptides through pseudo-labeling. For minimum inhibitory concentration (MIC) prediction against Escherichia coli, TW-GMProt achieved an RMSE of 0.434, Kendalls{tau} of 0.582, R2 of 0.622, and Pearsons r of 0.792. Compared with MSCMamba, these results correspond to a significant reduction of over 17% lower RMSE (p = 1.95 x 10-3), over 25% higher Kendalls{tau} , over 30% higher R2, and more than 15% higher Pearson correlation. Comparable predictive performance was observed for Staphylococcus aureus, supporting the applicability of the framework across Gram-negative and Gram-positive bacteria. These results demonstrate that combining gated multimodal representation learning with trust-weighted semi-supervised training provides an effective strategy for AMP activity prediction.",
+      "authors": [
+        "Bist, P. S.",
+        "Rajapakse, J. C."
+      ],
+      "doi": "10.64898/2026.11.22.768079",
+      "first_seen": "2026-11-29",
+      "published": "2026-11-28",
+      "reasons": [
+        "protein language model",
+        "protein",
+        "peptide"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.22.768079",
+      "title": "TW-GMProt: Trust-Weighted Semi-Supervised Gated Modulation Protein Language Model for Antimicrobial Peptide Activity Prediction",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.22.768079"
+    },
+    "doi:10.64898/2026.11.22.768393": {
+      "abstract": "Targeted protein degradation is a powerful strategy for manipulating protein abundance and function, but developing protein-based degraders typically requires laborious screening and optimization of target-specific binders. Recent advances in de novo protein design offer a promising route to accelerate degrader development, although computationally designed binders often exhibit variable binding activity and require extensive experimental validation. Here, we developed a rapid screening platform that couples cell-free protein synthesis (CFPS) with enzyme-linked immunosorbent assays (ELISA) to identify functional miniprotein binders directly from computational designs. Using {beta}-catenin as a model target, we screened 93 de novo designed minibinders for expression and binding activity in less than three days, identifying six candidates with half-maximal effective concentrations below 500 nM. Two lead minibinders exhibited binding affinities of 299 and 335 nM and, without further affinity maturation, were fused to an engineered E3 ubiquitin ligase to generate functional protein degraders. These constructs reduced cytosolic {beta}-catenin levels by approximately 80% and 60%, respectively, and suppressed {beta}-catenin-dependent transcriptional activity in mammalian cells. These findings demonstrate that moderate-affinity, computationally designed minibinders can support effective targeted protein degradation without iterative binder optimization. More broadly, our integrated design and screening workflow provides a rapid and accessible approach for converting de novo protein binders into functional intracellular degraders.",
+      "authors": [
+        "Bandi, C. K.",
+        "Bidstrup, E. J.",
+        "Colina, D.",
+        "Bunyatov, M. I.",
+        "Donahue, T. C.",
+        "Chuquitarco, G.",
+        "Lai, W. K. M.",
+        "DeLisa, M. P."
+      ],
+      "doi": "10.64898/2026.11.22.768393",
+      "first_seen": "2026-11-29",
+      "published": "2026-11-28",
+      "reasons": [
+        "protein design",
+        "de novo protein",
+        "experimental validation",
+        "de novo design",
+        "affinity maturation",
+        "miniprotein"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.22.768393",
+      "title": "Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders",
+      "topics": [
+        "Binders and therapeutics",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.22.768393"
+    },
     "doi:10.64898/2026.11.23.768576": {
       "abstract": "Antibody-antigen complex prediction remains difficult because the surface recognized by a specific antibody is often uncertain, and model confidence may not distinguish alternative poses. We developed APEs (Agentic Prediction of Epitopes for Structure Prediction), an agentic system that retrieves public evidence, interprets predicted antibody and antigen structures, and produces ranked residue-level epitope hypotheses. For retrospective evaluation, web retrieval was restricted to sources released before each CASP target entry date. Across eight CASP16 and six released CASP17 targets, the top-ranked patch reached residue precision of at least 0.5 for nine of 14 targets. We then used the predicted epitopes to steer additional Protenix-v1 sampling and to compare steered finalists with the highest ipSAE unsteered model. The retrospective best selection across three independent router calls increased mean DockQ from 0.306 to 0.375; DockQ increased from 0.089 to 0.679 for H2321 and from 0.005 to 0.379 for H2346. These results show that publicly available evidence specific to the target antibody-antigen complex can serve as an inference-time signal for epitope localization, guided complex sampling, and model selection. We also release predictions for CASP17 targets whose experimental structures had not been released when the predictions were finalized, providing a prospective test of APEs (https://github.com/CSSB-SNU/ape).",
       "authors": [
@@ -11374,6 +11456,99 @@
         "Enzymes and function"
       ],
       "url": "https://doi.org/10.64898/2026.11.25.769162"
+    },
+    "doi:10.64898/2026.11.25.769346": {
+      "abstract": "Protein engineering often requires improving one property while preserving others across multiple regions or molecular states. An aggregate score can reveal a poor design yet offer little guidance about which decision to revise. We introduce DASTevolve, which represents a design task as two linked abstract syntax trees. The functional tree specifies objectives and state relationships, and its links to the structural tree identify where edits are permitted for each objective. A large language model (LLM), as inspired by the recent works on coding agents, proposes program revisions from evaluation feedback, and a sequence optimizer searches within the compiled constraints. In an -synuclein binder-design ablation with 2,000 candidate evaluations per method, the best feasible DASTevolve candidate achieved an ESMFold binder-chain confidence score (pLDDT) of 63.1, compared with 52.9 for the strongest of three controls, a single-tree controller. In an enzyme-scaffold redesign comparison with one retained trajectory per condition, four of the first ten accepted proposals under region- and objective-specific feedback revised editing rules or functional mappings. Neither control trajectory showed such revisions over the same window. Additional case studies illustrate how the representation accommodates antibody design, peptide selectivity, and ligand-responsive design. Together, these results show how an LLM can use evaluation feedback to revise an executable protein design program while preserving a traceable link from functional objectives to individual sequence edits.",
+      "authors": [
+        "Zhao, Y.",
+        "Gao, Z.",
+        "Wang, J.",
+        "Wang, K.",
+        "Chen, J.",
+        "Gu, C.",
+        "Heng, P.-A.",
+        "Hsieh, C.-Y."
+      ],
+      "doi": "10.64898/2026.11.25.769346",
+      "first_seen": "2026-11-29",
+      "published": "2026-11-28",
+      "reasons": [
+        "protein design",
+        "protein engineering",
+        "antibody design",
+        "protein",
+        "peptide",
+        "enzyme"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.25.769346",
+      "title": "DASTevolve: Evolving executable protein-design programs with large language models",
+      "topics": [
+        "Binders and therapeutics",
+        "Enzymes and function"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.25.769346"
+    },
+    "doi:10.64898/2026.11.26.769339": {
+      "abstract": "Protein language model (PLM) embeddings are a common representation for enzyme engineering tasks. PLMs are pretrained using vast protein data, and while enzymes are proteins, they are distinguished by their catalytic nature, which is dependent on substrates and reaction mechanisms. Current PLM evaluations test isolated properties with incompatible data, splits, and metrics, leaving open how PLMs can better serve enzymes and what drives their performance. We present Enzymado, a framework for evaluating enzyme representations, with property datasets curated from public databases and experimental protein engineering studies, spanning kinetics, mutation effects, function, binding, solubility, and residue annotations. Enzymado standardizes data cleaning, evaluation splits, prediction heads, and metrics throughout the comparison of 14 PLMs. Representations compete through paired-bootstrap matches with ties set by measured training-seed noise, and a weighted Bradley-Terry model aggregates these matches into ratings with confidence intervals. Datasets, models, and properties are presented as executable cards, so that rating differences trace to modeling attributes and become testable hypotheses. We find that newer PLMs do not rank higher: the six released after December 2024 have the six lowest ratings. Neither parameter count nor embedding size predicts the best rating, while structure-aware pretraining leads, most clearly on catalytic residue tasks. The predictor head has a comparable effect to PLM choice on ratings, and rankings transfer only partly to distant homologs and engineering campaigns. New datasets enter through a documented ingestion workflow, which an LLM coding agent followed to add 28 of the 36 case studies; code, data, and cards are publicly available on GitHub with a live leaderboard offering practical modeling recommendations.",
+      "authors": [
+        "Barraza Chavez, J. M.",
+        "Almada Monter, R.",
+        "Chau, W.",
+        "Barghout, R. A.",
+        "Rakib, A. A.",
+        "Kirby, M.",
+        "Mahadevan, R.",
+        "Jinich, A.",
+        "Sanchez-Lengeling, B."
+      ],
+      "doi": "10.64898/2026.11.26.769339",
+      "first_seen": "2026-11-29",
+      "published": "2026-11-28",
+      "reasons": [
+        "protein engineering",
+        "protein language model",
+        "protein",
+        "enzyme",
+        "binding",
+        "mutation"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.26.769339",
+      "title": "Enzymado: Are Protein Language Models Getting Better at Enzyme Tasks?",
+      "topics": [
+        "Sequence design",
+        "Protein language models",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.26.769339"
+    },
+    "doi:10.64898/2026.11.26.769518": {
+      "abstract": "Protein folds have evolved to support a diverse range of functions, and repurposing an existing fold can offer a more effective route to engineering new functions than designing a scaffold de novo. Here, we introduce Syzygy, a generative model that learns the evolutionary sequence patterns of protein families to generate artificial homologues that diverge from natural sequences while preserving family-specific characteristics. Based on Dirichlet flow matching, Syzygy is trained on a single multiple sequence alignment and enables sequence generation conditioned on protein length, a discrete functional label, or both. The model is computationally efficient, with average training times of under 10 minutes on a single GPU and generation of 1,000 sequences in approximately 30 seconds. Evaluation across four protein families shows that generated sequences are predicted to retain their respective family folds with high structural confidence. When conditioned on fluorescence colour within the green fluorescent protein (GFP) family, 98% of generated sequences match the requested sequence-based colour classification, including blue fluorescent proteins, which constitute only 2.4% of the training data. Experimental characterisation of selected GFP and NDM-1 designs demonstrates that artificial homologues can retain fluorescence and enzymatic activity, although expression levels remain lower than those of their wild-type counterparts. Syzygy thus provides a rapid and controllable approach to generating synthetic protein families and functional starting scaffolds for further protein engineering, enabling exploration of regions of family-specific sequence space not represented among known natural homologues.",
+      "authors": [
+        "Andersson, S.",
+        "Schuch, N.",
+        "Andre, I."
+      ],
+      "doi": "10.64898/2026.11.26.769518",
+      "first_seen": "2026-11-29",
+      "published": "2026-11-28",
+      "reasons": [
+        "protein engineering",
+        "flow matching",
+        "generative model",
+        "protein",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.26.769518",
+      "title": "Conditional Dirichlet Flow Matching for exploring the sequence space of protein families",
+      "topics": [
+        "Structure generation",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.26.769518"
     }
   }
 }

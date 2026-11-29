@@ -1224,6 +1224,12 @@
       "title": "An efficient deep learning architecture for classification of SARS-CoV-2 variants using spike protein sequences",
       "url": "https://www.nature.com/articles/s41598-026-80097-w"
     },
+    "doi:10.1038/s41598-026-81809-y": {
+      "first_seen": "2026-11-29",
+      "source": "Sci Rep",
+      "title": "AI-driven design of plastic-binding peptides toward analytical recognition of multiple microplastic types",
+      "url": "https://www.nature.com/articles/s41598-026-81809-y"
+    },
     "doi:10.1038/s42003-026-10725-8": {
       "first_seen": "2026-09-09",
       "source": "Commun Biol",
@@ -2454,6 +2460,18 @@
       "title": "Agreement between structure prediction tools does not indicate biological plausibility in cancer fusion proteins",
       "url": "https://doi.org/10.64898/2026.11.20.768091"
     },
+    "doi:10.64898/2026.11.22.768079": {
+      "first_seen": "2026-11-29",
+      "source": "bioRxiv",
+      "title": "TW-GMProt: Trust-Weighted Semi-Supervised Gated Modulation Protein Language Model for Antimicrobial Peptide Activity Prediction",
+      "url": "https://doi.org/10.64898/2026.11.22.768079"
+    },
+    "doi:10.64898/2026.11.22.768393": {
+      "first_seen": "2026-11-29",
+      "source": "bioRxiv",
+      "title": "Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders",
+      "url": "https://doi.org/10.64898/2026.11.22.768393"
+    },
     "doi:10.64898/2026.11.23.768576": {
       "first_seen": "2026-11-25",
       "source": "bioRxiv",
@@ -2471,6 +2489,24 @@
       "source": "bioRxiv",
       "title": "A Benchmark for Generative Modeling of High-Dimensional Enzyme Kinetic Parameters of Metabolic Networks",
       "url": "https://doi.org/10.64898/2026.11.25.769162"
+    },
+    "doi:10.64898/2026.11.25.769346": {
+      "first_seen": "2026-11-29",
+      "source": "bioRxiv",
+      "title": "DASTevolve: Evolving executable protein-design programs with large language models",
+      "url": "https://doi.org/10.64898/2026.11.25.769346"
+    },
+    "doi:10.64898/2026.11.26.769339": {
+      "first_seen": "2026-11-29",
+      "source": "bioRxiv",
+      "title": "Enzymado: Are Protein Language Models Getting Better at Enzyme Tasks?",
+      "url": "https://doi.org/10.64898/2026.11.26.769339"
+    },
+    "doi:10.64898/2026.11.26.769518": {
+      "first_seen": "2026-11-29",
+      "source": "bioRxiv",
+      "title": "Conditional Dirichlet Flow Matching for exploring the sequence space of protein families",
+      "url": "https://doi.org/10.64898/2026.11.26.769518"
     }
   }
 }
