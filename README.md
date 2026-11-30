@@ -7,18 +7,13 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-11-29** (`2026-11-29T07:40:10Z`)
+Updated: **2026-11-30** (`2026-11-30T08:39:54Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [DASTevolve: Evolving executable protein-design programs with large language models](https://doi.org/10.64898/2026.11.25.769346)<br><sub>Zhao, Y., Gao, Z., Wang, J. et al.</sub> | bioRxiv<br>2026-11-28 | Binders and therapeutics, Enzymes and function |
-| 2 | [TW-GMProt: Trust-Weighted Semi-Supervised Gated Modulation Protein Language Model for Antimicrobial Peptide Activity Prediction](https://doi.org/10.64898/2026.11.22.768079)<br><sub>Bist, P. S., Rajapakse, J. C.</sub> | bioRxiv<br>2026-11-28 | Protein language models, Binders and therapeutics, Experimental validation |
-| 3 | [Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders](https://doi.org/10.64898/2026.11.22.768393)<br><sub>Bandi, C. K., Bidstrup, E. J., Colina, D. et al.</sub> | bioRxiv<br>2026-11-28 | Binders and therapeutics, Enzymes and function, Experimental validation |
-| 4 | [Conditional Dirichlet Flow Matching for exploring the sequence space of protein families](https://doi.org/10.64898/2026.11.26.769518)<br><sub>Andersson, S., Schuch, N., Andre, I.</sub> | bioRxiv<br>2026-11-28 | Structure generation, Experimental validation |
-| 5 | [Enzymado: Are Protein Language Models Getting Better at Enzyme Tasks?](https://doi.org/10.64898/2026.11.26.769339)<br><sub>Barraza Chavez, J. M., Almada Monter, R., Chau, W. et al.</sub> | bioRxiv<br>2026-11-28 | Sequence design, Protein language models, Enzymes and function, Experimental validation |
-| 6 | [AI-driven design of plastic-binding peptides toward analytical recognition of multiple microplastic types](https://www.nature.com/articles/s41598-026-81809-y)<br><sub>Bihter Das, Sahin Atakan Emre, Sinem Akyol et al.</sub> | Sci Rep<br>2026-11-28 | General |
+| 1 | [Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine.](https://pubmed.ncbi.nlm.nih.gov/43106262/)<br><sub>Prasad NK, Pal Y, Parihar SS et al.</sub> | PubMed<br>2026 Nov 28 | Binders and therapeutics |
 
 ### Paper Directory / 文献目录
 
@@ -27,7 +22,7 @@ Updated: **2026-11-29** (`2026-11-29T07:40:10Z`)
 | [Structure Generation / 结构生成](#paper-category-structure-generation) | 94 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 44 |
 | [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 116 |
-| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 75 |
+| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 76 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 20 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 7 |
 | [General / 综合](#paper-category-general) | 45 |
@@ -91,7 +86,7 @@ Updated: **2026-11-29** (`2026-11-29T07:40:10Z`)
 - [Cerebra: a computationally efficient framework for accurate protein structure prediction](https://doi.org/10.1101/2024.02.02.578551) (bioRxiv, 2026-09-26; first seen 2026-09-28; Structure generation, Experimental validation)
 - [Simplifying in silico protein evolution with minimal screening by unZipro.](https://pubmed.ncbi.nlm.nih.gov/42785296/) (PubMed, 2026 Oct 15; first seen 2026-09-25; Structure generation, Sequence design, Enzymes and function, Experimental validation)
 - [Effective Sequence-to-Expression Prediction for a Model Membrane Protein Using Machine Learning and Computational Protein Design](https://pubs.acs.org/asbcd6/article/doi/10.1021/acssynbio.6c00206/5436745/Effective-Sequence-to-Expression-Prediction-for-a) (ACS Synthetic Biology, 2026-09-23; first seen 2026-09-24; Structure generation, Sequence design, Experimental validation)
-- [Intelligent De novo Design of Multifunctional Taste Peptides via an integrated deep learning, conditional diffusion, and reinforcement learning platform](https://linkinghub.elsevier.com/retrieve/pii/S0308814626034072) (Food Chemistry, 2026-09; first seen 2026-09-24; Structure generation)
+- [Intelligent De novo Design of Multifunctional Taste Peptides via an integrated deep learning, conditional diffusion, and reinforcement learning platform.](https://pubmed.ncbi.nlm.nih.gov/42800094/) (PubMed, 2026 Nov 30; first seen 2026-09-24; Structure generation, Binders and therapeutics, Experimental validation)
 - [Deep Learning-Guided Interface Engineering Stabilizes Oligomeric Enzymes](https://pubs.acs.org/accacs/article/doi/10.1021/acscatal.6c05133/5434710/Deep-Learning-Guided-Interface-Engineering) (ACS Catalysis, 2026-09-21; first seen 2026-09-22; Structure generation, Sequence design, Enzymes and function)
 - [REAPS: An All-Atom Receptor-Aware Geometric Deep Learning Framework for De Novo Design of Linear and Macrocyclic Peptide Binders](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02057/5433249/REAPS-An-All-Atom-Receptor-Aware-Geometric-Deep) (Journal of Chemical Information and Modeling, 2026-09-19; first seen 2026-09-20; Structure generation, Sequence design, Binders and therapeutics, Enzymes and function)
 - [LLMsFold: Integrating Large Language Models and Biophysical Simulations for De Novo Drug Design](https://doi.org/10.64898/2026.03.02.709055) (bioRxiv, 2026-09-18; first seen 2026-09-19; Structure generation, Protein language models, Binders and therapeutics)
@@ -301,10 +296,11 @@ Updated: **2026-11-29** (`2026-11-29T07:40:10Z`)
 - [Evaluating Protein Language Model Embeddings for Viral Clade Assignment.](https://pubmed.ncbi.nlm.nih.gov/42011844/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Protein language models)
 
 <a id="paper-category-binders-and-therapeutics"></a>
-#### Binders & Therapeutics / 结合蛋白与治疗 (75)
+#### Binders & Therapeutics / 结合蛋白与治疗 (76)
 
-- [DASTevolve: Evolving executable protein-design programs with large language models](https://doi.org/10.64898/2026.11.25.769346) (bioRxiv, 2026-11-28; first seen 2026-11-29; Binders and therapeutics, Enzymes and function)
+- [Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine.](https://pubmed.ncbi.nlm.nih.gov/43106262/) (PubMed, 2026 Nov 28; first seen 2026-11-30; Binders and therapeutics)
 - [Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders](https://doi.org/10.64898/2026.11.22.768393) (bioRxiv, 2026-11-28; first seen 2026-11-29; Binders and therapeutics, Enzymes and function, Experimental validation)
+- [DASTevolve: Evolving executable protein-design programs with large language models](https://doi.org/10.64898/2026.11.25.769346) (bioRxiv, 2026-11-28; first seen 2026-11-29; Binders and therapeutics, Enzymes and function)
 - [Geometric and evolutionary deep learning prioritizes GPCR ligand interactions across the human metabolome](https://www.nature.com/articles/s42003-026-11388-1) (Commun Biol, 2026-11-26; first seen 2026-11-27; Binders and therapeutics)
 - [Protein docking on DNA surfaces using de novo designed binders](https://doi.org/10.64898/2026.11.25.762404) (bioRxiv, 2026-11-26; first seen 2026-11-27; Binders and therapeutics, Enzymes and function)
 - [De novo design of high-potency dual-target therapeutic peptides with ORIDTP](https://www.nature.com/articles/s41586-026-11338-1) (Nature, 2026-11-25; first seen 2026-11-26; Binders and therapeutics)
@@ -465,7 +461,7 @@ Updated: **2026-11-29** (`2026-11-29T07:40:10Z`)
 
 ### Archive
 
-- [Daily report for 2026-11-29](outputs/daily/2026-11-29.md)
+- [Daily report for 2026-11-30](outputs/daily/2026-11-30.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

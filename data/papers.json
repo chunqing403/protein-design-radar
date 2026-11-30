@@ -958,6 +958,35 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42776334/"
     },
+    "doi:10.1007/s10930-026-10368-y": {
+      "abstract": "Proteins are fundamental biomolecules governing nearly all biological processes, including catalysis, signaling, transport, and immune responses. Traditional protein research methodologies, although powerful, are often labor-intensive, time-consuming, and expensive. The emergence of Artificial Intelligence (AI) and Machine Learning (ML) has substantially expanded the computational approaches available for protein research by enabling rapid prediction, analysis, and engineering of protein structures and functions. Advanced computational models now facilitate protein folding prediction, functional annotation, interaction mapping, biomarker discovery, and therapeutic protein design with unprecedented accuracy. Landmark developments such as AlphaFold have demonstrated the transformative potential of deep learning in structural biology. AI-driven approaches are increasingly integrated into drug discovery pipelines, precision medicine, synthetic biology, and proteomics. This narrative review explores the principles, methodologies, applications, advantages, challenges, and future perspectives of AI and ML in protein research, emphasising their role in accelerating biomedical innovation and next-generation therapeutic development.",
+      "authors": [
+        "Prasad NK",
+        "Pal Y",
+        "Parihar SS",
+        "Negi D",
+        "Saxena S",
+        "Pal RS"
+      ],
+      "doi": "10.1007/s10930-026-10368-y",
+      "first_seen": "2026-11-30",
+      "published": "2026 Nov 28",
+      "reasons": [
+        "protein design",
+        "deep learning",
+        "AlphaFold",
+        "AI-driven",
+        "artificial intelligence",
+        "folding"
+      ],
+      "source": "PubMed",
+      "source_id": "43106262",
+      "title": "Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine.",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106262/"
+    },
     "doi:10.1007/s11030-026-11638-8": {
       "abstract": "Molecular docking is a fundamental task in drug discovery, yet many deep learning-based docking methods still struggle to generate physically valid conformations. Although post-processing with empirical force fields can partially improve physical plausibility, it breaks tightly coupled modeling by introducing a decoupled refinement stage, increases computational cost, and often weakens ligand-protein interactions and leads to pose deviations. In recent years, diffusion-based molecular docking methods have improved both accuracy and physical validity, but they typically require many sampling steps, resulting in inefficient inference. Internal coordinate-based methods can reduce the number of sampling steps, but their complex pipelines significantly increase per-step computational cost, limiting their practical applicability. To address these challenges, we propose MPFDock, a tightly coupled equivariant flow matching method for molecular docking guided by multimodal physical constraints in Cartesian space. By incorporating geometry-grounded ligand-protein physical interactions during training and employing force field-guided flow matching during inference, MPFDock generates physically realistic and high-accuracy docking conformations according to PoseBusters metrics with significantly fewer inference steps. Experiments on the PoseBusters and DeepDockingDare benchmarks show that MPFDock consistently outperforms existing methods in terms of docking accuracy and physical realism on the evaluated benchmarks.",
       "authors": [
@@ -2096,27 +2125,32 @@
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S2212429226021723"
     },
     "doi:10.1016/j.foodchem.2026.151247": {
-      "abstract": "",
+      "abstract": "Taste peptides from dietary proteins elicit taste sensations and have reported bioactivities, but their rational prioritization remains hampered by the limited throughput of conventional screening. Here, we describe a multi-stage computational workflow for de novo prioritization of multifunctional taste peptides, combining multi-task benchmarking, conditional diffusion sequence generation, feature-space novelty filtering, and PPO-based sequence optimization. A multi-label dataset of 4801 experimentally reported peptides was assembled from BIOPEP-UWM, MBPDB, FermFooDb, and published taste-peptide benchmark sets. The best-performing classifiers achieved area under the receiver operating characteristic curve (AUC-ROC) values of 0.923 (umami), 0.872 (bitter), 0.828 (ACE-inhibitory), and 0.807 (antioxidant), with bootstrap 95% confidence intervals estimated for each task. Conditional diffusion yielded 9401 unique candidates after validity filtering and deduplication. Novelty-aware filtering and an independently optimized PPO policy were compared using the same composite reward. The novelty score used for ranking is a Euclidean feature-space distance rather than a flow-matching likelihood. All outputs are presented as computational priorities for synthesis and experimental validation, not as measured activities.",
       "authors": [
-        "Haoyu Xiong",
-        "Yuxiao Wang",
-        "Shijie Pu",
-        "Guancheng Shao"
+        "Xiong H",
+        "Wang Y",
+        "Pu S",
+        "Shao G"
       ],
       "doi": "10.1016/j.foodchem.2026.151247",
       "first_seen": "2026-09-24",
-      "published": "2026-09",
+      "published": "2026 Nov 30",
       "reasons": [
         "deep learning",
-        "de novo design"
+        "experimental validation",
+        "de novo design",
+        "peptide",
+        "sequence"
       ],
-      "source": "Food Chemistry",
-      "source_id": "10.1016/j.foodchem.2026.151247",
-      "title": "Intelligent De novo Design of Multifunctional Taste Peptides via an integrated deep learning, conditional diffusion, and reinforcement learning platform",
+      "source": "PubMed",
+      "source_id": "42800094",
+      "title": "Intelligent De novo Design of Multifunctional Taste Peptides via an integrated deep learning, conditional diffusion, and reinforcement learning platform.",
       "topics": [
-        "Structure generation"
+        "Structure generation",
+        "Binders and therapeutics",
+        "Experimental validation"
       ],
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0308814626034072"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42800094/"
     },
     "doi:10.1016/j.foodres.2026.120951": {
       "abstract": "",
