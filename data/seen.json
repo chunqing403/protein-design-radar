@@ -168,6 +168,12 @@
       "title": "Designed multiple sequence alignments guide AlphaFold for improved modeling of loop‐mediated protein–protein interactions",
       "url": "https://onlinelibrary.wiley.com/doi/10.1002/pro.70882"
     },
+    "doi:10.1002/prot.70147": {
+      "first_seen": "2026-12-01",
+      "source": "PubMed",
+      "title": "Physics-Based Energy Functions for Computational Protein Design.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42297629/"
+    },
     "doi:10.1002/prot.70162": {
       "first_seen": "2026-07-26",
       "source": "PubMed",
@@ -222,6 +228,12 @@
       "title": "NRB-FusePS: A Protein Language Model-Based Multimodal Framework for Predicting Ligand-Binding Residues in Nuclear Receptors.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42776334/"
     },
+    "doi:10.1007/s10930-026-10363-3": {
+      "first_seen": "2026-12-01",
+      "source": "PubMed",
+      "title": "Representation Over Architecture: Frozen ESM-2 Embeddings Versus Encoder Design for Protein Secondary Structure Prediction on CB513.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111710/"
+    },
     "doi:10.1007/s10930-026-10368-y": {
       "first_seen": "2026-11-30",
       "source": "PubMed",
@@ -263,6 +275,12 @@
       "source": "Acta Pharmaceutica Sinica B",
       "title": "De novo design of miniprotein drug conjugates targeting NECTIN-4 for cancer therapy",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S2211383526005642"
+    },
+    "doi:10.1016/j.aqrep.2026.103943": {
+      "first_seen": "2026-12-01",
+      "source": "Aquaculture Reports",
+      "title": "Effects of grain- and oilseed-based fermented protein on the growth and health of penaeid shrimp: An AI-driven meta-analysis",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2352513426005831"
     },
     "doi:10.1016/j.bbrc.2026.154391": {
       "first_seen": "2026-09-24",
@@ -414,6 +432,12 @@
       "title": "Corrigendum to \"SPLiNet: Lightweight prediction of protein-RNA interaction sites by integrating a structure-aware protein language model with a dual-branch network\" [Comput. Biol. Chem. 124 (2026) 109130].",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42285882/"
     },
+    "doi:10.1016/j.compbiolchem.2026.109327": {
+      "first_seen": "2026-12-01",
+      "source": "PubMed",
+      "title": "Protein-level representations outperform nucleotide foundation models for virulence-factor classification in an organism-level holdout benchmark.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42617349/"
+    },
     "doi:10.1016/j.compbiolchem.2026.109411": {
       "first_seen": "2026-09-26",
       "source": "Computational Biology and Chemistry",
@@ -467,6 +491,12 @@
       "source": "Physica Medica",
       "title": "ARTIFICIAL INTELLIGENCE–BASED TOTAL METABOLIC TUMOUR VOLUME SEGMENTATION IN 18F-FDG PET/CT FOR CAR-T–TREATED DIFFUSE LARGE B- CELL LYMPHOMA: VALIDATION AND PERFORMANCE ASSESSMENT FOR CLINICAL INTEGRATION",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1120179726004394"
+    },
+    "doi:10.1016/j.engmic.2026.100301": {
+      "first_seen": "2026-12-01",
+      "source": "PubMed",
+      "title": "CEM 2.0: Co-evolution-guided mining of superior extremophilic proteins via a curated proteome database and protein language model.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42910295/"
     },
     "doi:10.1016/j.engmic.2026.100305": {
       "first_seen": "2026-09-12",
@@ -1434,11 +1464,29 @@
       "title": "PFM: perturbed flow matching for structure-based drug design.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43006909/"
     },
+    "doi:10.1093/bioinformatics/btag869": {
+      "first_seen": "2026-12-01",
+      "source": "PubMed",
+      "title": "VGICs-pred: a homology-controlled protein language model method for voltage-gated ion channel annotation and exploratory sequence-feature analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108465/"
+    },
+    "doi:10.1093/bioinformatics/btag880": {
+      "first_seen": "2026-12-01",
+      "source": "PubMed",
+      "title": "AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108763/"
+    },
     "doi:10.1093/gigascience/giag081": {
       "first_seen": "2026-07-22",
       "source": "PubMed",
       "title": "Extending Protein Language Models to a Viral Genomic Scale Using Biologically Induced Sparse Attention.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42480065/"
+    },
+    "doi:10.1093/gpbjnl/qzag107": {
+      "first_seen": "2026-12-01",
+      "source": "PubMed",
+      "title": "PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108489/"
     },
     "doi:10.1093/plphys/kiag691": {
       "first_seen": "2026-09-17",
@@ -1805,6 +1853,12 @@
       "source": "bioRxiv",
       "title": "Cross-attention and language models reveal the interpretability of functional predictions for the human olfactory receptor family",
       "url": "https://doi.org/10.64898/2026.08.10.744067"
+    },
+    "doi:10.64898/2026.08.23.746524": {
+      "first_seen": "2026-12-01",
+      "source": "bioRxiv",
+      "title": "ppigFinder: an integrated desktop application for bacterial genome annotation and AlphaFold 3 based protein protein interaction screening",
+      "url": "https://doi.org/10.64898/2026.08.23.746524"
     },
     "doi:10.64898/2026.08.26.747234": {
       "first_seen": "2026-10-25",
@@ -2513,6 +2567,36 @@
       "source": "bioRxiv",
       "title": "Conditional Dirichlet Flow Matching for exploring the sequence space of protein families",
       "url": "https://doi.org/10.64898/2026.11.26.769518"
+    },
+    "doi:10.64898/2026.11.26.769546": {
+      "first_seen": "2026-12-01",
+      "source": "bioRxiv",
+      "title": "Force Field Steering for Ligand Geometry in Diffusion-Based Structure Prediction",
+      "url": "https://doi.org/10.64898/2026.11.26.769546"
+    },
+    "doi:10.64898/2026.11.28.769850": {
+      "first_seen": "2026-12-01",
+      "source": "bioRxiv",
+      "title": "Physics-Guided Generative Modeling Reveals that Steric Conflict Resolution Drives Ligand Specificity and Induced-Fit Adaptation",
+      "url": "https://doi.org/10.64898/2026.11.28.769850"
+    },
+    "doi:10.64898/2026.11.28.769872": {
+      "first_seen": "2026-12-01",
+      "source": "bioRxiv",
+      "title": "Alpha-Mod: Structure Prediction of Chemically Modified Peptides Using Machine Learning Force Fields",
+      "url": "https://doi.org/10.64898/2026.11.28.769872"
+    },
+    "doi:10.64898/2026.11.29.769981": {
+      "first_seen": "2026-12-01",
+      "source": "bioRxiv",
+      "title": "CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model",
+      "url": "https://doi.org/10.64898/2026.11.29.769981"
+    },
+    "doi:10.64898/2026.11.30.769728": {
+      "first_seen": "2026-12-01",
+      "source": "bioRxiv",
+      "title": "Combining language model embeddings and evolutionary rate covariation enhances functional inference of proteins",
+      "url": "https://doi.org/10.64898/2026.11.30.769728"
     }
   }
 }

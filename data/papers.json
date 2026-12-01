@@ -686,17 +686,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42813586/"
     },
     "doi:10.1002/pro.70846": {
-      "abstract": "Abstract Remarkable progress has been made in the field of protein structure prediction. Representative methods like AlphaFold and RoseTTAFold achieve prediction accuracy close to experimental structural determination, but at the cost of heavy computational consumption for model training. In this work, we propose a new framework, Cerebra, for improving the computational efficiency of protein structure prediction. In this network architecture, multiple sets of atomic coordinates are predicted parallelly and their mutual complementarity is leveraged to rapidly improve the quality of predicted structures through a new attention mechanism named path synthesis attention (PSA). Consequently, Cerebra markedly reduces the computational consumption, achieving evident acceleration on both model training and inference, in comparison to OpenFold, the academic version of AlphaFold2. When evaluated on the CAMEO 2025 dataset, the Cerebra model trained on a limited number of GPUs shows comparable performance to the published OpenFold model that has been thoroughly optimized using a plethora of computational resources. Moreover, ablation studies confirm that the PSA mechanism efficiently accelerates the network convergence, suggesting its potential in handling the many‐body effects of protein geometries in graph‐based models. Finally, the fast inference of Cerebra effectively assists hallucination‐based de novo protein backbone design, allowing the production of abundant backbone structures with sufficient designability and novelty.",
+      "abstract": "Remarkable progress has been made in the field of protein structure prediction. Representative methods like AlphaFold and RoseTTAFold achieve prediction accuracy close to experimental structural determination, but at the cost of heavy computational consumption for model training. In this work, we propose a new framework, Cerebra, for improving the computational efficiency of protein structure prediction. In this network architecture, multiple sets of atomic coordinates are predicted parallelly and their mutual complementarity is leveraged to rapidly improve the quality of predicted structures through a new attention mechanism named path synthesis attention (PSA). Consequently, Cerebra markedly reduces the computational consumption, achieving evident acceleration on both model training and inference, in comparison to OpenFold, the academic version of AlphaFold2. When evaluated on the CAMEO 2025 dataset, the Cerebra model trained on a limited number of GPUs shows comparable performance to the published OpenFold model that has been thoroughly optimized using a plethora of computational resources. Moreover, ablation studies confirm that the PSA mechanism efficiently accelerates the network convergence, suggesting its potential in handling the many-body effects of protein geometries in graph-based models. Finally, the fast inference of Cerebra effectively assists hallucination-based de novo protein backbone design, allowing the production of abundant backbone structures with sufficient designability and novelty.",
       "authors": [
-        "Jian Hu",
-        "Weizhe Wang",
-        "Bo Zhang",
-        "Yike Cao",
-        "Haipeng Gong"
+        "Hu J",
+        "Wang W",
+        "Zhang B",
+        "Cao Y",
+        "Gong H"
       ],
       "doi": "10.1002/pro.70846",
       "first_seen": "2026-11-15",
-      "published": "2026-12",
+      "published": "2026 Dec 01",
       "reasons": [
         "de novo protein",
         "structure prediction",
@@ -705,25 +705,25 @@
         "protein",
         "structure"
       ],
-      "source": "Protein Science",
-      "source_id": "10.1002/pro.70846",
-      "title": "Cerebra: A computationally efficient framework for accurate protein structure prediction",
+      "source": "PubMed",
+      "source_id": "43032921",
+      "title": "Cerebra: A computationally efficient framework for accurate protein structure prediction.",
       "topics": [
         "Structure generation",
         "Experimental validation"
       ],
-      "url": "https://onlinelibrary.wiley.com/doi/10.1002/pro.70846"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43032921/"
     },
     "doi:10.1002/pro.70882": {
-      "abstract": "Abstract Accurate modeling of synthetic protein–protein interactions is essential for designing therapeutics, diagnostics, and molecular imaging reagents. Although deep learning has transformed protein structure prediction, modeling heteromeric interactions mediated by flexible loops—as in antibodies, nanobodies, and monobodies—remains challenging due to weak coevolutionary signals at binding interfaces and substantial conformational variability. Here, we present a framework that guides AlphaFold predictions of loop‐mediated interactions using synthetic multiple sequence alignments (MSAs) generated through ProteinMPNN interface design. Benchmarks across nanobody–, antibody–, and monobody–antigen complexes show that designed MSAs encode interface‐specific contact information that can be leveraged in two complementary ways. First, AlphaFold2‐Multimer and AlphaFold3 predictions conditioned on designed MSAs produce confident and accurate structures for compatible interfaces, while yielding low‐confidence or structurally inconsistent predictions for incompatible sequences or docking poses, enabling improved evaluation of candidate protein–protein complex models—particularly relevant for protein design. Second, when applied to AlphaFold‐predicted structures, designed MSAs guide structural refinement and reranking, enabling the development of a strategy that improves blind structure prediction in low‐confidence cases without exhaustive sampling. Together, these results establish designed MSAs as controllable inputs for structure prediction, with applications in protein design and blind prediction of challenging protein–protein interactions.",
+      "abstract": "Accurate modeling of synthetic protein-protein interactions is essential for designing therapeutics, diagnostics, and molecular imaging reagents. Although deep learning has transformed protein structure prediction, modeling heteromeric interactions mediated by flexible loops-as in antibodies, nanobodies, and monobodies-remains challenging due to weak coevolutionary signals at binding interfaces and substantial conformational variability. Here, we present a framework that guides AlphaFold predictions of loop-mediated interactions using synthetic multiple sequence alignments (MSAs) generated through ProteinMPNN interface design. Benchmarks across nanobody-, antibody-, and monobody-antigen complexes show that designed MSAs encode interface-specific contact information that can be leveraged in two complementary ways. First, AlphaFold2-Multimer and AlphaFold3 predictions conditioned on designed MSAs produce confident and accurate structures for compatible interfaces, while yielding low-confidence or structurally inconsistent predictions for incompatible sequences or docking poses, enabling improved evaluation of candidate protein-protein complex models-particularly relevant for protein design. Second, when applied to AlphaFold-predicted structures, designed MSAs guide structural refinement and reranking, enabling the development of a strategy that improves blind structure prediction in low-confidence cases without exhaustive sampling. Together, these results establish designed MSAs as controllable inputs for structure prediction, with applications in protein design and blind prediction of challenging protein-protein interactions.",
       "authors": [
-        "Lourdes Carcelén",
-        "Alexandre Casadesús",
-        "Enrique Marcos"
+        "Carcelén L",
+        "Casadesús A",
+        "Marcos E"
       ],
       "doi": "10.1002/pro.70882",
       "first_seen": "2026-11-15",
-      "published": "2026-12",
+      "published": "2026 Dec 01",
       "reasons": [
         "protein design",
         "deep learning",
@@ -732,17 +732,43 @@
         "ProteinMPNN",
         "protein"
       ],
-      "source": "Protein Science",
-      "source_id": "10.1002/pro.70882",
-      "title": "Designed multiple sequence alignments guide AlphaFold for improved modeling of loop‐mediated protein–protein interactions",
+      "source": "PubMed",
+      "source_id": "43032903",
+      "title": "Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions.",
       "topics": [
         "Sequence design",
         "Binders and therapeutics"
       ],
-      "url": "https://onlinelibrary.wiley.com/doi/10.1002/pro.70882"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43032903/"
+    },
+    "doi:10.1002/prot.70147": {
+      "abstract": "Computational protein design (CPD) aims to conceive new proteins or modify existing ones to achieve a functional or structural goal, using numerical methods. Among the various branches of CPD, one consists in predicting sequences given a protein backbone. This is known as the inverse folding problem. It has been particularly fruitful over the last 40 years, has given rise to numerous methodological approaches, and has obtained experimental successes, such as the design of new folds and new enzymatic functions. One criterion for distinguishing between the methods proposed to tackle this problem is the scoring or energy function, which enables different possible sequences and conformations to be compared quantitatively. A traditional classification of scoring functions distinguishes between statistical, empirical, and physics-based approaches. Recent developments in CPD have brought to the fore new approaches based on deep learning. Improvements in prediction performance are undeniable. However, physics-based methods retain advantages due to their greater explanatory power and independence from a training dataset. We review here CPD works that have been using physics-based energy functions and discuss their interests and perspectives.",
+      "authors": [
+        "Gaillard T"
+      ],
+      "doi": "10.1002/prot.70147",
+      "first_seen": "2026-12-01",
+      "published": "2026 Dec 01",
+      "reasons": [
+        "protein design",
+        "inverse folding",
+        "deep learning",
+        "folding",
+        "protein"
+      ],
+      "source": "PubMed",
+      "source_id": "42297629",
+      "title": "Physics-Based Energy Functions for Computational Protein Design.",
+      "topics": [
+        "Structure generation",
+        "Sequence design",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42297629/"
     },
     "doi:10.1002/prot.70162": {
-      "abstract": "Artificial protein design enables the creation of stable scaffolds beyond those evolved in nature. Incorporation of native functional motifs into de novo scaffolds provides a promising strategy to mimic natural interactions while altering structural frameworks. Here, we designed de novo S-locus Protein 11 (SP11)-like proteins by incorporating a key feature of the Brassica pollen determinant SP11, which mediates self-incompatibility through specific interaction with the pistil determinant S receptor kinase (SRK). The designed proteins included the six-amino-acid SRK-binding motif from native SP11 but lacked all disulfide bonds characteristic of the plant defensin-like fold. Three variants (SP11-A, SP11-B, SP11-C) were designed using Rosetta and ProteinMPNN sequence optimization and expressed in Escherichia coli. SP11-A and SP11-B were purified and analyzed by circular dichroism spectroscopy. SP11-A exhibited exceptional thermal and chemical stability, demonstrating the robustness of the artificial scaffold, while SP11-B had lower stability and displayed biphasic chemical unfolding behavior. The crystal structures of SP11-A in two space groups were determined at 1.50 and 2.10 Å resolution. Notably, the region derived from the native SP11 sequence exhibited two alternative main chain conformations, indicating that incorporation of the natural motif introduced local conformational frustration. Molecular dynamics analysis suggested that the two alternative main chain conformations remain kinetically stable within the 100 ns simulation timescale, without direct interconversion. Together, these results provide insight into how the incorporation of native motifs can influence local structure while preserving global scaffold stability in de novo protein design.",
+      "abstract": "Artificial protein design enables the creation of stable scaffolds beyond those evolved in nature. Incorporation of native functional motifs into de novo scaffolds provides a promising strategy to mimic natural interactions while altering structural frameworks. Here, we designed de novo S-locus Protein 11 (SP11)-like proteins by incorporating a key feature of the Brassica pollen determinant SP11, which mediates self-incompatibility through specific interaction with the pistil determinant S receptor kinase (SRK). The designed proteins included the six-amino-acid SRK-binding motif from native SP11 but lacked all disulfide bonds characteristic of the plant defensin-like fold. Three variants (SP11-A, SP11-B, SP11-C) were designed using Rosetta and ProteinMPNN sequence optimization and expressed in Escherichia coli . SP11-A and SP11-B were purified and analyzed by circular dichroism spectroscopy. SP11-A exhibited exceptional thermal and chemical stability, demonstrating the robustness of the artificial scaffold, while SP11-B had lower stability and displayed biphasic chemical unfolding behavior. The crystal structures of SP11-A in two space groups were determined at 1.50 and 2.10 Å resolution. Notably, the region derived from the native SP11 sequence exhibited two alternative main chain conformations, indicating that incorporation of the natural motif introduced local conformational frustration. Molecular dynamics analysis suggested that the two alternative main chain conformations remain kinetically stable within the 100 ns simulation timescale, without direct interconversion. Together, these results provide insight into how the incorporation of native motifs can influence local structure while preserving global scaffold stability in de novo protein design.",
       "authors": [
         "Miyoshi H",
         "Sakuma K",
@@ -755,7 +781,7 @@
       ],
       "doi": "10.1002/prot.70162",
       "first_seen": "2026-07-26",
-      "published": "2026 Jul 24",
+      "published": "2026 Dec 01",
       "reasons": [
         "protein design",
         "de novo protein",
@@ -942,7 +968,7 @@
       ],
       "doi": "10.1007/s10930-026-10354-4",
       "first_seen": "2026-09-24",
-      "published": "2026 Sep 23",
+      "published": "2026 Dec 01",
       "reasons": [
         "protein language model",
         "deep learning",
@@ -957,6 +983,30 @@
         "Protein language models"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42776334/"
+    },
+    "doi:10.1007/s10930-026-10363-3": {
+      "abstract": "Many recent protein secondary structure predictors add protein language-model (pLM) embeddings and a more elaborate encoder at the same time, so the source of a reported gain is rarely known. We separate the two under the fixed Zhou-Troyanskaya protocol, training on the unfiltered CullPDB release (5926 chains) and testing on CB513 (514 chains) and TS115 (115 chains). A 2 × 4 × 5 factorial crosses two input representations (with and without frozen ESM-2 embeddings) with four variants of a TCN-BiLSTM-Transformer-CRF encoder over five matched seeds and is analysed by a seed-blocked two-way ANOVA; 20 ESM-2-only models complete the design. Frozen ESM-2 raises the full model from 84.35 to 87.35% Q3 (+​ 3.00, 95% CI [2.77, 3.24]) and from 72.71 to 77.07% Q8, and the representation accounts for 17-20 times more variance than the encoder, whose small effect comes mainly from the convolutional block. ESM-2 embeddings alone (85.66% Q3) outperform the full profile-based model. Because 393 CB513 chains have training homologues, we re-scored all models on the 121 chains without one and retrained the key models on our own CB513-filtered training set (5260 chains). Absolute accuracy falls (85.67% Q3 after filtering), but the ESM-2 gain persists (+​ 3.69 and +​ 3.97 Q3), whereas an apparent representation × encoder interaction disappears. The gain grows with similarity to the pLM's pretraining corpus, is not detectable on the 15 chains below 50% identity, and is concentrated in difficult chains and at helix-strand transitions. Under this protocol, the representation rather than the encoder accounts for most of the improvement.",
+      "authors": [
+        "Alam A",
+        "Kumar M"
+      ],
+      "doi": "10.1007/s10930-026-10363-3",
+      "first_seen": "2026-12-01",
+      "published": "2026 Nov 30",
+      "reasons": [
+        "structure prediction",
+        "ESM",
+        "transformer",
+        "protein",
+        "structure"
+      ],
+      "source": "PubMed",
+      "source_id": "43111710",
+      "title": "Representation Over Architecture: Frozen ESM-2 Embeddings Versus Encoder Design for Protein Secondary Structure Prediction on CB513.",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111710/"
     },
     "doi:10.1007/s10930-026-10368-y": {
       "abstract": "Proteins are fundamental biomolecules governing nearly all biological processes, including catalysis, signaling, transport, and immune responses. Traditional protein research methodologies, although powerful, are often labor-intensive, time-consuming, and expensive. The emergence of Artificial Intelligence (AI) and Machine Learning (ML) has substantially expanded the computational approaches available for protein research by enabling rapid prediction, analysis, and engineering of protein structures and functions. Advanced computational models now facilitate protein folding prediction, functional annotation, interaction mapping, biomarker discovery, and therapeutic protein design with unprecedented accuracy. Landmark developments such as AlphaFold have demonstrated the transformative potential of deep learning in structural biology. AI-driven approaches are increasingly integrated into drug discovery pipelines, precision medicine, synthetic biology, and proteomics. This narrative review explores the principles, methodologies, applications, advantages, challenges, and future perspectives of AI and ML in protein research, emphasising their role in accelerating biomedical innovation and next-generation therapeutic development.",
@@ -998,7 +1048,7 @@
       ],
       "doi": "10.1007/s11030-026-11638-8",
       "first_seen": "2026-07-13",
-      "published": "2026 Jul 09",
+      "published": "2026 Dec 01",
       "reasons": [
         "deep learning",
         "flow matching",
@@ -1025,7 +1075,7 @@
       ],
       "doi": "10.1007/s11030-026-11642-y",
       "first_seen": "2026-07-18",
-      "published": "2026 Jul 17",
+      "published": "2026 Dec 01",
       "reasons": [
         "diffusion model",
         "protein",
@@ -1163,6 +1213,32 @@
         "Binders and therapeutics"
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S2211383526005642"
+    },
+    "doi:10.1016/j.aqrep.2026.103943": {
+      "abstract": "",
+      "authors": [
+        "Buwen Sun",
+        "Zhi Li",
+        "Xiaohan Li",
+        "Xuanhui Sun",
+        "Jingyi Zhang",
+        "Qingyang Li",
+        "Yaxin Sang"
+      ],
+      "doi": "10.1016/j.aqrep.2026.103943",
+      "first_seen": "2026-12-01",
+      "published": "2026-12",
+      "reasons": [
+        "AI-driven",
+        "protein"
+      ],
+      "source": "Aquaculture Reports",
+      "source_id": "10.1016/j.aqrep.2026.103943",
+      "title": "Effects of grain- and oilseed-based fermented protein on the growth and health of penaeid shrimp: An AI-driven meta-analysis",
+      "topics": [
+        "General"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2352513426005831"
     },
     "doi:10.1016/j.bbrc.2026.154391": {
       "abstract": "Protein methylation is a crucial post-translational modification (PTM) responsible for many diseases and accurate prediction of the methylation site is important for understanding the molecular mechanism of the disease. The models have been successful in capturing contextual dependencies in protein sequences, with deep learning models, specifically those based on the Transformer architecture and Multi-Head Attention, exhibiting good performance. However, most existing techniques rely on the sequence-only or hand-crafted features and are unable to capture biochemical properties and positional patterns, thereby limiting cross-species generalization and prediction accuracy. To cater for such demands, PLM-ArgMe is presented that is based on a symmetry-sensitive Transformer framework using context-aware ESM-2 residue embeddings, which is mapped through a novel Bio-Symmetric Mirrored Sinusoidal Encoding (BSMSE) strategy to address the biological symmetry hypothesis of arginine methylation. ESM-2 encodes evolutionary and structural context, while biochemical representations are enhanced by physicochemical features. A symmetry-aware positional encoding strategy and bidirectional multi-head self-attention are used to model structural, sequence-level, and feature-level dependencies. The proposed framework, PLM-ArgMe, achieves prediction accuracies of 90.91%, 93%, 87.44%, and 87.22% on Chimpanzee, Rat, Human, and Mouse datasets, respectively. When trained and evaluated on a combined multi-species dataset, the model attains an overall accuracy of 88.41%. The results reveal good generalization on a variety of datasets and suggest that PLM-ArgMe is a robust method for arginine methylation site prediction.",
@@ -1787,6 +1863,30 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42285882/"
     },
+    "doi:10.1016/j.compbiolchem.2026.109327": {
+      "abstract": "Biosecurity screening of synthetic DNA relies on sequence-homology tools such as BLAST, motivating interest in learned, reference-database-free classifiers as a complement. We present, to our knowledge, the first benchmark comparing a nucleotide foundation model (DNABERT-2) against a protein foundation model (ESM-2) for virulence-factor classification under a leave-one-pathogen-out holdout, on a single consumer GPU. Across 13 organisms (one designated reference assembly each-except a partial o=S. cerevisiae, and six-strain Ebola; seven pathogens held out in turn; 64,803 in-frame, CDS-derived windows), DNABERT-2,fine-tuned with LoRA fails to generalize to held-out pathogens (mean F1 = 0.18, AUC = 0.54)-no better than a k-mer logistic-regression baseline (AUC = 0.51). ESM-2 fine-tuned on the translated windows performs substantially better (mean F1 = 0.54, AUC = 0.77), exceeding DNABERT-2 on every fold (paired Wilcoxon p=0.016 for F1, p=0.031 for AUC). The ESM-2-DNABERT-2 gap replicates within a second, independently assembled eight-pathogen benchmark after retraining (ESM-2 AUC ≈ 0.92 vs. 0.68), although direct cross-dataset transfer is poor (ESM-2 AUC = 0.59) and the external labels are homology-defined, which may favor a protein encoder. A BLASTx stress test detects ≥99% of mutated pathogenic queries up to 70% conservative substitution, using computationally simulated (not function-validated) substitutions against a small custom database. We read these findings as evidence within this benchmark-not as a general claim that protein representations are superior for biosecurity screening, and not as an operational screen: even ESM-2 is miscalibrated and low-precision under realistic class imbalance. All code runs on one NVIDIA RTX 3090.",
+      "authors": [
+        "Zaharnytskyi D"
+      ],
+      "doi": "10.1016/j.compbiolchem.2026.109327",
+      "first_seen": "2026-12-01",
+      "published": "2026 Dec 01",
+      "reasons": [
+        "ESM",
+        "foundation model",
+        "protein",
+        "sequence"
+      ],
+      "source": "PubMed",
+      "source_id": "42617349",
+      "title": "Protein-level representations outperform nucleotide foundation models for virulence-factor classification in an organism-level holdout benchmark.",
+      "topics": [
+        "Structure generation",
+        "Protein language models",
+        "Enzymes and function"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42617349/"
+    },
     "doi:10.1016/j.compbiolchem.2026.109411": {
       "abstract": "",
       "authors": [
@@ -2016,6 +2116,33 @@
         "Binders and therapeutics"
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1120179726004394"
+    },
+    "doi:10.1016/j.engmic.2026.100301": {
+      "abstract": "Extremophilic proteins offer immense potential for diverse applications; however, their discovery is hindered by the reliance on predefined templates and domain-specific knowledge. Therefore, new methods are required to mine extremophilic proteins without relying on existing templates, enabling a comprehensive exploration of functional extremophilic proteins across the entire protein universe. Here, we propose a co-evolution-guided protein mining framework, CEM 2.0 (Co-Evolution Mining 2.0), comprising three synergistic components: (1) an extensive and diverse extremophilic proteome database covering six extremophilic features, (2) a multidimensional evaluator for six extremophilic features, leveraging the protein language model ProteinBERT, and (3) an integrated and interactive mining pipeline equipped with advanced tools for computing >20 properties of proteins. This framework was implemented on an interactive web platform (https://cem.sjtu.edu.cn/) equipped with intuitive visualization tools. We conducted wet-lab validation, performed a series of computational validations using published studies, and made recommendations for novel PETases, thereby demonstrating the effectiveness and potential of CEM 2.0 for the template-independent discovery of extremophilic proteins. CEM 2.0 is expected to mine functional extremophilic proteins across the protein universe in terms of evolutionary distance and serve as a valuable tool for protein engineering and synthetic biology.",
+      "authors": [
+        "Zhang Z",
+        "Ma L",
+        "Ding M",
+        "Xu P",
+        "Tao F"
+      ],
+      "doi": "10.1016/j.engmic.2026.100301",
+      "first_seen": "2026-12-01",
+      "published": "2026 Dec 01",
+      "reasons": [
+        "protein engineering",
+        "protein language model",
+        "wet-lab",
+        "protein"
+      ],
+      "source": "PubMed",
+      "source_id": "42910295",
+      "title": "CEM 2.0: Co-evolution-guided mining of superior extremophilic proteins via a curated proteome database and protein language model.",
+      "topics": [
+        "Protein language models",
+        "Experimental validation"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42910295/"
     },
     "doi:10.1016/j.engmic.2026.100305": {
       "abstract": "",
@@ -6298,6 +6425,59 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43006909/"
     },
+    "doi:10.1093/bioinformatics/btag869": {
+      "abstract": "Voltage-gated ion channel (VGIC) annotation is constrained by limited curated labels and by mechanistic diversity beyond the canonical arginine-rich voltage-sensor paradigm, creating challenges for purely homology-based annotation of non-canonical or weakly homologous channels. VGICs-pred combines ProtT5 embeddings with an MLP classifier under cluster-aware homology control. Across five internal test splits, it achieves a mean MCC of 0.8216 and AUPRC of 0.8936, exceeding the BLAST top-hit baseline on both metrics. On the separately constructed 2026 UniProt discovery set, it achieves higher AUROC and AUPRC than BLAST (AUPRC 0.8719 vs. 0.8220), while BLAST retains higher specificity. Model-driven augmentation is associated with an approximately ten percentage-point increase in maximum feature-based F1-score across the respective optimal settings and yields smoother feature-selection performance curves.Exploratory CKSAAP/MRMD analysis recovers arginine-associated sequence patterns consistent with established voltage-sensing signatures and highlights tryptophan-containing amino acid pairs that are relatively depleted in VGIC-labelled sequences, providing testable hypotheses for further biological investigation. All code and data are publicly available on GitHub https://github.com/gaozhiw/VGICs-pred.git and archived on Zenodo https://doi.org/10.5281/zenodo.24297507. Supplementary data are available at Bioinformatics online.",
+      "authors": [
+        "Gao Z",
+        "Zhang Y",
+        "Jiao Y",
+        "Tian Y"
+      ],
+      "doi": "10.1093/bioinformatics/btag869",
+      "first_seen": "2026-12-01",
+      "published": "2026 Nov 30",
+      "reasons": [
+        "protein language model",
+        "protein",
+        "sequence"
+      ],
+      "source": "PubMed",
+      "source_id": "43108465",
+      "title": "VGICs-pred: a homology-controlled protein language model method for voltage-gated ion channel annotation and exploratory sequence-feature analysis.",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108465/"
+    },
+    "doi:10.1093/bioinformatics/btag880": {
+      "abstract": "Protein inverse folding is a fundamental task in computational protein design that aims to generate amino acid sequences compatible with a given protein backbone structure. However, the inherently one-to-many relationship between protein structures and sequences makes it challenging to generate diverse sequences while preserving structural compatibility. Although existing autoregressive and diffusion-based approaches have advanced inverse folding, sequential decoding limits the revision of previously generated residues, while uniform refinement schedules may insufficiently accommodate heterogeneous structural constraints across residue positions. These limitations motivate the development of a more flexible generative framework that enables position-aware sequence refinement while maintaining sequence diversity. To address these issues, we present AminSFlow, a position-aware discrete flow-matching framework for inverse folding of protein backbone structures, which progressively refines structure-derived sequence priors through residue-specific stochastic updates. During training, AminSFlow constructs discrete probability paths between structure-derived sequence priors and native residue sequences, with position-dependent interpolation schedules and compatibility-weighted training. During inference, residue-specific update probabilities modulate the refinement process, while Bernoulli sampling introduces stochasticity into token revisions. This approach is designed to accommodate heterogeneous residue constraints while retaining variability across generated sequences. Through extensive experiments, we demonstrate that AminSFlow excels at generating suitable residue sequences for desired protein scaffolds and exhibits excellent performance in a variety of application scenarios. The source code of the proposed method are available at GitHub (https://github.com/alideroo/AminSFlow.).",
+      "authors": [
+        "Zhang R",
+        "Lou Y",
+        "Chen H",
+        "Wang H",
+        "Huang Y"
+      ],
+      "doi": "10.1093/bioinformatics/btag880",
+      "first_seen": "2026-12-01",
+      "published": "2026 Nov 30",
+      "reasons": [
+        "protein design",
+        "inverse folding",
+        "flow matching",
+        "folding",
+        "protein",
+        "sequence"
+      ],
+      "source": "PubMed",
+      "source_id": "43108763",
+      "title": "AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding.",
+      "topics": [
+        "Structure generation",
+        "Sequence design"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108763/"
+    },
     "doi:10.1093/gigascience/giag081": {
       "abstract": "The transformer architecture in deep learning has revolutionized protein sequence analysis. Recent advancements in protein language models have paved the way for significant progress across various domains, including protein function and structure prediction, multiple sequence alignments and mutation effect prediction. A protein language model is commonly trained on individual proteins, ignoring the interdependencies between sequences within a genome. However, biological understanding reveals that protein-protein interactions span entire genomic regions, underscoring the limitations of focusing solely on individual proteins. To address these limitations, we propose a novel approach that extends the context size of transformer models across the entire viral genome. By training on large genomic fragments, our method captures putative long-range dependencies consistent with inter-protein relationships and encodes protein sequences with integrated information from distant proteins within the same genome, offering benefits across downstream tasks. Viruses, with their densely packed genomes, minimal intergenic regions, and protein annotation challenges, are ideal candidates for genome-wide learning. We introduce a long-context protein language model, trained on entire viral genomes, leveraging a biologically informed sparse attention mechanism in which inter-protein links are inferred computationally and used as sparsity priors. Our semi-supervised approach supports long sequences of up to 61,000 amino acids (aa). Our evaluations show improved prediction of masked amino acids and improved downstream discrimination relative to single-protein models and long-context baselines, with additional validation that our inferred links correlate with independently curated interaction resources.",
       "authors": [
@@ -6330,6 +6510,40 @@
         "Enzymes and function"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42480065/"
+    },
+    "doi:10.1093/gpbjnl/qzag107": {
+      "abstract": "Protein design is to generate new protein sequences with specific functions or structures based on the known protein sequences and facilities, which has the potential to revolutionize drug discovery and the biomedical field. In recent years, deep generative models have been applied to resolve critical problems in the protein field, such as protein design and protein sequence prediction with new state-of-the-art. However, the area of protein design has a variety of specifications, such as datasets and evaluation metrics, making it hard to validate and compare performance differences between methods. Therefore, we propose a new benchmark and related evaluation metric to help researchers unify the performance metrics of the technique. In this work, we present our dataset, its construction process, and the new associated evaluation metric. Meanwhile, we conduct a detailed review and classification of existing protein design methods. Finally, we compare the performance of existing representative protein design methods on the benchmarking dataset, which could serve as an unbiased reference for the field. This work would be helpful for future protein design methodology development. All the code and data will be available on https://github.com/chq1155/PRIDE_Benchmark_ProteinDesign.",
+      "authors": [
+        "Hu Z",
+        "He D",
+        "Li L",
+        "Cao H",
+        "Jiang W",
+        "Wang S",
+        "Meng J",
+        "Shen T",
+        "Sun S",
+        "King I",
+        "Li Y"
+      ],
+      "doi": "10.1093/gpbjnl/qzag107",
+      "first_seen": "2026-12-01",
+      "published": "2026 Nov 30",
+      "reasons": [
+        "protein design",
+        "deep learning",
+        "generative model",
+        "protein",
+        "sequence",
+        "structure"
+      ],
+      "source": "PubMed",
+      "source_id": "43108489",
+      "title": "PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.",
+      "topics": [
+        "General"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108489/"
     },
     "doi:10.1093/plphys/kiag691": {
       "abstract": "Crop diseases caused by fungal and oomycete pathogens threaten sustainable agricultural production, and the efficient identification of pathogen effectors is essential for understanding virulence mechanisms and developing disease-resistant crops. However, the rapid evolutionary diversification of effectors often obscures conserved motifs, limiting the effectiveness of conventional computational approaches and making experimental prioritization challenging. To address this, we developed DeepEffector, a high-precision predictor for fungal and oomycete effector identification. DeepEffector leverages protein language models (ProtT5 for fungi and esm1b for oomycetes) to generate functional semantic embeddings, integrates G-SMOTE to mitigate class imbalance in the latent feature space, and employs a hybrid multi-head self-attention and convolutional neural network architecture to capture both global contextual dependencies and local functional patterns. Benchmarking on independent test sets showed that DeepEffector outperformed state-of-the-art tools, providing a reliable high-confidence candidate list to reduce downstream experimental screening. Its practical utility was further evaluated in Fusarium oxysporum f. sp. cubense TR4, the causal agent of destructive banana Fusarium wilt. Four prioritized candidates were experimentally confirmed to be secreted proteins, localized to host-relevant subcellular compartments, and significantly suppressed Bax-induced programmed cell death, supporting their potential roles as immune-suppressing effector candidates. DeepEffector is available as a user-friendly web server (https://deepeffector.hainanu.edu.cn/), offering an accessible pipeline to accelerate effector discovery and support crop protection research.",
@@ -8115,6 +8329,33 @@
         "Experimental validation"
       ],
       "url": "https://doi.org/10.64898/2026.08.10.744067"
+    },
+    "doi:10.64898/2026.08.23.746524": {
+      "abstract": "Motivation. AlphaFold-based structure prediction has transformed structural biology by enabling accurate protein modelling and providing a powerful framework for inferring protein-protein interactions (PPIs). However, discovering candidate PPIs directly from genome sequences remains a fragmented and largely trial-and-error process, typically requiring separate tools for open reading frame (ORF) prediction, functional annotation, candidate selection, iterative testing of potential partners, manual preparation of individual structural-prediction jobs, and downstream interpretation of confidence metrics. Results. We present Protein-Protein Interaction Genomic Finder (ppigFinder), a standalone, cross-platform desktop application that integrates these steps into a project-oriented graphical workflow for genome-based PPI discovery from nucleotide sequence data. ppigFinder combines ORF prediction, functional annotation, genomic-neighbourhood inspection, AlphaFold 3 job generation, remote job submission, and structural-confidence analysis within a single environment. As a proof of concept, we performed a VirD4-centered AlphaFold 3 interactome screen in Xanthomonas citri pv. citri strain 306, modelling VirD4 (ORF2601) against all 4,303 predicted chromosomal ORFs. Ranking by the minimum interchain predicted aligned error (PAE_min) placed all 14 XVIPCD-containing effector candidates within the top 1% of predictions, with the six top-ranked models corresponding to XVIP candidates. The screen also recovered an XVIPCD-containing protein absent from the reference genome annotation and identified high-confidence candidates predicted to bind VirD4 at a surface opposite to the XVIPCD-binding site.",
+      "authors": [
+        "Oka, G. U.",
+        "Adan, W. C.",
+        "Calomeno, C. Q.",
+        "de Souza, R. F."
+      ],
+      "doi": "10.64898/2026.08.23.746524",
+      "first_seen": "2026-12-01",
+      "published": "2026-11-30",
+      "reasons": [
+        "structure prediction",
+        "AlphaFold",
+        "protein",
+        "binding",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.08.23.746524",
+      "title": "ppigFinder: an integrated desktop application for bacterial genome annotation and AlphaFold 3 based protein protein interaction screening",
+      "topics": [
+        "General"
+      ],
+      "url": "https://doi.org/10.64898/2026.08.23.746524"
     },
     "doi:10.64898/2026.08.26.747234": {
       "abstract": "Dynamic programming (DP) yields exact quadratic-time (O(NM)) pairwise sequence alignments. Static banding heuristics (O(NW)) fail catastrophically on low-identity ( 98.9% of exact unconstrained alignment scores and core-block SP accuracy across static banding failure modes (Twilight Zone, Asymmetric Indels, Extreme Aspect Ratios) while eliminating 55.3%-78.8% of active DP cells. On large protein sequence matrices (N, M >= 3,700), AB-NW eliminates 87.6%-91.7% of cells, achieving speedups of 9.79x-13.30x (pure DP) and 1.73x-2.94x (end-to-end), reaching up to 18.12x on unbiased controls (p < 0.05 to p < 10^-15), making AB-NW practical for large-scale, high-throughput sequence alignment pipelines.",
@@ -11583,6 +11824,137 @@
         "Experimental validation"
       ],
       "url": "https://doi.org/10.64898/2026.11.26.769518"
+    },
+    "doi:10.64898/2026.11.26.769546": {
+      "abstract": "Co-folding models predict protein-ligand complexes at scale from a protein sequence and a ligand SMILES. The ligand geometry they generate, however, is largely insensitive to the chemical state of the ligand. A saturated ring may be returned with the geometry of its aromatic counterpart, and acetylacetone with the same conformation whether it is specified as keto or enol. I introduce force field (FF) steering, which runs Langevin dynamics with an all-atom ligand FF during diffusion to restore this sensitivity. At each reverse diffusion step, the network's denoised estimate is displaced with the ligand energy, perturbed by Langevin noise, and selected among parallel particles by Feynman-Kac (FK) resampling. On 15 small molecules whose conformational preferences depend on hybridization, protonation or tautomeric state, the existing models ignore these distinctions: cyclohexane is generated flat and with aromatic bond lengths, and the two acetylacetone tautomers are identical. FF steering recovers the saturated ring geometry and guides the protomer- and tautomer-dependent conformations. In a protein-ligand context, 52 FDA-approved kinase inhibitors were co-folded with their protein targets from the correct SMILES and from an adversarial SMILES in which every aromatic ring was saturated. FF steering restores the non-planar ring geometry that the adversarial SMILES demands inside the pocket, and leaves the correct ligand planar. The pose itself, however, remains governed by the learned prior. The method attaches to existing models with no retraining and no change in weights, and is demonstrated on Boltz-1, Boltz-2 and BioEmu2 with the MMFF and GAFF2 ligand force fields.",
+      "authors": [
+        "Kim, S."
+      ],
+      "doi": "10.64898/2026.11.26.769546",
+      "first_seen": "2026-12-01",
+      "published": "2026-11-30",
+      "reasons": [
+        "structure prediction",
+        "folding",
+        "kinase",
+        "protein",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.26.769546",
+      "title": "Force Field Steering for Ligand Geometry in Diffusion-Based Structure Prediction",
+      "topics": [
+        "Structure generation",
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.26.769546"
+    },
+    "doi:10.64898/2026.11.28.769850": {
+      "abstract": "Protein-ligand recognition is governed by the mutual resolution of steric conflicts as protein and ligand establish compatible interactions within a shared binding environment. Local chemical differences alter intermolecular interactions and influence both ligand discrimination and the conformational rearrangements required to achieve a physically compatible bound state. However, how steric conflict resolution links ligand discrimination to coupled conformational adaptation remains incompletely understood. Here, we develop CoupleDiff, a physics-guided generative approach for coupled protein-ligand conformational generation. Lennard-Jones interaction priors are incorporated into cross-molecular attention to distinguish repulsive, near-equilibrium, and attractive contact regimes, while geometric and force-based constraints guide the reverse diffusion process through the progressive resolution of intermolecular steric conflicts. Across six cross-docking datasets, CoupleDiff achieves the highest docking success rate, improving by 9.8% over the strongest competing method, together with the lowest RMSD among the evaluated methods, while reducing unfavorable intermolecular contacts. In alpha-1-acid glycoprotein 2, comparison of the structurally similar ligands disopyramide and isopropamide reveals how a single-atom chemical difference alters local interaction patterns, including a stabilizing hydrogen bond with Arg90, and determines binding-site compatibility. In carbonic anhydrase II, CoupleDiff recovers ligand-associated rearrangements of HIS200 and TRP209 from the apo structure, accompanied by conformational adjustment of the ligand. Molecular dynamics simulations further support the stability of the generated complex, while steric conflicts progressively decrease during reverse diffusion. Steric conflict resolution thus provides a physical link between ligand discrimination and coupled conformational adaptation, offering insight into the physical basis of protein-ligand recognition.",
+      "authors": [
+        "Zhang, D.",
+        "Ai, C.",
+        "Liu, Y.",
+        "Liu, X.",
+        "Ma, S.",
+        "Liang, C.",
+        "Su, H.",
+        "Zheng, S.",
+        "Meng, Q.",
+        "Guo, F."
+      ],
+      "doi": "10.64898/2026.11.28.769850",
+      "first_seen": "2026-12-01",
+      "published": "2026-11-30",
+      "reasons": [
+        "generative model",
+        "stability",
+        "protein",
+        "binding",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.28.769850",
+      "title": "Physics-Guided Generative Modeling Reveals that Steric Conflict Resolution Drives Ligand Specificity and Induced-Fit Adaptation",
+      "topics": [
+        "Structure generation"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.28.769850"
+    },
+    "doi:10.64898/2026.11.28.769872": {
+      "abstract": "Many peptide-based drugs incorporate chemical modifications to improve their stability, bioavailability, and therapeutic properties. Accurate prediction of the tertiary structures of these modified peptides are therefore essential for rational drug design. However, current structure-prediction methods exhibit significant limitations when handling non-canonical amino acids(NCAAs) or exotic chemical modifications. While AlphaFold3 (AF3) supports a broader chemical vocabulary than its predecessor, it remains restricted to a pre-defined set of residues. Conversely, specialized methods like PEPstrMOD2 rely on classical Amber force fields, failing to cover the rapidly expanding, novel chemical space of synthetic therapeutic peptides. Density functional theory (DFT) calculations offer accurate, parameter-free alternatives but are computationally prohibitive for large-scale screening. To bridge this gap, we present Alpha-Mod, an efficient, hybrid framework that couples deep-learning backbone generation with a universal, quantum-accurate Machine Learned Interatomic Potential (MLIP). Alpha-Mod first predicts the native peptide backbone using AlphaFold2 (AF2) or ESMFold, integrates custom chemical modifications via ET-Flow, and subsequently relaxes the modified structure using MACE-OFF23. We benchmarked Alpha-Mod against state-of-the-art methods across three benchmark datasets. On ModPep_257, Alpha-Mod achieved an all-atom Root-Mean-Square Deviation (RMSD) of 4.30 [A], outperforming AF3 (4.89 [A]) and PEPstrMOD (5.00 [A]), while approaching PEPstrMOD2 (3.83 [A]). On ModPep_16, Alpha-Mod achieved an RMSD of 2.87 [A], outperforming PEPstrMOD (5.88 [A]) and remaining competitive with PEPstrMOD2 (2.42 [A]). Crucially, on the challenging PEPSOLO_23 dataset, Alpha-Mod achieved an RMSD of 6.44 [A], outperforming PEPstrMOD2 (6.53 [A]). By eliminating the traditional force-field parameterization bottleneck, Alpha-Mod enables physically rigorous 3D modeling across a broad range of chemically modified linear peptides, including novel alpha-amino-acid-like residues specified by SMILES. The framework is freely available as an open-source repository with an interactive Google Colab notebook at http://github.com/raghavagps/Alpha-Mod, enabling reproducible, browser-based peptide modeling.",
+      "authors": [
+        "Varun,",
+        "Jain, S.",
+        "Mehta, N. K.",
+        "Raghava, G. P. S."
+      ],
+      "doi": "10.64898/2026.11.28.769872",
+      "first_seen": "2026-12-01",
+      "published": "2026-11-30",
+      "reasons": [
+        "structure prediction",
+        "stability",
+        "peptide",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.28.769872",
+      "title": "Alpha-Mod: Structure Prediction of Chemically Modified Peptides Using Machine Learning Force Fields",
+      "topics": [
+        "Structure generation",
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.28.769872"
+    },
+    "doi:10.64898/2026.11.29.769981": {
+      "abstract": "Many phage design questions start from a genome of interest and one protein to change. We developed CreatiPhage Prot, abbreviated CP Prot, a 107.4 million parameter protein language model that fills gaps in ordered phage coding sequence records, so one locus can be rewritten while neighbors stay fixed. Across 16 held out loci from eight PHROG families, supplying the target family and category raised requested family top hits from 2 to 313 of 400 draws and confident ESMFold predictions up to 1,000 residues with pLDDT of at least 70 from 40 to 320. Generated sequences shared a median 40.7% global identity with their closest detected training hit, with one exact copy in 400 draws. At a chosen locus, family adapted CP Prot generated diverged proteins up to approximately 800 residues whose predicted structures aligned nearly end to end with natural references. Rewriting the tail nozzle locus of phage PS3 1 with cluster balanced adaptation lowered median identity to the closest adaptation set homolog from 88.1% to 53.0% across 72 draws, and monomers of 33.5 to 63.9% identity superimposed onto the 790 residue T7 cryo EM subunit 7BOY with minimum TM scores of 0.882 to 0.923. Folded as six chain complexes with template free AlphaFold 3, seven designs of 51.1 to 63.9% identity matched the 4,740 residue 7BOY C6 ring at TM scores of 0.973 to 0.986 and recovered 56.3 to 73.0% of inter chain contacts. For the cyanophage bilin lyase CpeT, adaptation raised matches to the 1.8 Angstrom crystal structure 5HI8 from 0 to 71 of 72 draws at median identity of 49.7%. Rebuilt 3Z phycoerythrobilin holoproteins aligned with 5HI8 across 130 to 133 residues, and 11 of 37 confident designs, down to 44.1% identity, stayed within natural P HM1 chromophore stability bounds across 50 ns explicit solvent trajectories.",
+      "authors": [
+        "ding, h.",
+        "Wu, N.",
+        "Qiu, T."
+      ],
+      "doi": "10.64898/2026.11.29.769981",
+      "first_seen": "2026-12-01",
+      "published": "2026-12-01",
+      "reasons": [
+        "protein language model",
+        "AlphaFold",
+        "stability",
+        "protein",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.29.769981",
+      "title": "CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model",
+      "topics": [
+        "Protein language models",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.29.769981"
+    },
+    "doi:10.64898/2026.11.30.769728": {
+      "abstract": "A central challenge in systems biology is understanding the function of every protein in an organism. Evolutionary rate covariation (ERC) infers functional relationships from evolutionary rates but requires orthologs from many species. Here, I tested whether protein language model embeddings could complement ERC using the embedding similarity (ES) between protein sequences. With 215 Drosophilidae and 120 mammal proteomes I compared the predictive performance of ES and ERC against curated interaction, complex, pathway, and disease reference sets. Results showed ES matched or exceeded predictive performance against ERC for four of five reference sets. Part of ES signal tracked amino acid composition but ES remained predictive even after adjusting for composition. ES and ERC were nearly uncorrelated and in cross-validated models each method added information the other lacked. In both clades combining ES and ERC into a single score outperformed the original scores on most reference sets. ES can be calculated on any species proteome and when applied to species related to D. melanogaster, those ES predicted nearly as well as the ES from D. melanogaster. Clustering analysis showed ERC and ES grouped proteins into distinct largely non-overlapping clusters with different functioning protein members. To test the predictive ability of ES it was applied to Deadlock a rapidly evolving piRNA gene and identified Rhino a known partner gene among the top 0.2% gene pairs. It also placed Deadlock with uno and a group of gonad-biased uncharacterized proteins. In sum, protein language model embeddings can complement phylogenetic methods for prioritizing candidate functional partners.",
+      "authors": [
+        "Choi, J. Y."
+      ],
+      "doi": "10.64898/2026.11.30.769728",
+      "first_seen": "2026-12-01",
+      "published": "2026-11-30",
+      "reasons": [
+        "protein language model",
+        "protein"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.30.769728",
+      "title": "Combining language model embeddings and evolutionary rate covariation enhances functional inference of proteins",
+      "topics": [
+        "Protein language models",
+        "Enzymes and function"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.30.769728"
     }
   }
 }

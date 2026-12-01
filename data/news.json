@@ -93,7 +93,7 @@
     "07c6075bcd980764b4f05f673110bd5042f1d085": {
       "category": "产业动态",
       "first_seen": "2026-11-19",
-      "published": "2026-11-17",
+      "published": "2026-11-19",
       "source": "Dealroom",
       "summary": "argenx expands use of Cradle's AI protein-design platform Dealroom",
       "title": "argenx expands use of Cradle's AI protein-design platform",
@@ -188,6 +188,24 @@
       "summary": "Nvidia unveils protein design model, expands healthcare AI tools Investing.com",
       "title": "Nvidia unveils protein design model, expands healthcare AI tools",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUWY4YkhBa0xXbHZqSTNxUWkxT082dEVqbzR2cGtuYmlXczQ1d1lRWkw2bXY4dUxnejhZQ2pNcmNJdl91cHVGSGpYRkh6MXZ0c0xrRFNCdUR5S2tNR0RGUTF0U3NURFZXakswOVlxandzNWhkVTAxWjE0WERFbFlFejJpUUxvcldxbldXSHR3SFJwS0VvNWZUZ3dXWWkzaUpKQ1hVcTh5T0hiNTBmdE81Z19lcVlaNU90QXVvbg?oc=5"
+    },
+    "0e76ae871164b6324eef468215f88c44a7c03dfe": {
+      "category": "产业动态",
+      "first_seen": "2026-12-01",
+      "published": "2026-11-28",
+      "source": "CASRAI",
+      "summary": "AlphaFold Maps the Structural Causes of CRISPR-Cas9 Off-Target Editing CASRAI",
+      "title": "AlphaFold Maps the Structural Causes of CRISPR-Cas9 Off-Target Editing",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RcG9fRV9MeDc4TnVkQ19aTTdhV3p5dlhZZ1FTUVgzVUZhajV2dFVTTW9kVlVMazVZRWhZMUpoSWNQTGJrRkM0ZGx6NWRwTjBDRUplOTRnSEVtNlIwZVBHd00yeEVkdklVbmlLeDZlNzZwN096aGJwWXlQMA?oc=5"
+    },
+    "0ef7a947f1e5ca66189a731590e1aac7ee6b5b04": {
+      "category": "产业动态",
+      "first_seen": "2026-12-01",
+      "published": "2026-11-08",
+      "source": "CASRAI",
+      "summary": "ColabFold: What It Is vs AlphaFold2 CASRAI",
+      "title": "ColabFold: What It Is vs AlphaFold2",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1Q2NERFFvWjFDMHk5OFJkUGhZQ0tIV3BidVRkcmZMWDBfellDd3NITWV1Z2s5NEZfMFFBZ2JwR0l1SXJRQklHRklRTQ?oc=5"
     },
     "11cf21b43a2f4cef05e411bb8d8e802ec26bb844": {
       "category": "产业动态",
@@ -765,6 +783,15 @@
       "title": "UCB adds Cradle's AI to its lab-in-the-loop for antibody discovery",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qSmtRdmdpcllvTk91cjRaUkxhVGFXYWd4dEcxV0k1cXRXSDJSeTA4bXdLT3FaMUcycDVIeDBWS0hzRVlJdm5oRl9nRklJU0JCeUJj?oc=5"
     },
+    "4b90a8bb22c8447b77b3bbdebfc69394084f4209": {
+      "category": "产业动态",
+      "first_seen": "2026-12-01",
+      "published": "2026-11-30",
+      "source": "Wisevoter",
+      "summary": "Core Biotherapeutics Launches AI Drug Discovery Platform Wisevoter",
+      "title": "Core Biotherapeutics Launches AI Drug Discovery Platform",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUVczWVFhckp1bFhtS1Rwdi1BZWtrcV9nUl8tSUpsUlNGWkE5TzhUVWpxQTFkdDdTQzBCemhhRWdqRGdGeHZVcW1iTktlbTBDcno5dGNtNkY2LVJQSnpUZVAtaFl0bDlmT2h3V05jN0ZMdW9ybGVTaXFIUDJNUE9FTUlTdXBHOXVad09F?oc=5"
+    },
     "4beae8684586d8e086ac56b6a3a61bda8f168f74": {
       "category": "产业动态",
       "first_seen": "2026-10-18",
@@ -998,6 +1025,15 @@
       "summary": "What's changed 🚀 Key Highlights • Protenix-v2 Model Released: Introduced protenix-v2, an enhanced-capacity model (464M parameters). It delivers significant accuracy improvements in predicting challenging antibody-antigen complex structures…",
       "title": "Protenix · v2.0.0: Protenix-v2 Model Released",
       "url": "https://github.com/bytedance/Protenix/releases/tag/v2.0.0"
+    },
+    "61c417a92841c10a82c81427ddd5c346398c59bc": {
+      "category": "产业动态",
+      "first_seen": "2026-12-01",
+      "published": "2026-11-30",
+      "source": "Technology Networks",
+      "summary": "AlphaFold-Designed Compound Activates Mutant Insulin Receptors Technology Networks",
+      "title": "AlphaFold-Designed Compound Activates Mutant Insulin Receptors",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVDkzbE5wT0dNckR6RlMwQS0xVjQ5aW9ObVptcUMzbmYxc1pONkdBZERzdmU2U0paaWFUSWhiaTh0aFpOd0xJWlUwVDlWTXB5NGtIc2tOSDhfbFZIVG5wZDRtUmNnenBVcmxXVS05bmk2bDZlTkhCTmZIMDJxNkh0V1RhaVpCMlRLSVRCaDBXN1lMaE0tRV9nVzdRNExsQlRabTF3aHRQRm1ZcGFreGZWMnRMWHNBcTMwQlJZ?oc=5"
     },
     "623c2556cd40476c34bf1b6f479218f00e48fd2c": {
       "category": "产业动态",
@@ -2232,6 +2268,15 @@
       "title": "Nvidia Enters Healthcare AI Partnerships; Unveils Open Protein Design Model",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakFXcG1SMHhnWWRoWXdVTDBYLVdkTW5jd3Y1MWJKakpnamdTSG4xUjdCN0JLbDhDanZXZzFUQ1RHaUJyV3cyUnlkZ3BqOHVXWHRtZC1ReTBWQXAwenpiSWYtYk9RRDZrWHlLcnRtVzE2Wl85UmpndVYxVGpkVGM1N3Fxb0dWR0V4ZHZGMGU1ODZfdXRWR21INk4wYno2Z3RyWVg0ZGEzVQ?oc=5"
     },
+    "d7c575fdbe5fb05309a0021f35735d04d2b4a153": {
+      "category": "产业动态",
+      "first_seen": "2026-12-01",
+      "published": "2026-12-01",
+      "source": "TechBullion",
+      "summary": "AI Can Predict a Protein in Minutes. Proving It Still Takes Months TechBullion",
+      "title": "AI Can Predict a Protein in Minutes. Proving It Still Takes Months",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTdXN1lCTFRJUlNlRGt1LXdyd29ZRG9HTF9Ka3VKaktOSFdjV0FaenhBZ2FLdzZ0WU9UbVNUaUVja2hBdDJ5VUhQa3hPX2QzNndfYS0zMUR2dGkxUTF1dlV0YUc0NXRIazBMR1N2V3VuZjgxZm9WSmo3dmNxN1pSd3YxUDZGZzdfazlsTFpyN08zbVkz?oc=5"
+    },
     "d7e56dd1a3e43d72dac0259ffedbb39b81456dfe": {
       "category": "产业动态",
       "first_seen": "2026-10-17",
@@ -2647,5 +2692,5 @@
       "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.5.1"
     }
   },
-  "updated_at": "2026-11-30T08:39:55+00:00"
+  "updated_at": "2026-12-01T16:16:07+00:00"
 }
