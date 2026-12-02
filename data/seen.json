@@ -744,6 +744,12 @@
       "title": "From static structures to conformational ensembles: Artificial intelligence for protein sampling and dynamics",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002204"
     },
+    "doi:10.1016/j.sbi.2026.103445": {
+      "first_seen": "2026-12-02",
+      "source": "Current Opinion in Structural Biology",
+      "title": "Protein disorder prediction in the post-AlphaFold and protein language models era",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002277"
+    },
     "doi:10.1016/j.str.2026.10.012": {
       "first_seen": "2026-11-19",
       "source": "Structure",
@@ -1151,6 +1157,12 @@
       "source": "Nat Commun",
       "title": "Effective enzyme engineering through modeling kinetic parameter changes upon mutations with geometric deep learning",
       "url": "https://www.nature.com/articles/s41467-026-79287-x"
+    },
+    "doi:10.1038/s41467-026-79940-5": {
+      "first_seen": "2026-12-02",
+      "source": "Nat Commun",
+      "title": "Author Correction: De novo designed protein guiding targeted protein degradation",
+      "url": "https://www.nature.com/articles/s41467-026-79940-5"
     },
     "doi:10.1038/s41538-026-01159-x": {
       "first_seen": "2026-10-08",
@@ -1583,6 +1595,12 @@
       "source": "bioRxiv",
       "title": "SoluProtMut: Siamese Deep Learning for Predicting Solubility Effects of Protein Mutations with Experimental Validation",
       "url": "https://doi.org/10.1101/2025.09.26.676459"
+    },
+    "doi:10.1101/2025.10.08.681198": {
+      "first_seen": "2026-12-02",
+      "source": "bioRxiv",
+      "title": "Uncovering distinct protein conformations using coevolutionary information and AlphaFold",
+      "url": "https://doi.org/10.1101/2025.10.08.681198"
     },
     "doi:10.1101/2025.11.02.685536": {
       "first_seen": "2026-07-26",
@@ -2592,11 +2610,29 @@
       "title": "CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model",
       "url": "https://doi.org/10.64898/2026.11.29.769981"
     },
+    "doi:10.64898/2026.11.29.770068": {
+      "first_seen": "2026-12-02",
+      "source": "bioRxiv",
+      "title": "Guiding a generative model of protein motion with enhanced-sampling methods",
+      "url": "https://doi.org/10.64898/2026.11.29.770068"
+    },
     "doi:10.64898/2026.11.30.769728": {
       "first_seen": "2026-12-01",
       "source": "bioRxiv",
       "title": "Combining language model embeddings and evolutionary rate covariation enhances functional inference of proteins",
       "url": "https://doi.org/10.64898/2026.11.30.769728"
+    },
+    "doi:10.64898/2026.11.30.769921": {
+      "first_seen": "2026-12-02",
+      "source": "bioRxiv",
+      "title": "NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties",
+      "url": "https://doi.org/10.64898/2026.11.30.769921"
+    },
+    "doi:10.64898/2026.12.01.770242": {
+      "first_seen": "2026-12-02",
+      "source": "bioRxiv",
+      "title": "Prediction of residue-level protein hydrogen exchange using a physics-informed graph neural network and characterization of the information limits of mHDX-MS",
+      "url": "https://doi.org/10.64898/2026.12.01.770242"
     }
   }
 }

@@ -3210,6 +3210,27 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43044348/"
     },
+    "doi:10.1016/j.sbi.2026.103445": {
+      "abstract": "",
+      "authors": [
+        "Lukasz Kurgan"
+      ],
+      "doi": "10.1016/j.sbi.2026.103445",
+      "first_seen": "2026-12-02",
+      "published": "2027-02",
+      "reasons": [
+        "protein language model",
+        "AlphaFold",
+        "protein"
+      ],
+      "source": "Current Opinion in Structural Biology",
+      "source_id": "10.1016/j.sbi.2026.103445",
+      "title": "Protein disorder prediction in the post-AlphaFold and protein language models era",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002277"
+    },
     "doi:10.1016/j.str.2026.10.012": {
       "abstract": "",
       "authors": [
@@ -5117,6 +5138,36 @@
       ],
       "url": "https://www.nature.com/articles/s41467-026-79287-x"
     },
+    "doi:10.1038/s41467-026-79940-5": {
+      "abstract": "",
+      "authors": [
+        "Zhendong Li",
+        "Gan Qiao",
+        "Xianghe Wang",
+        "Ming Wang",
+        "Jinyu Cheng",
+        "Guipeng Hu",
+        "Xiaomin Li",
+        "Jing Wu",
+        "Jia Liu",
+        "Cong Gao",
+        "Liming Liu"
+      ],
+      "doi": "10.1038/s41467-026-79940-5",
+      "first_seen": "2026-12-02",
+      "published": "2026-12-02",
+      "reasons": [
+        "de novo design",
+        "protein"
+      ],
+      "source": "Nat Commun",
+      "source_id": "10.1038/s41467-026-79940-5",
+      "title": "Author Correction: De novo designed protein guiding targeted protein degradation",
+      "topics": [
+        "General"
+      ],
+      "url": "https://www.nature.com/articles/s41467-026-79940-5"
+    },
     "doi:10.1038/s41538-026-01159-x": {
       "abstract": "",
       "authors": [
@@ -7011,6 +7062,32 @@
         "Experimental validation"
       ],
       "url": "https://doi.org/10.1101/2025.09.26.676459"
+    },
+    "doi:10.1101/2025.10.08.681198": {
+      "abstract": "Protein structure prediction has been transformed by AlphaFold, yet a key challenge remains: characterizing the multiple conformations adopted by proteins that can switch between different folds without knowledge of their potential binding partners. Existing methods rely on sampling the multiple sequence alignment (MSA), either through random sampling or clustering, but these methods are statistically inefficient and do not explicitly utilize coevolutionary information during MSA sampling. We introduce an iterative sampling framework that systematically explores the MSA space using residue-specific frequencies and coevolutionary patterns inferred via Markov random fields. We further develop tools to identify a protein's variable region and extract representative structures, yielding a compact, high-quality ensemble with good coverage of distinct conformations. On a benchmark set of fold-switching proteins, our method outperforms existing ones by substantially improving the diversity of the sampled structures. Overall, this work significantly advances our ability to characterize the conformational landscape of proteins.",
+      "authors": [
+        "Chen, Y.",
+        "Wong, S. W. K.",
+        "Kou, S. C."
+      ],
+      "doi": "10.1101/2025.10.08.681198",
+      "first_seen": "2026-12-02",
+      "published": "2026-12-01",
+      "reasons": [
+        "structure prediction",
+        "AlphaFold",
+        "protein",
+        "binding",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.1101/2025.10.08.681198",
+      "title": "Uncovering distinct protein conformations using coevolutionary information and AlphaFold",
+      "topics": [
+        "Structure generation"
+      ],
+      "url": "https://doi.org/10.1101/2025.10.08.681198"
     },
     "doi:10.1101/2025.11.02.685536": {
       "abstract": "Enzyme engineering plays a vital role in tailoring biocatalyst performance to meet the needs of target applications. However, the number of sequence trajectories possible from a single wildtype enzyme sequence is too vast to traverse experimentally. Here we present a novel approach that first expands the experimentally accessible sequence space using ultrahigh throughput screening (uHTS), and then uses indirect and low fidelity assay data to create a \"fingerprint\" for a target enzyme class. Experimental data from microfluidic uHTS are extracted and used to engineer specificity into an unspecific peroxygenase (UPO) from Aspergillus brasiliensis (AbrUPO). We created a library with more than 5 million different variants expressed in Komagataella phaffii (Pichia pastoris). Microfluidic droplet sorting was then used to generate a dataset of >30,000 unique sequences paired with function data. This dataset was then used to train a task-specific generative model using the Variational Search Distributions (VSD) framework. We compared the variants selected by rank aggregation from the screening data (R series) with novel sequences generated by the refined generative model (G series). While the wildtype enzyme produces nearly equal amounts of both the desired styrene oxide and undesired phenylacetaldehyde products, three out of five of the highest scoring G series variants produced product mixtures more enriched in the desired compound. In comparison, only one of the five highest scoring R series variants showed this improvement. Overall, the variant most enriched in desired product, G929, produced 2.4x more styrene oxide than phenylacetaldehyde, while G3 and G167, produced the highest quantities of desired product at 2.3x enrichment over the undesired product. Further analysis confirmed that our task-specific generative model outperforms existing models pre-trained on large publicly available datasets. This unique combination of uHTS and generative protein modelling provides an intelligent exploration mechanism which not only enables efficient enzyme discovery, but also accelerates optimization and enables predictive insights that are difficult to achieve with either approach alone.",
@@ -11935,6 +12012,30 @@
       ],
       "url": "https://doi.org/10.64898/2026.11.29.769981"
     },
+    "doi:10.64898/2026.11.29.770068": {
+      "abstract": "Partially unfolded states and folding intermediates are rarely reached by molecular dynamics starting from the native state, and enhanced sampling methods that push simulations over such barriers still require simulation time. Here the same ideas steer a generative model of protein motion, trained on molecular dynamics of many proteins, that proposes how a backbone moves over a time lag; no molecular dynamics is run. A flat-bottomed condition restraint on a collective variable requests a structural feature, and a history-dependent bias of the exploratory on--the fly probability-enhanced sampling (OPES) type pushes the search away from the structures already found. Every proposed structure is rebuilt to all atoms and minimized in implicit solvent under a restraint against stereocentre inversion: none of 803,971 kept structures in the 280 runs of the guidance-scheme and mode comparisons contain an inverted stereocentre, nor do the runs that request a feature, and the rebuilt peptide units of the domains are planar to within 0.15 degrees. From the native state of the FF domain, Fyn SH3 and the engrailed homeodomain, unguided generation reaches force-field minima with the topology of published folding intermediates, and in GB3 minima with a displaced helix or a cracked hairpin. Only the model reaches the undocked helix-1 arrangement of the engrailed homeodomain (4 of 5 runs); moves along soft vibrational or elastic-network modes of the same size, or two and three times larger, reach it in none. Once a run has reached the FF helix-4-loss class, the history-dependent bias raises the number of class members about 55-fold at 150 cycles and about 13-fold at 300; by the prespecified criterion, no scheme reached a protein class sooner or in more runs than unguided generation. When a feature is requested, 9 of 12 pre-specified conditions returned minima that still show it after unrestrained minimization, at 3.6-9.8 times the rate at which unguided generation yields qualifying structures; the gain held against new unguided runs in 9 of the 11 successful conditions, and component-removal runs place it on the condition restraint. The structures are strained local minima, and we do not estimate their populations.",
+      "authors": [
+        "Shao, Q."
+      ],
+      "doi": "10.64898/2026.11.29.770068",
+      "first_seen": "2026-12-02",
+      "published": "2026-12-01",
+      "reasons": [
+        "generative model",
+        "folding",
+        "protein",
+        "peptide",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.29.770068",
+      "title": "Guiding a generative model of protein motion with enhanced-sampling methods",
+      "topics": [
+        "Structure generation",
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.29.770068"
+    },
     "doi:10.64898/2026.11.30.769728": {
       "abstract": "A central challenge in systems biology is understanding the function of every protein in an organism. Evolutionary rate covariation (ERC) infers functional relationships from evolutionary rates but requires orthologs from many species. Here, I tested whether protein language model embeddings could complement ERC using the embedding similarity (ES) between protein sequences. With 215 Drosophilidae and 120 mammal proteomes I compared the predictive performance of ES and ERC against curated interaction, complex, pathway, and disease reference sets. Results showed ES matched or exceeded predictive performance against ERC for four of five reference sets. Part of ES signal tracked amino acid composition but ES remained predictive even after adjusting for composition. ES and ERC were nearly uncorrelated and in cross-validated models each method added information the other lacked. In both clades combining ES and ERC into a single score outperformed the original scores on most reference sets. ES can be calculated on any species proteome and when applied to species related to D. melanogaster, those ES predicted nearly as well as the ES from D. melanogaster. Clustering analysis showed ERC and ES grouped proteins into distinct largely non-overlapping clusters with different functioning protein members. To test the predictive ability of ES it was applied to Deadlock a rapidly evolving piRNA gene and identified Rhino a known partner gene among the top 0.2% gene pairs. It also placed Deadlock with uno and a group of gonad-biased uncharacterized proteins. In sum, protein language model embeddings can complement phylogenetic methods for prioritizing candidate functional partners.",
       "authors": [
@@ -11955,6 +12056,58 @@
         "Enzymes and function"
       ],
       "url": "https://doi.org/10.64898/2026.11.30.769728"
+    },
+    "doi:10.64898/2026.11.30.769921": {
+      "abstract": "The programmable design of high-affinity protein binders remains a central challenge in protein engineering, requiring the simultaneous optimization of molecular recognition, structural stability, and developability. Here, we introduce NeuroBind, a multimodal, closed-loop framework for de novo binder generation and automated affinity maturation. NeuroBind integrates deep learning, evolutionary constraints, and physics-based evaluation to guide the design of antibodies, nanobodies, scFvs, and peptides, with support for chemically modified targets and user-defined biophysical objectives. Its dedicated Affinity Module incorporates predicted binding affinity directly into candidate evaluation and optimization, achieving an absolute Spearman correlation of 0.635 with experimentally measured KD. Using 2,640 binder-target pairs from ProteinBase, we characterize associations between computational metrics and experimental binding and expression outcomes. Separately, we compare NeuroBind with BoltzGen, RFdiffusion3, RFAntibody, and FreeBindCraft across IL-6, PD-L1, and TNF-. Among the top 10 designs in each evaluated group, NeuroBind achieves the highest median predicted interface confidence, as measured by minimum ipSAE, in seven of nine target-modality combinations, outperforming all evaluated competing methods for VHH nanobody and Fab antibody design across all three targets. By unifying binder generation, affinity estimation, and property-aware refinement, NeuroBind provides an accessible platform for programmable binder discovery across diverse protein architectures.",
+      "authors": [
+        "Amani, K.",
+        "Amirabadi, D. G."
+      ],
+      "doi": "10.64898/2026.11.30.769921",
+      "first_seen": "2026-12-02",
+      "published": "2026-12-01",
+      "reasons": [
+        "protein engineering",
+        "deep learning",
+        "antibody design",
+        "de novo design",
+        "affinity maturation",
+        "stability"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.30.769921",
+      "title": "NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties",
+      "topics": [
+        "Binders and therapeutics",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.30.769921"
+    },
+    "doi:10.64898/2026.12.01.770242": {
+      "abstract": "Hydrogen-deuterium exchange (HDX) measurements provide experimentally grounded views of protein stability and conformational accessibility, but the extent to which different HDX modalities can supervise residue-level machine-learning models remains unclear. Motivated by the recent release of high-throughput intact-protein multiplexed HDX-MS (mHDX-MS) data, we developed a physics-informed graph neural network for residue-level HDX protection prediction that integrates large-scale weak HDX constraints with sparse residue-resolved HDX-NMR supervision. Proteins were represented as multi-relational residue graphs with backbone, hydrogen-bond-like, and spatial edges. Node features encoded amino acid chemistry, burial/exposure, local geometry, source/topology indicators, and explicit Best-Vendruscolo (BV)-derived terms. Weak supervision was derived from 3,590 proteins in the mHDX-MS dataset using sorted opening-energy profiles matched through a permutation-invariant distributional loss, whereas strong supervision was provided by 16 residue-resolved HDX-NMR anchor proteins curated from the mHDX-MS study and previous literature. In leave-one-protein-out evaluation, the final joint model achieved mean Pearson and Spearman correlations of 0.437 and 0.407, respectively, with a mean absolute error of 0.821, and significantly outperformed classical structure-based baselines, including BV (Pearson 0.320; paired bootstrap {Delta}r = +0.117, 95% CI [+0.037, +0.197], P(favorable) = 0.998). A strong-only model trained on residue-resolved anchors performed nearly as well (Pearson 0.428; {Delta}r vs. BV = +0.107, 95% CI [+0.032, +0.178]), whereas weak-only training from intact-protein mHDX-MS labels alone remained uninformative for residue-level prediction (Pearson 0.049). Together with prior work, these results indicate that intact-protein mHDX-MS provides faithful distribution-level energetic constraints but is inherently limited for residue-level supervision on its own because it does not resolve residue identity. More broadly, our findings identify label resolvability as a key determinant of what HDX measurements make learnable in machine-learning models and suggest that future progress is likely to depend on higher-throughput HDX modalities that retain at least partial residue disambiguation.",
+      "authors": [
+        "Kan, Z.",
+        "Zhou, H.",
+        "Meinhold, D.",
+        "Rosenthal, R.",
+        "Gupta, M."
+      ],
+      "doi": "10.64898/2026.12.01.770242",
+      "first_seen": "2026-12-02",
+      "published": "2026-12-02",
+      "reasons": [
+        "stability",
+        "graph neural network",
+        "protein",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.01.770242",
+      "title": "Prediction of residue-level protein hydrogen exchange using a physics-informed graph neural network and characterization of the information limits of mHDX-MS",
+      "topics": [
+        "Structure generation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.01.770242"
     }
   }
 }

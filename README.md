@@ -7,50 +7,45 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-01** (`2026-12-01T16:16:05Z`)
+Updated: **2026-12-02** (`2026-12-02T21:43:13Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model](https://doi.org/10.64898/2026.11.29.769981)<br><sub>ding, h., Wu, N., Qiu, T.</sub> | bioRxiv<br>2026-12-01 | Protein language models, Experimental validation |
-| 2 | [Effects of grain- and oilseed-based fermented protein on the growth and health of penaeid shrimp: An AI-driven meta-analysis](https://linkinghub.elsevier.com/retrieve/pii/S2352513426005831)<br><sub>Buwen Sun, Zhi Li, Xiaohan Li et al.</sub> | Aquaculture Reports<br>2026-12 | General |
-| 3 | [Physics-Guided Generative Modeling Reveals that Steric Conflict Resolution Drives Ligand Specificity and Induced-Fit Adaptation](https://doi.org/10.64898/2026.11.28.769850)<br><sub>Zhang, D., Ai, C., Liu, Y. et al.</sub> | bioRxiv<br>2026-11-30 | Structure generation |
-| 4 | [Alpha-Mod: Structure Prediction of Chemically Modified Peptides Using Machine Learning Force Fields](https://doi.org/10.64898/2026.11.28.769872)<br><sub>Varun,, Jain, S., Mehta, N. K. et al.</sub> | bioRxiv<br>2026-11-30 | Structure generation, Binders and therapeutics |
-| 5 | [Force Field Steering for Ligand Geometry in Diffusion-Based Structure Prediction](https://doi.org/10.64898/2026.11.26.769546)<br><sub>Kim, S.</sub> | bioRxiv<br>2026-11-30 | Structure generation, Binders and therapeutics |
-| 6 | [Combining language model embeddings and evolutionary rate covariation enhances functional inference of proteins](https://doi.org/10.64898/2026.11.30.769728)<br><sub>Choi, J. Y.</sub> | bioRxiv<br>2026-11-30 | Protein language models, Enzymes and function |
-| 7 | [ppigFinder: an integrated desktop application for bacterial genome annotation and AlphaFold 3 based protein protein interaction screening](https://doi.org/10.64898/2026.08.23.746524)<br><sub>Oka, G. U., Adan, W. C., Calomeno, C. Q. et al.</sub> | bioRxiv<br>2026-11-30 | General |
-| 8 | [Representation Over Architecture: Frozen ESM-2 Embeddings Versus Encoder Design for Protein Secondary Structure Prediction on CB513.](https://pubmed.ncbi.nlm.nih.gov/43111710/)<br><sub>Alam A, Kumar M</sub> | PubMed<br>2026 Nov 30 | Protein language models |
-| 9 | [AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding.](https://pubmed.ncbi.nlm.nih.gov/43108763/)<br><sub>Zhang R, Lou Y, Chen H et al.</sub> | PubMed<br>2026 Nov 30 | Structure generation, Sequence design |
-| 10 | [PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.](https://pubmed.ncbi.nlm.nih.gov/43108489/)<br><sub>Hu Z, He D, Li L et al.</sub> | PubMed<br>2026 Nov 30 | General |
-| 11 | [VGICs-pred: a homology-controlled protein language model method for voltage-gated ion channel annotation and exploratory sequence-feature analysis.](https://pubmed.ncbi.nlm.nih.gov/43108465/)<br><sub>Gao Z, Zhang Y, Jiao Y et al.</sub> | PubMed<br>2026 Nov 30 | Protein language models |
-| 12 | [CEM 2.0: Co-evolution-guided mining of superior extremophilic proteins via a curated proteome database and protein language model.](https://pubmed.ncbi.nlm.nih.gov/42910295/)<br><sub>Zhang Z, Ma L, Ding M et al.</sub> | PubMed<br>2026 Dec 01 | Protein language models, Experimental validation |
-| 13 | [Protein-level representations outperform nucleotide foundation models for virulence-factor classification in an organism-level holdout benchmark.](https://pubmed.ncbi.nlm.nih.gov/42617349/)<br><sub>Zaharnytskyi D</sub> | PubMed<br>2026 Dec 01 | Structure generation, Protein language models, Enzymes and function |
-| 14 | [Physics-Based Energy Functions for Computational Protein Design.](https://pubmed.ncbi.nlm.nih.gov/42297629/)<br><sub>Gaillard T</sub> | PubMed<br>2026 Dec 01 | Structure generation, Sequence design, Enzymes and function, Experimental validation |
+| 1 | [Protein disorder prediction in the post-AlphaFold and protein language models era](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002277)<br><sub>Lukasz Kurgan</sub> | Current Opinion in Structural Biology<br>2027-02 | Protein language models |
+| 2 | [Prediction of residue-level protein hydrogen exchange using a physics-informed graph neural network and characterization of the information limits of mHDX-MS](https://doi.org/10.64898/2026.12.01.770242)<br><sub>Kan, Z., Zhou, H., Meinhold, D. et al.</sub> | bioRxiv<br>2026-12-02 | Structure generation |
+| 3 | [Author Correction: De novo designed protein guiding targeted protein degradation](https://www.nature.com/articles/s41467-026-79940-5)<br><sub>Zhendong Li, Gan Qiao, Xianghe Wang et al.</sub> | Nat Commun<br>2026-12-02 | General |
+| 4 | [Guiding a generative model of protein motion with enhanced-sampling methods](https://doi.org/10.64898/2026.11.29.770068)<br><sub>Shao, Q.</sub> | bioRxiv<br>2026-12-01 | Structure generation, Binders and therapeutics |
+| 5 | [Uncovering distinct protein conformations using coevolutionary information and AlphaFold](https://doi.org/10.1101/2025.10.08.681198)<br><sub>Chen, Y., Wong, S. W. K., Kou, S. C.</sub> | bioRxiv<br>2026-12-01 | Structure generation |
+| 6 | [NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties](https://doi.org/10.64898/2026.11.30.769921)<br><sub>Amani, K., Amirabadi, D. G.</sub> | bioRxiv<br>2026-12-01 | Binders and therapeutics, Experimental validation |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 100 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 103 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 44 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 121 |
-| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 76 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 122 |
+| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 77 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 20 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 7 |
-| [General / 综合](#paper-category-general) | 48 |
+| [General / 综合](#paper-category-general) | 49 |
 
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (100)
+#### Structure Generation / 结构生成 (103)
 
+- [Prediction of residue-level protein hydrogen exchange using a physics-informed graph neural network and characterization of the information limits of mHDX-MS](https://doi.org/10.64898/2026.12.01.770242) (bioRxiv, 2026-12-02; first seen 2026-12-02; Structure generation)
+- [Guiding a generative model of protein motion with enhanced-sampling methods](https://doi.org/10.64898/2026.11.29.770068) (bioRxiv, 2026-12-01; first seen 2026-12-02; Structure generation, Binders and therapeutics)
+- [Uncovering distinct protein conformations using coevolutionary information and AlphaFold](https://doi.org/10.1101/2025.10.08.681198) (bioRxiv, 2026-12-01; first seen 2026-12-02; Structure generation)
+- [Force Field Steering for Ligand Geometry in Diffusion-Based Structure Prediction](https://doi.org/10.64898/2026.11.26.769546) (bioRxiv, 2026-11-30; first seen 2026-12-01; Structure generation, Binders and therapeutics)
 - [Physics-Guided Generative Modeling Reveals that Steric Conflict Resolution Drives Ligand Specificity and Induced-Fit Adaptation](https://doi.org/10.64898/2026.11.28.769850) (bioRxiv, 2026-11-30; first seen 2026-12-01; Structure generation)
 - [Alpha-Mod: Structure Prediction of Chemically Modified Peptides Using Machine Learning Force Fields](https://doi.org/10.64898/2026.11.28.769872) (bioRxiv, 2026-11-30; first seen 2026-12-01; Structure generation, Binders and therapeutics)
-- [Force Field Steering for Ligand Geometry in Diffusion-Based Structure Prediction](https://doi.org/10.64898/2026.11.26.769546) (bioRxiv, 2026-11-30; first seen 2026-12-01; Structure generation, Binders and therapeutics)
 - [AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding.](https://pubmed.ncbi.nlm.nih.gov/43108763/) (PubMed, 2026 Nov 30; first seen 2026-12-01; Structure generation, Sequence design)
-- [Protein-level representations outperform nucleotide foundation models for virulence-factor classification in an organism-level holdout benchmark.](https://pubmed.ncbi.nlm.nih.gov/42617349/) (PubMed, 2026 Dec 01; first seen 2026-12-01; Structure generation, Protein language models, Enzymes and function)
 - [Physics-Based Energy Functions for Computational Protein Design.](https://pubmed.ncbi.nlm.nih.gov/42297629/) (PubMed, 2026 Dec 01; first seen 2026-12-01; Structure generation, Sequence design, Enzymes and function, Experimental validation)
+- [Protein-level representations outperform nucleotide foundation models for virulence-factor classification in an organism-level holdout benchmark.](https://pubmed.ncbi.nlm.nih.gov/42617349/) (PubMed, 2026 Dec 01; first seen 2026-12-01; Structure generation, Protein language models, Enzymes and function)
 - [Conditional Dirichlet Flow Matching for exploring the sequence space of protein families](https://doi.org/10.64898/2026.11.26.769518) (bioRxiv, 2026-11-28; first seen 2026-11-29; Structure generation, Experimental validation)
 - [A Benchmark for Generative Modeling of High-Dimensional Enzyme Kinetic Parameters of Metabolic Networks](https://doi.org/10.64898/2026.11.25.769162) (bioRxiv, 2026-11-27; first seen 2026-11-28; Structure generation, Enzymes and function)
 - [Deep Learning Prediction of DNA Damage Response Protein Signaling from H&E Histopathology and Reverse-Phase Protein Arrays in Pan-Gynecologic and Breast Cancers](https://doi.org/10.64898/2026.11.17.766760) (bioRxiv, 2026-11-25; first seen 2026-11-26; Structure generation, Protein language models)
@@ -195,8 +190,9 @@ Updated: **2026-12-01** (`2026-12-01T16:16:05Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (121)
+#### Protein Language Models / 蛋白质语言模型 (122)
 
+- [Protein disorder prediction in the post-AlphaFold and protein language models era](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002277) (Current Opinion in Structural Biology, 2027-02; first seen 2026-12-02; Protein language models)
 - [CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model](https://doi.org/10.64898/2026.11.29.769981) (bioRxiv, 2026-12-01; first seen 2026-12-01; Protein language models, Experimental validation)
 - [Combining language model embeddings and evolutionary rate covariation enhances functional inference of proteins](https://doi.org/10.64898/2026.11.30.769728) (bioRxiv, 2026-11-30; first seen 2026-12-01; Protein language models, Enzymes and function)
 - [Representation Over Architecture: Frozen ESM-2 Embeddings Versus Encoder Design for Protein Secondary Structure Prediction on CB513.](https://pubmed.ncbi.nlm.nih.gov/43111710/) (PubMed, 2026 Nov 30; first seen 2026-12-01; Protein language models)
@@ -320,8 +316,9 @@ Updated: **2026-12-01** (`2026-12-01T16:16:05Z`)
 - [Evaluating Protein Language Model Embeddings for Viral Clade Assignment.](https://pubmed.ncbi.nlm.nih.gov/42011844/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Protein language models)
 
 <a id="paper-category-binders-and-therapeutics"></a>
-#### Binders & Therapeutics / 结合蛋白与治疗 (76)
+#### Binders & Therapeutics / 结合蛋白与治疗 (77)
 
+- [NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties](https://doi.org/10.64898/2026.11.30.769921) (bioRxiv, 2026-12-01; first seen 2026-12-02; Binders and therapeutics, Experimental validation)
 - [Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine.](https://pubmed.ncbi.nlm.nih.gov/43106262/) (PubMed, 2026 Nov 28; first seen 2026-11-30; Binders and therapeutics)
 - [Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders](https://doi.org/10.64898/2026.11.22.768393) (bioRxiv, 2026-11-28; first seen 2026-11-29; Binders and therapeutics, Enzymes and function, Experimental validation)
 - [DASTevolve: Evolving executable protein-design programs with large language models](https://doi.org/10.64898/2026.11.25.769346) (bioRxiv, 2026-11-28; first seen 2026-11-29; Binders and therapeutics, Enzymes and function)
@@ -435,8 +432,9 @@ Updated: **2026-12-01** (`2026-12-01T16:16:05Z`)
 - [Transferable Implicit Solvent Machine Learning Potential for Drugs and Proteins Approaching Ab Initio Accuracy](http://arxiv.org/abs/2607.10887v1) (arXiv, 2026-07-12; first seen 2026-07-14; Experimental validation)
 
 <a id="paper-category-general"></a>
-#### General / 综合 (48)
+#### General / 综合 (49)
 
+- [Author Correction: De novo designed protein guiding targeted protein degradation](https://www.nature.com/articles/s41467-026-79940-5) (Nat Commun, 2026-12-02; first seen 2026-12-02; General)
 - [Effects of grain- and oilseed-based fermented protein on the growth and health of penaeid shrimp: An AI-driven meta-analysis](https://linkinghub.elsevier.com/retrieve/pii/S2352513426005831) (Aquaculture Reports, 2026-12; first seen 2026-12-01; General)
 - [ppigFinder: an integrated desktop application for bacterial genome annotation and AlphaFold 3 based protein protein interaction screening](https://doi.org/10.64898/2026.08.23.746524) (bioRxiv, 2026-11-30; first seen 2026-12-01; General)
 - [PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.](https://pubmed.ncbi.nlm.nih.gov/43108489/) (PubMed, 2026 Nov 30; first seen 2026-12-01; General)
@@ -488,7 +486,7 @@ Updated: **2026-12-01** (`2026-12-01T16:16:05Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-01](outputs/daily/2026-12-01.md)
+- [Daily report for 2026-12-02](outputs/daily/2026-12-02.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->
