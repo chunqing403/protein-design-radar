@@ -282,6 +282,12 @@
       "title": "Effects of grain- and oilseed-based fermented protein on the growth and health of penaeid shrimp: An AI-driven meta-analysis",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S2352513426005831"
     },
+    "doi:10.1016/j.array.2026.101594": {
+      "first_seen": "2026-12-04",
+      "source": "Array",
+      "title": "AMPBAN: A Deep Learning Framework Integrating Protein Sequence and Structural Features for Antimicrobial Peptide Prediction",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2590005626009173"
+    },
     "doi:10.1016/j.bbrc.2026.154391": {
       "first_seen": "2026-09-24",
       "source": "PubMed",
@@ -2633,6 +2639,30 @@
       "source": "bioRxiv",
       "title": "Prediction of residue-level protein hydrogen exchange using a physics-informed graph neural network and characterization of the information limits of mHDX-MS",
       "url": "https://doi.org/10.64898/2026.12.01.770242"
+    },
+    "doi:10.64898/2026.12.02.770741": {
+      "first_seen": "2026-12-04",
+      "source": "bioRxiv",
+      "title": "Evaluating Ligand- and Structure-Aware Graph Neural Networks for MCL-1 Affinity Prediction: Internal and External Benchmarking",
+      "url": "https://doi.org/10.64898/2026.12.02.770741"
+    },
+    "doi:10.64898/2026.12.02.770896": {
+      "first_seen": "2026-12-04",
+      "source": "bioRxiv",
+      "title": "Protein language models miss activating mutations at regulatory interfaces: a mechanism-resolved analysis of glioma driver genes",
+      "url": "https://doi.org/10.64898/2026.12.02.770896"
+    },
+    "doi:10.64898/2026.12.02.770905": {
+      "first_seen": "2026-12-04",
+      "source": "bioRxiv",
+      "title": "AlphaFold Confidence Metrics Differentiate Homogeneous and Heterogeneous Dynamic and Multivalent Protein Complexes",
+      "url": "https://doi.org/10.64898/2026.12.02.770905"
+    },
+    "doi:10.64898/2026.12.03.770993": {
+      "first_seen": "2026-12-04",
+      "source": "bioRxiv",
+      "title": "Structural resolution of T-cell receptor specificity in AlphaFold 3 predictions",
+      "url": "https://doi.org/10.64898/2026.12.03.770993"
     }
   }
 }

@@ -7,28 +7,27 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-02** (`2026-12-02T21:43:13Z`)
+Updated: **2026-12-04** (`2026-12-04T01:24:13Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Protein disorder prediction in the post-AlphaFold and protein language models era](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002277)<br><sub>Lukasz Kurgan</sub> | Current Opinion in Structural Biology<br>2027-02 | Protein language models |
-| 2 | [Prediction of residue-level protein hydrogen exchange using a physics-informed graph neural network and characterization of the information limits of mHDX-MS](https://doi.org/10.64898/2026.12.01.770242)<br><sub>Kan, Z., Zhou, H., Meinhold, D. et al.</sub> | bioRxiv<br>2026-12-02 | Structure generation |
-| 3 | [Author Correction: De novo designed protein guiding targeted protein degradation](https://www.nature.com/articles/s41467-026-79940-5)<br><sub>Zhendong Li, Gan Qiao, Xianghe Wang et al.</sub> | Nat Commun<br>2026-12-02 | General |
-| 4 | [Guiding a generative model of protein motion with enhanced-sampling methods](https://doi.org/10.64898/2026.11.29.770068)<br><sub>Shao, Q.</sub> | bioRxiv<br>2026-12-01 | Structure generation, Binders and therapeutics |
-| 5 | [Uncovering distinct protein conformations using coevolutionary information and AlphaFold](https://doi.org/10.1101/2025.10.08.681198)<br><sub>Chen, Y., Wong, S. W. K., Kou, S. C.</sub> | bioRxiv<br>2026-12-01 | Structure generation |
-| 6 | [NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties](https://doi.org/10.64898/2026.11.30.769921)<br><sub>Amani, K., Amirabadi, D. G.</sub> | bioRxiv<br>2026-12-01 | Binders and therapeutics, Experimental validation |
+| 1 | [Evaluating Ligand- and Structure-Aware Graph Neural Networks for MCL-1 Affinity Prediction: Internal and External Benchmarking](https://doi.org/10.64898/2026.12.02.770741)<br><sub>CHOUDHURY, S. S., NATARAJAN, E.</sub> | bioRxiv<br>2026-12-03 | Binders and therapeutics, Experimental validation |
+| 2 | [Protein language models miss activating mutations at regulatory interfaces: a mechanism-resolved analysis of glioma driver genes](https://doi.org/10.64898/2026.12.02.770896)<br><sub>Al-Quraishi, T.</sub> | bioRxiv<br>2026-12-03 | Sequence design, Protein language models, Enzymes and function |
+| 3 | [AlphaFold Confidence Metrics Differentiate Homogeneous and Heterogeneous Dynamic and Multivalent Protein Complexes](https://doi.org/10.64898/2026.12.02.770905)<br><sub>Walker, D. R., Zare, A., Vanegas, J. M. et al.</sub> | bioRxiv<br>2026-12-03 | Enzymes and function |
+| 4 | [Structural resolution of T-cell receptor specificity in AlphaFold 3 predictions](https://doi.org/10.64898/2026.12.03.770993)<br><sub>Asiaee, A., Hunter, K., Mallal, S. A. et al.</sub> | bioRxiv<br>2026-12-03 | Binders and therapeutics |
+| 5 | [AMPBAN: A Deep Learning Framework Integrating Protein Sequence and Structural Features for Antimicrobial Peptide Prediction](https://linkinghub.elsevier.com/retrieve/pii/S2590005626009173)<br><sub>Wenhui Bai, Wenhao Yang, Yao-Qing Chen et al.</sub> | Array<br>2026-12 | Binders and therapeutics |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
 | [Structure Generation / 结构生成](#paper-category-structure-generation) | 103 |
-| [Sequence Design / 序列设计](#paper-category-sequence-design) | 44 |
+| [Sequence Design / 序列设计](#paper-category-sequence-design) | 45 |
 | [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 122 |
-| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 77 |
-| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 20 |
+| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 80 |
+| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 21 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 7 |
 | [General / 综合](#paper-category-general) | 49 |
 
@@ -38,8 +37,8 @@ Updated: **2026-12-02** (`2026-12-02T21:43:13Z`)
 #### Structure Generation / 结构生成 (103)
 
 - [Prediction of residue-level protein hydrogen exchange using a physics-informed graph neural network and characterization of the information limits of mHDX-MS](https://doi.org/10.64898/2026.12.01.770242) (bioRxiv, 2026-12-02; first seen 2026-12-02; Structure generation)
-- [Guiding a generative model of protein motion with enhanced-sampling methods](https://doi.org/10.64898/2026.11.29.770068) (bioRxiv, 2026-12-01; first seen 2026-12-02; Structure generation, Binders and therapeutics)
 - [Uncovering distinct protein conformations using coevolutionary information and AlphaFold](https://doi.org/10.1101/2025.10.08.681198) (bioRxiv, 2026-12-01; first seen 2026-12-02; Structure generation)
+- [Guiding a generative model of protein motion with enhanced-sampling methods](https://doi.org/10.64898/2026.11.29.770068) (bioRxiv, 2026-12-01; first seen 2026-12-02; Structure generation, Binders and therapeutics)
 - [Force Field Steering for Ligand Geometry in Diffusion-Based Structure Prediction](https://doi.org/10.64898/2026.11.26.769546) (bioRxiv, 2026-11-30; first seen 2026-12-01; Structure generation, Binders and therapeutics)
 - [Physics-Guided Generative Modeling Reveals that Steric Conflict Resolution Drives Ligand Specificity and Induced-Fit Adaptation](https://doi.org/10.64898/2026.11.28.769850) (bioRxiv, 2026-11-30; first seen 2026-12-01; Structure generation)
 - [Alpha-Mod: Structure Prediction of Chemically Modified Peptides Using Machine Learning Force Fields](https://doi.org/10.64898/2026.11.28.769872) (bioRxiv, 2026-11-30; first seen 2026-12-01; Structure generation, Binders and therapeutics)
@@ -142,8 +141,9 @@ Updated: **2026-12-02** (`2026-12-02T21:43:13Z`)
 - [CFlowAMP: Property controllable De Novo AMP design via integrating ESM-2 with conditional flow matching.](https://pubmed.ncbi.nlm.nih.gov/41941849/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Structure generation, Protein language models, Binders and therapeutics, Experimental validation)
 
 <a id="paper-category-sequence-design"></a>
-#### Sequence Design / 序列设计 (44)
+#### Sequence Design / 序列设计 (45)
 
+- [Protein language models miss activating mutations at regulatory interfaces: a mechanism-resolved analysis of glioma driver genes](https://doi.org/10.64898/2026.12.02.770896) (bioRxiv, 2026-12-03; first seen 2026-12-04; Sequence design, Protein language models, Enzymes and function)
 - [Enzymado: Are Protein Language Models Getting Better at Enzyme Tasks?](https://doi.org/10.64898/2026.11.26.769339) (bioRxiv, 2026-11-28; first seen 2026-11-29; Sequence design, Protein language models, Enzymes and function, Experimental validation)
 - [Biophysically grounded deep learning improves protein–protein ΔΔG prediction](https://dx.plos.org/10.1371/journal.pcbi.1014965) (PLoS Comput Biol, 2026-11-25; first seen 2026-11-26; Sequence design, Protein language models)
 - [Augmenting the CATH database: a synthetic protein database for training biophysical-aware inverse folding models.](https://pubmed.ncbi.nlm.nih.gov/43062557/) (PubMed, 2026 Nov 20; first seen 2026-11-21; Sequence design, Protein language models, Experimental validation)
@@ -316,8 +316,11 @@ Updated: **2026-12-02** (`2026-12-02T21:43:13Z`)
 - [Evaluating Protein Language Model Embeddings for Viral Clade Assignment.](https://pubmed.ncbi.nlm.nih.gov/42011844/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Protein language models)
 
 <a id="paper-category-binders-and-therapeutics"></a>
-#### Binders & Therapeutics / 结合蛋白与治疗 (77)
+#### Binders & Therapeutics / 结合蛋白与治疗 (80)
 
+- [Evaluating Ligand- and Structure-Aware Graph Neural Networks for MCL-1 Affinity Prediction: Internal and External Benchmarking](https://doi.org/10.64898/2026.12.02.770741) (bioRxiv, 2026-12-03; first seen 2026-12-04; Binders and therapeutics, Experimental validation)
+- [Structural resolution of T-cell receptor specificity in AlphaFold 3 predictions](https://doi.org/10.64898/2026.12.03.770993) (bioRxiv, 2026-12-03; first seen 2026-12-04; Binders and therapeutics)
+- [AMPBAN: A Deep Learning Framework Integrating Protein Sequence and Structural Features for Antimicrobial Peptide Prediction](https://linkinghub.elsevier.com/retrieve/pii/S2590005626009173) (Array, 2026-12; first seen 2026-12-04; Binders and therapeutics)
 - [NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties](https://doi.org/10.64898/2026.11.30.769921) (bioRxiv, 2026-12-01; first seen 2026-12-02; Binders and therapeutics, Experimental validation)
 - [Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine.](https://pubmed.ncbi.nlm.nih.gov/43106262/) (PubMed, 2026 Nov 28; first seen 2026-11-30; Binders and therapeutics)
 - [Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders](https://doi.org/10.64898/2026.11.22.768393) (bioRxiv, 2026-11-28; first seen 2026-11-29; Binders and therapeutics, Enzymes and function, Experimental validation)
@@ -397,8 +400,9 @@ Updated: **2026-12-02** (`2026-12-02T21:43:13Z`)
 - [Structural feature-based machine learning benchmarking for protein interface prediction.](https://pubmed.ncbi.nlm.nih.gov/42365029/) (PubMed, 2026 Jun 27; first seen 2026-06-30; Binders and therapeutics)
 
 <a id="paper-category-enzymes-and-function"></a>
-#### Enzymes & Function / 酶与功能 (20)
+#### Enzymes & Function / 酶与功能 (21)
 
+- [AlphaFold Confidence Metrics Differentiate Homogeneous and Heterogeneous Dynamic and Multivalent Protein Complexes](https://doi.org/10.64898/2026.12.02.770905) (bioRxiv, 2026-12-03; first seen 2026-12-04; Enzymes and function)
 - [Zero-Shot Generation of Protein Conformational Ensembles Through AlphaFold Latent Flooding](https://doi.org/10.64898/2026.04.16.718914) (bioRxiv, 2026-11-25; first seen 2026-11-26; Enzymes and function, Experimental validation)
 - [De Novo Design of C-H Hydroxylation Enzymes with Programmed Selectivities](https://doi.org/10.64898/2026.11.12.766315) (bioRxiv, 2026-11-16; first seen 2026-11-17; Enzymes and function, Experimental validation)
 - [From static structures to conformational ensembles: Artificial intelligence for protein sampling and dynamics.](https://pubmed.ncbi.nlm.nih.gov/43044348/) (PubMed, 2026 Nov 17; first seen 2026-11-17; Enzymes and function, Experimental validation)
@@ -486,7 +490,7 @@ Updated: **2026-12-02** (`2026-12-02T21:43:13Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-02](outputs/daily/2026-12-02.md)
+- [Daily report for 2026-12-04](outputs/daily/2026-12-04.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->
