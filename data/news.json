@@ -54,6 +54,15 @@
       "title": "bionemo-framework · v2.7rc1",
       "url": "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/releases/tag/v2.7rc1"
     },
+    "055c2999072418c178878d0b581d8954ed475c79": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-02",
+      "source": "ForkLog",
+      "summary": "Biology to Spec: How AI and Medicine Are Learning to Design Proteins and Edit Genes ForkLog",
+      "title": "Biology to Spec: How AI and Medicine Are Learning to Design Proteins and Edit Genes",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT1hyb0pHTmRpemRKaXFjNWpSZ1BvLUdMMVc4bmZRaDRTTUxnMUE3bm9sMTNaUWFFeW1YSmJlRGEzYldLbVJKYTdHQ2NwNnE1TmRKX2NjUVE5VWF0NnBxVDlKa0w5LXpZTnkwclNZR3ktUjFmV2tUR2RtdkxURXNCSEx2RWxCOGZ6bmtLSzlZYmtpaTdqb3pmRkFJX1hPYnFwcHRrcXI1Qm5odw?oc=5"
+    },
     "05b7f9783ee9b14345f93fc4b78cc9c4088a5ca1": {
       "category": "模型与工具",
       "first_seen": "2026-09-29",
@@ -125,6 +134,15 @@
       "summary": "Google tests AI watermarks for proteins with SynthID Bio The Rundown AI",
       "title": "Google tests AI watermarks for proteins with SynthID Bio",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY2dwd2ZsWlVWVWFtd3p0S1BqcGZMdk5HNmpfM1hWZC1Nc2pKUzI5blhrMkp0ajFzTzV1ZnJxMkhOXzNXRXE4OFF3a2JmX09aaVVEcFdQWnRtcG9KTnBXNHg2WDRCQXd0SEFablY3Uk5XZmNTeWRpTlZxSDdaLXNVc21aVQ?oc=5"
+    },
+    "09ae9ef6d9f1e1a59486a5eb3e76d009b55721ed": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-04",
+      "source": "Briefs Finance",
+      "summary": "Insilico, Hansa Biopharma Team on AI Enzyme Design Briefs Finance",
+      "title": "Insilico, Hansa Biopharma Team on AI Enzyme Design",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS0dmdkRnTHUwaXRnTm1CVHduLXMwdVk4VG1uelNtSklYbG1ValczdUp5R0tiV2FQWndEUjJDcEM2YlU3a3ZzZzkwbkc0bUk5M0NQUlRYMkF6aTNIOGxwSXVtMVBUYlNxQnlWZHBIWE9DUnRJUVVnRGl6MHViYWdxdF9mR19qUHFvRWZHUy1fbVdLUQ?oc=5"
     },
     "0a7d54ac6c7de07576f573779c20692d33ba8f7b": {
       "category": "产业动态",
@@ -314,6 +332,24 @@
       "summary": "Manchester helps validate AI protein design breakthrough The University of Manchester",
       "title": "Manchester helps validate AI protein design breakthrough",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFM4Zlh3SjBvU0hUaUc1WTctc19pZmRFOEJyZjM1UkV1cERDVGJFanB4dGRsbVpheHhPdWJBV2o0OVJrY2FQc0hlcGZWVTNMbzFJMmtQMWhjc2oxUGZiTjY0N0Z3T182Y3NXZkdwaFkyZW1zUnFBdjVIUFVzTTdNbGc3SzA?oc=5"
+    },
+    "16759893872f827bc75bc9e474a8565c4b756fef": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-05",
+      "source": "MLQ.ai",
+      "summary": "AlphaFold Helps Decode How Snow Flies Stay Active Below Zero MLQ.ai",
+      "title": "AlphaFold Helps Decode How Snow Flies Stay Active Below Zero",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdG0tUjBlSGhxUU1WNF93Yk1ORmFIbGNxV1A2RmUwd25mbFY1R3RiNjBid1NzZFRMaU1WS1V4Sk93Y1RCM3lDYW43RW9MRTVRU2F4NW9TaWc0YnlJOHRNV3hmcl9ualR1OUhXU0VFWGc4YUs1dUgtb2xXcW5qMU96T3BVTXp5MFhm?oc=5"
+    },
+    "167a4f6b611cb26040d5a1b30de64320b19d6f85": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-01",
+      "source": "American Society for Biochemistry and Molecular Biology",
+      "summary": "Teaching AI the language of proteins American Society for Biochemistry and Molecular Biology",
+      "title": "Teaching AI the language of proteins",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFZxWHdQVmRnZXVoMERqQ01WbXRXOXhaS0Q4cFNKdmlSajQ3cUxuRjczSWFSejhUeHBfQWhsSTBVU3BqNTlYbWdIODJtOUVGaE1MWFRKaGstcWpKSGpXOEJZNU50U1NxMEV3dDZ2Z2ZLTkZ3Q3NTcUdESFZWUjc0QzcwVUFtOGZnSVFDUA?oc=5"
     },
     "16f0ceac6403118a574f6a4f59ca33087c7e2f60": {
       "category": "产业动态",
@@ -567,6 +603,15 @@
       "title": "AI Drug Discovery Stocks Surge Across the Board; Pharmaresources Hits 20% Daily Limit Up",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84aEM2V09ybEJRanZCbDJMMjZJRFpCZW1RZUxvQmlJRnhqaXFRTEtEZTJja3VYYWM0bE8xOExVV1I5RUdYVms3bFZqMlV6eDN5cU1SamFrS0szTlM0VjdBem9XVWJSTjBuaUxaYVVxM0d2WWJGdXc?oc=5"
     },
+    "315d3f04d6fb713e2a89b7c3a7b092342318e99c": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-01",
+      "source": "Astrobiology Web",
+      "summary": "Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets Astrobiology Web",
+      "title": "Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSWxZUGxoMHhreXRoU3JEUTg2azVTRy0zdkY4eXh1TkxVMDcwSkFDamVvQ21zZ2tNaXltWXhTQnd1MVRHSTlYSGJ5akdmN0tfYlNkTlRFc1NGb0VOVE5BenFfT0J4Y0xmem4yUzBIREQwdmg2N2FRMll2c2FLZnJmVkJZR0Q5YWNMN1g1Uk9pRVlISXB4WTRLT1RQUTlHLTdEZzBHbU01UWR0YVFqQVIyWnJUNXBKS3RjSW14SHlNcjlhRzdsdjUxUGNiNHBRYXo0UU9kYnQ0V3dPZzh6UXMyV1BLdlFrQzhuRnlrR1JleXo?oc=5"
+    },
     "33c6ae1b71edbb208260734c4503a3b1fb2650de": {
       "category": "产业动态",
       "first_seen": "2026-10-26",
@@ -593,6 +638,15 @@
       "summary": "Alphabet's Isomorphic Labs in funding talks at $40 billion valuation as AI drug discovery accelerates streamlinefeed.co.ke",
       "title": "Alphabet's Isomorphic Labs in funding talks at $40 billion valuation as AI drug discovery accelerates",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb3lpY1JDTGZBQmdPNGpSdFJ2eWRkZUdLX2JLbVVWS3lyTlFVR2xwS0lQRnRYTGFPVG95RUg2VXBETl9Hb19RTVA2THl1SWhRbkVYYVhJTUdVQUZjYTZ4UUtDWDM5dENFOGI1aFFGSVRRbjNMNjdqTUlIYnRENnNtakdNT1NmZDJ0Qi1XeXVjV1dVb1I1eUk0elFGTTdxOWhhMEZXdUtiQ2JjbENCS2VZNFF1MndkNVlzSVYxSWJXSk9RUlBBbmlTYW5kbFJ2QQ?oc=5"
+    },
+    "35f38a794d8314586b7dd5e0abdf0de4e765249b": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-11-11",
+      "source": "Dealroom",
+      "summary": "Third Rock Ventures signs up to $2.16B AI antibody-discovery deal with China's Funnel Biosciences Dealroom",
+      "title": "Third Rock Ventures signs up to $2.16B AI antibody-discovery deal with China's Funnel Biosciences",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYl9NdHN3dUpyNWpxd0pDNHc4UlYzSkJGRjBZaFFWZC1yYTdjNVY1clJCSkh2VE1tNC00dVh6eVprZlNIYlAyMmZtLWVmdExCY3d4eUNqcmM3NURyTm9EaXRDSW5MajdFd3V2cE1nb09faW9ReDRxZjlZaVpYYnZpamV0TVJ1bkZIaGFhTms4QkU3QUU3Ynh3cllmc1dDdmN4SFM2bF9uZ2tpRW9BME4zTm1MaS1GVVVGSHdQc3Y0RC1PUDJqVEt4RjJ3?oc=5"
     },
     "36c0f51fcc35b143a37d0d6fcd430c3b7fc0cdd7": {
       "category": "产业动态",
@@ -792,6 +846,15 @@
       "title": "Plain-English AI Produces Validated Drug-Candidate Proteins Against Rare Disease Target",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOak1hN09MY1hZWkx3QlNMUFl1RWFuWEgta3BCd1QwdWxiNVU1Ym1jdVEtOW1rQU1qd0p4dksyZEN6QzNCbXlZTlZEdnY3SlNGU0JUZUZrQUZuTEFaaGhVX280ZUZlbU9xYlc4MWpuR3ZSOWhmb3hEMVNEWXNiR3pwZGRHTE1ES25zLVM0dnBmNU5qNzZVeE16MzllRzY1THo4Wk1mMXVBaVQyT1FOZ0gwaFZsckV3emRHakpIbWFjTlZudVVHSnU2U3BMZ3ZCWlFuZTdqYnJEeGdIdw?oc=5"
     },
+    "46eb06626fb86b226dbea4778c002e2da1070107": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-04",
+      "source": "AllSci",
+      "summary": "Hansa Biopharma taps Insilico's AI to design therapeutic enzymes for autoimmune disease AllSci",
+      "title": "Hansa Biopharma taps Insilico's AI to design therapeutic enzymes for autoimmune disease",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOck8xcHdONzl0WFVtRGp3OG10VnFDZ1Myd0JpSUpqM0lTOVNDZm1LNFVNVGdHaXlNMWdEcFVFZ2YtUkMzendUVi0yY1NUUXhpeHNnNHlLTGR1amMzSFZ2enNEYkdzZUpqckJvc1RqM3JMcWdra1hCN0xUMklraFlDOEFn?oc=5"
+    },
     "484010dc79155d1026a4fc8829c500ce785b859b": {
       "category": "产业动态",
       "first_seen": "2026-11-10",
@@ -818,6 +881,15 @@
       "summary": "AI Protein Design Market Size And Share Report, 2026-2033 grandviewresearch.com",
       "title": "AI Protein Design Market Size And Share Report, 2026-2033",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPenltNjI0T3lJUUNNY09hY0dGaGoxLXNVZGR4MTR2TWY3dWQxVEpILUtUcU1TUGxnWWNORHFrVXhkWjFIZlBYMVoxWmlVeXZvOTdaeDA5MGk5bGxBVi1hZkJQNzd3amN5ay0yRE1HMFNmM1UtdFVHQWJUSF9xdzJqQnF0R0FxaUUyb1Q0?oc=5"
+    },
+    "4af5ac63312f7ab11daef3ae06e5966543576886": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-04",
+      "source": "explainx.ai",
+      "summary": "Dream-Folding-Bench: Agents vs AlphaFold 3 (2026) explainx.ai",
+      "title": "Dream-Folding-Bench: Agents vs AlphaFold 3 (2026)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUFY5bENrWmJFRlN2TnRwRkRmdE80WkhSTVNmbkgtbzBHU1lKUUlOb3pubDlVSHVhTlByMVFGMDdPbzJxZ3lHY0VYUHp6RlFYT0k0XzEzcHVwRHBjYlYxTUxqWlF3YmhHcmhCTGZ5VURDcVZTUFpWTkJFcFhfTTI3TElWWW1KVTAzazVXUmNZZWpCVWVT?oc=5"
     },
     "4b38c7666f0120f885bb0f3bcfe480ee11fcb8fb": {
       "category": "产业动态",
@@ -1125,6 +1197,15 @@
       "title": "The AlphaFold judge who built an AI drug company",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96dTJfNmE2ZGNKd3RSdk1OcVZwRG5mbG9Qbzd3d2ZuR0RaTmE4cmdWdzBoZVhpazlyS3FTd3NsYzNVR0s2TnpyTEg5eFV3WlZlQ2M4dkVrcw?oc=5"
     },
+    "6980ea379e3b24f4a82a5bef9a6537151b42a17b": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-11-18",
+      "source": "R&D World",
+      "summary": "NVIDIA exec on how AI helped David Baker’s lab design a pesticide-degrading enzyme R&D World",
+      "title": "NVIDIA exec on how AI helped David Baker’s lab design a pesticide-degrading enzyme",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWpya2dUTWczSTNZNDltb2lONy1uQjBCcm5jX0ZYRGhMMkNnMGQ3N2owd2psYjNReC0yVG4zTF9oYlBPalZvSHE4Z1pRb1o5aFhPM2VIeEVuVGVYMy1xakNpRnZBdzVhem45ZzVZYlF2OUZlRGhWOHJDTHZLV1daWUpBeW1Tdm1yMHNTanNhYm5ST0doMTY5NEtjbTZ1WEFrNVRNc2FoUUZGdlVzLXFRb0J3?oc=5"
+    },
     "69be37e77b95af4aecf4e053c7ba4105746ba176": {
       "category": "产业动态",
       "first_seen": "2026-10-09",
@@ -1151,6 +1232,15 @@
       "summary": "Astellas signs potential USD 400m-plus deal with AI Proteins for de novo miniprotein discovery AllSci",
       "title": "Astellas signs potential USD 400m-plus deal with AI Proteins for de novo miniprotein discovery",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmx3Z1NZSjBhX0VUc292aE1Vd2NPejZaeHI1bzBfc1E1a2QwS0RkamxXT3J5N1ZMVVVFWUdCTXJSNWJ2b1N2RWIzR3lpSTRtMU9xeGxNYkFmbUh4SkJsOTZqN0UyQ2ZianN5VXlQcHNrVmJDcllpaXFueEl4S2ZDeXFZMmVEMUVjRXpQYzNFbE8zWVBfMEpzS2R2bkd0WmlxOWU0?oc=5"
+    },
+    "6a94b4fd1fb8b2301429bfffe4cdad255d092f2b": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-04",
+      "source": "Briefs Finance",
+      "summary": "Hansa Biopharma Teams up with Insilico Medicine to Design Next‑gen Therapeutic Enzymes with AI Briefs Finance",
+      "title": "Hansa Biopharma Teams up with Insilico Medicine to Design Next‑gen Therapeutic Enzymes with AI",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRkZzQ1NlUHh6OHdHdnJ5MWl3Y05kU0dacFRJNGM2ZDNSRFFMQzc4aG5oZU9VdW9wa1ZCWlhuWmZPQjZfd1dDSVpWN0Y0QkYyMVFqNEc3RkVtLXFHRkFfcnYtU0ZpMTc4blNaRHphT2xoU1JyY3AyaU5YTXNldWc2Ym9IZlZFSF9iMnZINkNCTFZXZw?oc=5"
     },
     "6ab2dd05c3b5ade0dca72ac0d4d07b00f2621d5b": {
       "category": "产业动态",
@@ -1201,8 +1291,8 @@
       "category": "产业动态",
       "first_seen": "2026-11-25",
       "published": "2026-11-25",
-      "source": "eu.36kr.com",
-      "summary": "GPT-6 Now Capable of De Novo Protein Design: Advanced AI-Powered Protein Engineering Breakthrough eu.36kr.com",
+      "source": "36Kr",
+      "summary": "GPT-6 Now Capable of De Novo Protein Design: Advanced AI-Powered Protein Engineering Breakthrough 36Kr",
       "title": "GPT-6 Now Capable of De Novo Protein Design: Advanced AI-Powered Protein Engineering Breakthrough",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55NV9TNU5DTlkzb2MteERHNHR6TS1jTWJETWxILUxFT2E0cnpfV1JlTjJXNTlWWElfdU5uSGptMGZUSGtBcVBFUmRYdXZ5T2k2bGlv?oc=5"
     },
@@ -1250,6 +1340,15 @@
       "summary": "Leash Biosciences Raises 11M to Advance AI Drug Discovery n24.com.tr",
       "title": "Leash Biosciences Raises 11M to Advance AI Drug Discovery",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPazhJejEyT05ZV1cyMmxBSVFLQmk5d3V3emZPWm5VR09jX05RUDhlSXRjSElnN0NaNS1tUHBxVHNaNWN4N056VFNFLTFRUDVKNml6Q3NoZEVXQkYtNnIwRUhfSWFlUGRSM3BFcDMtRzR1dDRhN1BrWnhITUlOVGUwVFEtdnZWOUlNRC1XR3N1Q25TdmFGWDNjSw?oc=5"
+    },
+    "760bc2432e5ee8fb15af2cc4e981d0946875d098": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-04",
+      "source": "PharmExec.com",
+      "summary": "Insilico Medicine and Hansa Biopharma Launch AI Enzyme Discovery Collaboration PharmExec.com",
+      "title": "Insilico Medicine and Hansa Biopharma Launch AI Enzyme Discovery Collaboration",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlE5R2RDLXdHLUh6VnUzd3NOVkRiRXhYbGJkVlhtVGRPMzg4TERoRFI3M2lQbWlZaW9VYThYXzNPMzYyeFo1RkRwRnpQMnp2bko1Z2xKTUNjOUt5WWw0bWJ1SWVsRnZ3UEZmcHF0dlJyQVhsbS0xb2U0NFhiWUdDZVYwaUhIakxHZm1XTXI1czFldzlTZFltLUhLbw?oc=5"
     },
     "773cd74870469e8b07229e720e872b204fcf3582": {
       "category": "产业动态",
@@ -1494,6 +1593,15 @@
       "title": "Beyond AI Drug Discovery: Astromech and the Rise of Predictive Biology",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdGhMS3hfWDdvcVdRUHZTaUFNb1daem1ON1BMSEF3QURSRDRpaXVyWi1FMHVkeUdjcTJ4YmZQLW5xRTVwMG9ibzZKUXVwLWptWE9haGpib0dLeU1HOGpTM05OaGJScjB1UFRWSzFxVm9UVGVzMnZFNS1qd1FScEZxUmFRX0dMMmkwZTB0dnA2eUx5YnVRQkxjSXBKYnI0Zw?oc=5"
     },
+    "8a0a9783b2a0d8193a189ce969ee94fed3ea1159": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-11-17",
+      "source": "Contract Pharma",
+      "summary": "argenx Expands Cradle AI Platform for Antibody Discovery Contract Pharma",
+      "title": "argenx Expands Cradle AI Platform for Antibody Discovery",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOENVYWtPazBvZTI2Wm5hZ3RqakI5Zzh6WTJFTnFFcTRBblZvckNzRUtzS3ZJMl9IOUd4THdMZWtnbS10NVFqSEVTVm1VT0I3ZWxTZmo5S25MSEMtN1FaYXY3T1FvYlZJZ29ZTXFrczFEWGlJNWVsSGk2d1pxNVZXZWtFSHo1eEUxV2REZjZrV19aaEVzUC15S3UwalFkWWtZYUVXaQ?oc=5"
+    },
     "8baa3882f201e9108a47664bb4f35f1391e851f5": {
       "category": "模型与工具",
       "first_seen": "2026-10-31",
@@ -1737,6 +1845,15 @@
       "title": "Filling the massive AI drug discovery data gap",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yRkl3ZGFkb29JZk0xRWxqX3VBaWhNREEwclhZNGlXbW1RelJVSkhiaHNNYlhud09IVUhVVGZ6ZHZHTlk5aGZ5cGx2R2YxdkJsZm9GdjFaY3g3b2xCaEJF?oc=5"
     },
+    "9df6837b295851b21a0f5061cbce237189dae815": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-11-27",
+      "source": "RamaOnHealthcare",
+      "summary": "OpenAI says GPT-6 can design proteins. Its own results show why healthcare AI specialists still have an edge. RamaOnHealthcare",
+      "title": "OpenAI says GPT-6 can design proteins. Its own results show why healthcare AI specialists still have an edge.",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa1dIaTB5MVVFZWRZdjdNLWZCek9iNkp0czRvOXNYQ0k4dzRhcXJsaHlHVWN5OGxQdXptbjB2SkFKSzJrM0FFSkhKWXRhSDFmMFNBNGVVWklJR0Y5SUdEUGZ1SlNFRVQxbUJBdXd2bTVaOS1QSkFnbFR6cURjelQ5d041d1M0bnZ1Z09vZWtVd280QjA3czNIRkVCNjFlcUI1TEhVMUJBZFowTGtrOVNac0pmQ1NXa3dFc0p4N05YTEZHMUJ4ZWNKVmlfOWRZaGR3WWtz?oc=5"
+    },
     "9e8fe4eb017d5ce5d5583ad84955c6357a0e363e": {
       "category": "产业动态",
       "first_seen": "2026-09-29",
@@ -1863,6 +1980,15 @@
       "title": "Hansa Biopharma Taps Cradle’s AI Platform to Speed Autoimmune Drug Discovery",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ0hkOVBIT25CNzVoSHludkNkYmVPM3JlZl9ma1NDVTJQSnk4OC1XVDNUX0VheVFrV1ptdElQVFBBa0VHRU9mVjB6SGdvblhNakxndDE1Z1BlUTFpd20xcl9VRFBMZ3NxWlNVT1hGTVIyNWNSR2d5ZWtMb1lzd2N3eDgyY1VLSmNhSnlKZjQtejBCTmhOTkVVUWRSSHB2VTBhSnVoVWtiQlgtTU95aVBjZzdjb3VVNkR0NjctSU5JbWEyYjVXN3c?oc=5"
     },
+    "a9b0ea200048bd708018e8f3a68958e60fd3613a": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-04",
+      "source": "Sequoia Capital",
+      "summary": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem Sequoia Capital",
+      "title": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUl2LUZJdllvOXQzTW9RVUo1US1qWFF2RmxKV3oxUHFyUko4SzdZU1BzTTVsNDBlR0VENEt0LU5mRERVXzJsOHpyeW53SUJsOVB4WUhSdWJKMjBySmtvajZmMjBoSDJ1M2twMnkyZ0Z1Yl9NREhsZWxGQXUwRlE3cDhSU1NPS3ktcDZlbWJjT1dKMmRDRTVwX2JB?oc=5"
+    },
     "a9b2622bc06564fb8b59892f88d6003ebc87d5df": {
       "category": "产业动态",
       "first_seen": "2026-11-26",
@@ -1962,6 +2088,15 @@
       "title": "Novo Nordisk Partners with Anthropic, ByteDance Spin-off Anew Labs Raises $290 Million, Igniting AI Drug Discovery Stocks",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fc2pPSzlwcXJwdnkzZHBndUVTdUFjWUdSREtFc25MQTNtVVpBYWF6Tnh0OGF1RzZ0dTJmbW9OdklwUHZOQjlrQkRlXzZ6V0xsQnBWZGQzb2tGYTY1UGh1ODBxSTBEZ00yT3A0NENHQjlFMnR1eWc?oc=5"
     },
+    "b2ea247e4ea22232d221c6f905c8ba9597288283": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-01",
+      "source": "Chemical & Engineering News",
+      "summary": "OpenAI launches exam for AI drug discovery models Chemical & Engineering News",
+      "title": "OpenAI launches exam for AI drug discovery models",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORDFwTEFUWndKLW1DY3YwVkFLSzdDdlQ2RzVjUVR2N3RQLUExZW9uTnFGRDF3M2ZjLWhxOHN5V1d0cS1FTXN1MkdwTmFwWHdmeEpPbDR5QWRuZ21aRng0OU04UFZIU3FoSjVxS2Q4dlJVdU1NRS1KdmwtdVluTmx6YWRyMGFZcW8zYlJVMjBzNktfN1U3cHF4ZVI3SQ?oc=5"
+    },
     "b2f49164f1208c4e5ddaf7050d25d8f6139e9fb2": {
       "category": "产业动态",
       "first_seen": "2026-10-09",
@@ -1992,7 +2127,7 @@
     "b6c767c6bf54ef21b18fac31b20d3d3049fb1097": {
       "category": "产业动态",
       "first_seen": "2026-11-17",
-      "published": "2026-11-17",
+      "published": "2026-11-16",
       "source": "BigGo Finance",
       "summary": "NVIDIA's CUDA Turns 20: From AlexNet to AlphaFold, the Backbone of Scientific Computing BigGo Finance",
       "title": "NVIDIA's CUDA Turns 20: From AlexNet to AlphaFold, the Backbone of Scientific Computing",
@@ -2115,6 +2250,15 @@
       "title": "ByteDance Spins Off AI Drug Discovery Unit; Anew Labs Secures $290 Million in First Funding Round",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80YkRyX05BLXFPOGd0WWJ4QlUyS3N4TnU1SWZ5NGl6amZjSXVkVjZoT0YxMGxiTFlIUTJPSlg1RGJLYWZkSWc2S0xRUHV4S0pYZXJHSXFfakxWcEtoUS1LRnlUYkZRM0RfVlQzZ2FHSnE4WUhhd3c?oc=5"
     },
+    "bf8048f983eefc15def15d295cd3cdd994232d33": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-04",
+      "source": "BioPharm International",
+      "summary": "Insilico Medicine and Hansa Biopharma Partner to Design Novel Therapeutic Enzymes With Generative AI BioPharm International",
+      "title": "Insilico Medicine and Hansa Biopharma Partner to Design Novel Therapeutic Enzymes With Generative AI",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa3B5LUJGSFlidUo4dV9lZ2Q4NlF6Y0NyczZsc1RyNHAyNmZKbzhiQVdLYzRucGM4Vnh4SGdVeEhrdXVyR08zUVp5Nk16eF9DTzk3WE9hRTVMVXNmeE4xMUR4ZmdDZDVZMWFRMGpLRTk2MEtxc3J6VFBPdTVVcGNqX2Y4NXI5dmd5cG1qb2hVcDUwX1djV3BVMG1rM2xwZ29vSTVuZGF6U3A0WWRsSFJaU2RTV0xBMjRpQW0tTWNsaUxyQ2gzdEEwYW5ZLVBXRmltaWdSQnpTMHpZUWs?oc=5"
+    },
     "c031cc89226a97d7cde5020099ce9cf1f6634907": {
       "category": "模型与工具",
       "first_seen": "2026-09-29",
@@ -2177,6 +2321,15 @@
       "summary": "What's Changed Major changes Support for specifying covalent bonds and glycans by @wukevin in #205 Improve colabfold MSAs to include unpaired MSA hits by @wukevin in #213 Minor changes Don't warn on missing MSAs for non-protein entities. b…",
       "title": "chai-lab · v0.5.0: Covalent bonds, glycans, and improved MSA pairing",
       "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.5.0"
+    },
+    "c7da114b02b47def452b2e3d777915d946e0c1ae": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-04",
+      "source": "Phys.org",
+      "summary": "Free tool uses clues from evolution to check AI predictions of protein shapes Phys.org",
+      "title": "Free tool uses clues from evolution to check AI predictions of protein shapes",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUcG1kT3czdXhUNWMzU2hXcWRUT2dZQ1N5ZHBwNVFPLWVPYXE1eVNveUZ6UDN5Ti1FTlR0MzZnb2VqaDVLQkVwY252OWNidmJjYTg0XzJlTVdaNHFIdU01NjJ1OUlOM094TWdkQlJGTkE?oc=5"
     },
     "c7e707f159cb6aa155778c51c37104cbb52db8ca": {
       "category": "产业动态",
@@ -2268,6 +2421,15 @@
       "title": "boltz · Boltz v2.1.0",
       "url": "https://github.com/jwohlwend/boltz/releases/tag/v2.1.0"
     },
+    "d02b5f6427b604a50a60be046929c2706ed878d2": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-04",
+      "source": "Briefs Finance",
+      "summary": "Insilico and Hansa Biopharma Team up to Design Therapeutic Enzymes with AI Briefs Finance",
+      "title": "Insilico and Hansa Biopharma Team up to Design Therapeutic Enzymes with AI",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2VRY0FOeWJqRGc5RjR3SkpaVEkxeXJuWHJqZnRZcXFzQ1IteVp3VllxVlNrTUhGdDI0SnVmWDB4NHBUeHpkc2prT0Z1bW55WnZXTVJnaXZvc0gwNGZFNnNVMk9FYnNxM0tPcHhGRjFVTUpLWGdUaHBEYkZ2d3drZm9Ud0tMbk9BUTRvS3dDVGc0Zw?oc=5"
+    },
     "d0d96d74f7df63a97cb5c79928cb8537d4e623a0": {
       "category": "产业动态",
       "first_seen": "2026-11-20",
@@ -2276,6 +2438,15 @@
       "summary": "NVIDIA RFD4-Proteina: Open Protein Design Model With Reward-Guided Search, 3.8x Faster Than RFD3 explainx.ai",
       "title": "NVIDIA RFD4-Proteina: Open Protein Design Model With Reward-Guided Search, 3.8x Faster Than RFD3",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNXZJUWdDWFl2U1EtWDdRUUcxOENWekw0U2FsX2ZkeldnU3MzY1ItckdScFlZbGZPdXA1Z3ZaaUs1dmROYjE3WHEweWYxeHBScVUwNDM2RVM4ZW9TVTg5VXdObE8xZ0lNTlhrM0hYY29RcjczcHQxUWFXUDBaOV9oWlNhWmJhZDA2WnJ5SFRoWHhWcFBfaWM4NW1TU2h3ZEdJcWE5dXdOajNrelRkTVhuQXZwQUpkcGM?oc=5"
+    },
+    "d1a62aab91c1f0e4efedb676763ebb2cd5e06f77": {
+      "category": "模型与工具",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-04",
+      "source": "GitHub · EvolutionaryScale/esm",
+      "summary": "Updated defaults to use ESMFold2.1 and ESMFold2.1-Fast. Version 2.1 of these models solves #326 and #434",
+      "title": "esm · v3.5.1",
+      "url": "https://github.com/Biohub/esm/releases/tag/v3.5.1"
     },
     "d26f145d4fdff285c546bf9f6fe4affe42907937": {
       "category": "产业动态",
@@ -2492,6 +2663,15 @@
       "summary": "Boltz The Pharma Letter",
       "title": "Boltz",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ld2tzVVJvaElGVGJaaGZGczZkSmo1OFQ4a05VV29YRVFUQ1doU0cwOHRxOF8tNmNDVjZaQ1lXbmRrZDBUSDlMdjRnckU4X3V6ZFk5cFVqcHdmV202ZzNPNQ?oc=5"
+    },
+    "e2cf4cc611bf67772ed33486172acd51263e0790": {
+      "category": "产业动态",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-05",
+      "source": "BigGo Finance",
+      "summary": "AI Drug Discovery Boom Continues as Nvidia, Google Both Roll Out Biological Models; Wet-Lab Demand Emerges as New Bottleneck BigGo Finance",
+      "title": "AI Drug Discovery Boom Continues as Nvidia, Google Both Roll Out Biological Models; Wet-Lab Demand Emerges as New Bottleneck",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KaUFFdXRLMVBFa1FaMkJZcmZ1dnBacGlqQ1h3UXpvdUVTVUVGeE5nd1lsVVJrYWROQ2JsU0c4N25ON3pLdGI3WGFqeUlFdHhkTmtpSXE3ZDhSc05WSWxBR25PdXdnZ3BjUTNvWnJBbERFRjRHc1E?oc=5"
     },
     "e2e24a5e827586c7070fad297ab89699a1e9d578": {
       "category": "产业动态",
@@ -2782,5 +2962,5 @@
       "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.5.1"
     }
   },
-  "updated_at": "2026-12-04T01:24:15+00:00"
+  "updated_at": "2026-12-05T08:00:17+00:00"
 }

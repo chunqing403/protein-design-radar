@@ -3237,6 +3237,28 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43044348/"
     },
+    "doi:10.1016/j.sbi.2026.103444": {
+      "abstract": "",
+      "authors": [
+        "Jun Liu",
+        "Yang Zhang"
+      ],
+      "doi": "10.1016/j.sbi.2026.103444",
+      "first_seen": "2026-12-05",
+      "published": "2027-02",
+      "reasons": [
+        "artificial intelligence",
+        "protein",
+        "structure"
+      ],
+      "source": "Current Opinion in Structural Biology",
+      "source_id": "10.1016/j.sbi.2026.103444",
+      "title": "Integrating artificial intelligence and physics for protein structure, dynamics, and function",
+      "topics": [
+        "Enzymes and function"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002265"
+    },
     "doi:10.1016/j.sbi.2026.103445": {
       "abstract": "",
       "authors": [
@@ -12109,6 +12131,35 @@
         "Experimental validation"
       ],
       "url": "https://doi.org/10.64898/2026.11.30.769921"
+    },
+    "doi:10.64898/2026.12.01.769756": {
+      "abstract": "The discovery and engineering of polyethylene terephthalate (PET)-degrading enzymes are constrained by the limited diversity of experimentally characterized PET hydrolases and the vast protein sequence space available for exploration. Here, we present a family-specific protein language model (PLM) framework for generating novel PET hydrolase sequences. We curate a dataset of 47,387 putative PETase-family sequences through profile hidden Markov model searches against CureCraft Atlas v1 and use these sequences to fine-tune the 151-million-parameter ProGen2-small model. A multi-stage computational filtering strategy prioritizes generated candidates for experimental characterization. Experimental characterization identifies a sequence-distinct, computationally generated enzyme capable of hydrolyzing polymeric PET, with activity comparable to wild-type IsPETase under the tested conditions, although lower than that of established engineered PET hydrolases. These findings demonstrate the potential of family-specific generative modeling to produce functional PET-degrading enzymes beyond naturally occurring sequences. Our framework thus offers a complementary strategy for exploring PET hydrolase sequence diversity, with PETase B8 providing an experimentally validated starting point for further enzyme engineering and optimization.",
+      "authors": [
+        "Kolcak, O. F.",
+        "Ashley, B.",
+        "Erol, I.",
+        "Kurt, I. C.",
+        "Kocyigit, M. T."
+      ],
+      "doi": "10.64898/2026.12.01.769756",
+      "first_seen": "2026-12-05",
+      "published": "2026-12-03",
+      "reasons": [
+        "protein language model",
+        "generative model",
+        "protein",
+        "enzyme",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.01.769756",
+      "title": "Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes",
+      "topics": [
+        "Protein language models",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.01.769756"
     },
     "doi:10.64898/2026.12.01.770242": {
       "abstract": "Hydrogen-deuterium exchange (HDX) measurements provide experimentally grounded views of protein stability and conformational accessibility, but the extent to which different HDX modalities can supervise residue-level machine-learning models remains unclear. Motivated by the recent release of high-throughput intact-protein multiplexed HDX-MS (mHDX-MS) data, we developed a physics-informed graph neural network for residue-level HDX protection prediction that integrates large-scale weak HDX constraints with sparse residue-resolved HDX-NMR supervision. Proteins were represented as multi-relational residue graphs with backbone, hydrogen-bond-like, and spatial edges. Node features encoded amino acid chemistry, burial/exposure, local geometry, source/topology indicators, and explicit Best-Vendruscolo (BV)-derived terms. Weak supervision was derived from 3,590 proteins in the mHDX-MS dataset using sorted opening-energy profiles matched through a permutation-invariant distributional loss, whereas strong supervision was provided by 16 residue-resolved HDX-NMR anchor proteins curated from the mHDX-MS study and previous literature. In leave-one-protein-out evaluation, the final joint model achieved mean Pearson and Spearman correlations of 0.437 and 0.407, respectively, with a mean absolute error of 0.821, and significantly outperformed classical structure-based baselines, including BV (Pearson 0.320; paired bootstrap {Delta}r = +0.117, 95% CI [+0.037, +0.197], P(favorable) = 0.998). A strong-only model trained on residue-resolved anchors performed nearly as well (Pearson 0.428; {Delta}r vs. BV = +0.107, 95% CI [+0.032, +0.178]), whereas weak-only training from intact-protein mHDX-MS labels alone remained uninformative for residue-level prediction (Pearson 0.049). Together with prior work, these results indicate that intact-protein mHDX-MS provides faithful distribution-level energetic constraints but is inherently limited for residue-level supervision on its own because it does not resolve residue identity. More broadly, our findings identify label resolvability as a key determinant of what HDX measurements make learnable in machine-learning models and suggest that future progress is likely to depend on higher-throughput HDX modalities that retain at least partial residue disambiguation.",

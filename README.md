@@ -7,17 +7,14 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-04** (`2026-12-04T01:24:13Z`)
+Updated: **2026-12-05** (`2026-12-05T08:00:15Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Evaluating Ligand- and Structure-Aware Graph Neural Networks for MCL-1 Affinity Prediction: Internal and External Benchmarking](https://doi.org/10.64898/2026.12.02.770741)<br><sub>CHOUDHURY, S. S., NATARAJAN, E.</sub> | bioRxiv<br>2026-12-03 | Binders and therapeutics, Experimental validation |
-| 2 | [Protein language models miss activating mutations at regulatory interfaces: a mechanism-resolved analysis of glioma driver genes](https://doi.org/10.64898/2026.12.02.770896)<br><sub>Al-Quraishi, T.</sub> | bioRxiv<br>2026-12-03 | Sequence design, Protein language models, Enzymes and function |
-| 3 | [AlphaFold Confidence Metrics Differentiate Homogeneous and Heterogeneous Dynamic and Multivalent Protein Complexes](https://doi.org/10.64898/2026.12.02.770905)<br><sub>Walker, D. R., Zare, A., Vanegas, J. M. et al.</sub> | bioRxiv<br>2026-12-03 | Enzymes and function |
-| 4 | [Structural resolution of T-cell receptor specificity in AlphaFold 3 predictions](https://doi.org/10.64898/2026.12.03.770993)<br><sub>Asiaee, A., Hunter, K., Mallal, S. A. et al.</sub> | bioRxiv<br>2026-12-03 | Binders and therapeutics |
-| 5 | [AMPBAN: A Deep Learning Framework Integrating Protein Sequence and Structural Features for Antimicrobial Peptide Prediction](https://linkinghub.elsevier.com/retrieve/pii/S2590005626009173)<br><sub>Wenhui Bai, Wenhao Yang, Yao-Qing Chen et al.</sub> | Array<br>2026-12 | Binders and therapeutics |
+| 1 | [Integrating artificial intelligence and physics for protein structure, dynamics, and function](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002265)<br><sub>Jun Liu, Yang Zhang</sub> | Current Opinion in Structural Biology<br>2027-02 | Enzymes and function |
+| 2 | [Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes](https://doi.org/10.64898/2026.12.01.769756)<br><sub>Kolcak, O. F., Ashley, B., Erol, I. et al.</sub> | bioRxiv<br>2026-12-03 | Protein language models, Enzymes and function, Experimental validation |
 
 ### Paper Directory / 文献目录
 
@@ -25,9 +22,9 @@ Updated: **2026-12-04** (`2026-12-04T01:24:13Z`)
 |---|---:|
 | [Structure Generation / 结构生成](#paper-category-structure-generation) | 103 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 45 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 122 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 123 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 80 |
-| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 21 |
+| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 22 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 7 |
 | [General / 综合](#paper-category-general) | 49 |
 
@@ -190,8 +187,9 @@ Updated: **2026-12-04** (`2026-12-04T01:24:13Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (122)
+#### Protein Language Models / 蛋白质语言模型 (123)
 
+- [Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes](https://doi.org/10.64898/2026.12.01.769756) (bioRxiv, 2026-12-03; first seen 2026-12-05; Protein language models, Enzymes and function, Experimental validation)
 - [Protein disorder prediction in the post-AlphaFold and protein language models era](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002277) (Current Opinion in Structural Biology, 2027-02; first seen 2026-12-02; Protein language models)
 - [CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model](https://doi.org/10.64898/2026.11.29.769981) (bioRxiv, 2026-12-01; first seen 2026-12-01; Protein language models, Experimental validation)
 - [Combining language model embeddings and evolutionary rate covariation enhances functional inference of proteins](https://doi.org/10.64898/2026.11.30.769728) (bioRxiv, 2026-11-30; first seen 2026-12-01; Protein language models, Enzymes and function)
@@ -400,8 +398,9 @@ Updated: **2026-12-04** (`2026-12-04T01:24:13Z`)
 - [Structural feature-based machine learning benchmarking for protein interface prediction.](https://pubmed.ncbi.nlm.nih.gov/42365029/) (PubMed, 2026 Jun 27; first seen 2026-06-30; Binders and therapeutics)
 
 <a id="paper-category-enzymes-and-function"></a>
-#### Enzymes & Function / 酶与功能 (21)
+#### Enzymes & Function / 酶与功能 (22)
 
+- [Integrating artificial intelligence and physics for protein structure, dynamics, and function](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002265) (Current Opinion in Structural Biology, 2027-02; first seen 2026-12-05; Enzymes and function)
 - [AlphaFold Confidence Metrics Differentiate Homogeneous and Heterogeneous Dynamic and Multivalent Protein Complexes](https://doi.org/10.64898/2026.12.02.770905) (bioRxiv, 2026-12-03; first seen 2026-12-04; Enzymes and function)
 - [Zero-Shot Generation of Protein Conformational Ensembles Through AlphaFold Latent Flooding](https://doi.org/10.64898/2026.04.16.718914) (bioRxiv, 2026-11-25; first seen 2026-11-26; Enzymes and function, Experimental validation)
 - [De Novo Design of C-H Hydroxylation Enzymes with Programmed Selectivities](https://doi.org/10.64898/2026.11.12.766315) (bioRxiv, 2026-11-16; first seen 2026-11-17; Enzymes and function, Experimental validation)
@@ -490,7 +489,7 @@ Updated: **2026-12-04** (`2026-12-04T01:24:13Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-04](outputs/daily/2026-12-04.md)
+- [Daily report for 2026-12-05](outputs/daily/2026-12-05.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

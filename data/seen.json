@@ -750,6 +750,12 @@
       "title": "From static structures to conformational ensembles: Artificial intelligence for protein sampling and dynamics",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002204"
     },
+    "doi:10.1016/j.sbi.2026.103444": {
+      "first_seen": "2026-12-05",
+      "source": "Current Opinion in Structural Biology",
+      "title": "Integrating artificial intelligence and physics for protein structure, dynamics, and function",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002265"
+    },
     "doi:10.1016/j.sbi.2026.103445": {
       "first_seen": "2026-12-02",
       "source": "Current Opinion in Structural Biology",
@@ -2633,6 +2639,12 @@
       "source": "bioRxiv",
       "title": "NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties",
       "url": "https://doi.org/10.64898/2026.11.30.769921"
+    },
+    "doi:10.64898/2026.12.01.769756": {
+      "first_seen": "2026-12-05",
+      "source": "bioRxiv",
+      "title": "Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes",
+      "url": "https://doi.org/10.64898/2026.12.01.769756"
     },
     "doi:10.64898/2026.12.01.770242": {
       "first_seen": "2026-12-02",
