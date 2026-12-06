@@ -2674,6 +2674,33 @@
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0260877426004115"
     },
+    "doi:10.1016/j.jgeb.2026.100876": {
+      "abstract": "",
+      "authors": [
+        "Mahin Montasir Afif",
+        "Arizit Chaki Artha",
+        "Aleeya Mushfirat Nubah",
+        "Mahfuz Ahammed Rizvi",
+        "Abdullah Al Noman"
+      ],
+      "doi": "10.1016/j.jgeb.2026.100876",
+      "first_seen": "2026-12-06",
+      "published": "2027-03",
+      "reasons": [
+        "protein language model",
+        "protein",
+        "peptide",
+        "sequence"
+      ],
+      "source": "Journal of Genetic Engineering and Biotechnology",
+      "source_id": "10.1016/j.jgeb.2026.100876",
+      "title": "Unsupervised mapping of anti-arboviral peptide sequence space using protein language models",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S1687157X26002209"
+    },
     "doi:10.1016/j.jmb.2026.169660": {
       "abstract": "The precise localization of proteins within prokaryotic cells is fundamental to understanding their function. However, existing models still struggle with challenging localization classes, such as cell wall or outer membrane proteins. We introduce LocPred-Prok, a novel deep learning framework that redefines performance standards for prokaryotic subcellular localization. LocPred-Prok employs a purpose-built dual-branch architecture that synergistically integrates global and local sequence features extracted from pLM embeddings. On a stringent, homology-partitioned benchmark, LocPred-Prok achieves a state-of-the-art accuracy of 91.2 % and a Matthews Correlation Coefficient (MCC) of 0.889. Critically, it resolves long-standing prediction challenges, demonstrating exceptional performance on notoriously difficult classes like Gram-positive cell wall and Gram-negative outer membrane proteins. It substantially outperforms recent and classic methods across all organismal subgroups, representing a significant leap forward in the field. The LocPred-Prok web server is freely accessible athttps://huggingface.co/spaces/isyslab/LocPred-Prok.",
       "authors": [

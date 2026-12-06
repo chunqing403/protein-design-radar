@@ -7,14 +7,13 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-05** (`2026-12-05T08:00:15Z`)
+Updated: **2026-12-06** (`2026-12-06T07:47:00Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Integrating artificial intelligence and physics for protein structure, dynamics, and function](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002265)<br><sub>Jun Liu, Yang Zhang</sub> | Current Opinion in Structural Biology<br>2027-02 | Enzymes and function |
-| 2 | [Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes](https://doi.org/10.64898/2026.12.01.769756)<br><sub>Kolcak, O. F., Ashley, B., Erol, I. et al.</sub> | bioRxiv<br>2026-12-03 | Protein language models, Enzymes and function, Experimental validation |
+| 1 | [Unsupervised mapping of anti-arboviral peptide sequence space using protein language models](https://linkinghub.elsevier.com/retrieve/pii/S1687157X26002209)<br><sub>Mahin Montasir Afif, Arizit Chaki Artha, Aleeya Mushfirat Nubah et al.</sub> | Journal of Genetic Engineering and Biotechnology<br>2027-03 | Protein language models, Binders and therapeutics |
 
 ### Paper Directory / 文献目录
 
@@ -22,7 +21,7 @@ Updated: **2026-12-05** (`2026-12-05T08:00:15Z`)
 |---|---:|
 | [Structure Generation / 结构生成](#paper-category-structure-generation) | 103 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 45 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 123 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 124 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 80 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 22 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 7 |
@@ -187,8 +186,9 @@ Updated: **2026-12-05** (`2026-12-05T08:00:15Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (123)
+#### Protein Language Models / 蛋白质语言模型 (124)
 
+- [Unsupervised mapping of anti-arboviral peptide sequence space using protein language models](https://linkinghub.elsevier.com/retrieve/pii/S1687157X26002209) (Journal of Genetic Engineering and Biotechnology, 2027-03; first seen 2026-12-06; Protein language models, Binders and therapeutics)
 - [Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes](https://doi.org/10.64898/2026.12.01.769756) (bioRxiv, 2026-12-03; first seen 2026-12-05; Protein language models, Enzymes and function, Experimental validation)
 - [Protein disorder prediction in the post-AlphaFold and protein language models era](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002277) (Current Opinion in Structural Biology, 2027-02; first seen 2026-12-02; Protein language models)
 - [CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model](https://doi.org/10.64898/2026.11.29.769981) (bioRxiv, 2026-12-01; first seen 2026-12-01; Protein language models, Experimental validation)
@@ -489,7 +489,7 @@ Updated: **2026-12-05** (`2026-12-05T08:00:15Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-05](outputs/daily/2026-12-05.md)
+- [Daily report for 2026-12-06](outputs/daily/2026-12-06.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->
