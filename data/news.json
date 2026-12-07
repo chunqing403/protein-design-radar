@@ -39,7 +39,7 @@
     "0495ff7d1055b2b3d2df55e77ca0091c286eefe2": {
       "category": "产业动态",
       "first_seen": "2026-09-29",
-      "published": "2026-11-02",
+      "published": "2026-11-09",
       "source": "Fortune Business Insights",
       "summary": "Protein Engineering Market Size, Share, Growth, Report, 2034 Fortune Business Insights",
       "title": "Protein Engineering Market Size, Share, Growth, Report, 2034",
@@ -746,6 +746,15 @@
       "summary": "Highlight Fixes for contact and pocket conditioning which was not fully functional for Boltz2 New potentials Kernels are now optional to avoid installation issues on non-linux platforms New security features for use of the MSA server (than…",
       "title": "boltz · Boltz v2.2.0: Contact conditioning fixes, new potentials",
       "url": "https://github.com/jwohlwend/boltz/releases/tag/v2.2.0"
+    },
+    "3fe409d4741303a5ecd5cc2fb8197d449b526e4a": {
+      "category": "产业动态",
+      "first_seen": "2026-12-07",
+      "published": "2026-12-06",
+      "source": "Nature",
+      "summary": "Powering next-generation synthetic biology by de novo protein design Nature",
+      "title": "Powering next-generation synthetic biology by de novo protein design",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96Nm5zUW51Q0NVLTRYeG90QVRadG5nRlpTdDhiSUVLTXBRVjNyMWFKNmNuVTY2UVlXc2EtTG91VkVqUnhiU2tSSDRCeEM0eHBYcG9CUXJnTWJhQWlWcXFn?oc=5"
     },
     "403e83b0e984208b90b242e07f066d778875a668": {
       "category": "产业动态",
@@ -2394,6 +2403,15 @@
       "title": "AI Predicts Thousands of Mitochondrial Protein Interactions Linked to Human Diseases",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaDBKZmdKb3dVSzJNaVBJZGo5MHl3ZHdzMW9qYnBBTUtTWllBMTlQaW43UzZDYVhPZzE1Z09OMExMNzIxWGxLcFFob011aUV4LXNxZ1R6b1VsT3dmNnpxeF9HcFE2dUJZbmFRbUZrR2k2eDJWS29UNkpPLVNPaHI0ejRTNVZ5emV4QnRrM0gtUWY4N3Z0Tm9pNVo2elpfZ1dPbG1XUGVkMEpRM3dQQlE?oc=5"
     },
+    "cbe148eee96b3d2a399df013e62a78ceb78210c6": {
+      "category": "产业动态",
+      "first_seen": "2026-12-07",
+      "published": "2026-12-06",
+      "source": "Bioengineer.org",
+      "summary": "Protein Language Model Matches Classical Profile Hidden Markov Models in Domain Annotation Bioengineer.org",
+      "title": "Protein Language Model Matches Classical Profile Hidden Markov Models in Domain Annotation",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXJtX0FBN2RjaVZneUhiTk1MbC1uektadlZlVVBqc0o1VDE4d1hHS1c3R1h4LXhsVGk2YndrMjQzbEFFUlhYWHZCOGtVS2diMzU4aldjQlFkVlY3bmtPb20yNF9CN0haMHVlZ3lnZ2xfX1ZiWDJXWC15NWhwalJnU05qRWx4blEtXy1HNk5XVjlyallpZ0Y1RE5ZcWFWcWRXbnFHS18xcWFtdkZORUgydDFENVg0UQ?oc=5"
+    },
     "cd3b185e76f12202b5839c77e0cf70392236d083": {
       "category": "产业动态",
       "first_seen": "2026-10-17",
@@ -2889,6 +2907,15 @@
       "title": "esm · v3.4.2",
       "url": "https://github.com/Biohub/esm/releases/tag/v3.4.2"
     },
+    "f6eacc5157a955a50843dd2bc749bcd835f8d08a": {
+      "category": "产业动态",
+      "first_seen": "2026-12-07",
+      "published": "2026-12-04",
+      "source": "Kings Research",
+      "summary": "Gene Synthesis: AI Drug Discovery, Falling Prices and 2027 US Screening Rules Kings Research",
+      "title": "Gene Synthesis: AI Drug Discovery, Falling Prices and 2027 US Screening Rules",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GQnlkaEZ5ZjBrUzZxVXE3TWJwVzlWZUJjMGdUcTVDdVE3MmFJM2gzX3VQaEFZcy0zSDEyX0VBbmtvVHVYdHZtQU0tWE1iU2VlNEVKcE9ySURGTDVWRDRaTGJvTG04d3RqLTluS2h3Tl8tMjNIeWc?oc=5"
+    },
     "f7077bb2653e7d89c2cf96c81a9a9d9a94daae71": {
       "category": "产业动态",
       "first_seen": "2026-11-11",
@@ -2998,5 +3025,5 @@
       "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.5.1"
     }
   },
-  "updated_at": "2026-12-06T07:47:02+00:00"
+  "updated_at": "2026-12-07T08:31:16+00:00"
 }

@@ -7,13 +7,11 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-06** (`2026-12-06T07:47:00Z`)
+Updated: **2026-12-07** (`2026-12-07T08:31:14Z`)
 
 ### Today's New Papers
 
-| # | Paper | Source | Topics |
-|---|---|---|---|
-| 1 | [Unsupervised mapping of anti-arboviral peptide sequence space using protein language models](https://linkinghub.elsevier.com/retrieve/pii/S1687157X26002209)<br><sub>Mahin Montasir Afif, Arizit Chaki Artha, Aleeya Mushfirat Nubah et al.</sub> | Journal of Genetic Engineering and Biotechnology<br>2027-03 | Protein language models, Binders and therapeutics |
+No newly collected high-confidence papers today. The cumulative library below is still preserved.
 
 ### Paper Directory / 文献目录
 
@@ -489,7 +487,7 @@ Updated: **2026-12-06** (`2026-12-06T07:47:00Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-06](outputs/daily/2026-12-06.md)
+- [Daily report for 2026-12-07](outputs/daily/2026-12-07.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->
