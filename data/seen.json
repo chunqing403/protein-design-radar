@@ -684,6 +684,12 @@
       "title": "Systematic Benchmarking of AlphaFold and SWISS-MODEL Kinase Structures for Structure-Based Drug Discovery",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1093326326002974"
     },
+    "doi:10.1016/j.jmgm.2026.109684": {
+      "first_seen": "2026-12-08",
+      "source": "Journal of Molecular Graphics and Modelling",
+      "title": "Stable-ESMC: A Lightweight Transformer Framework with Protein Language Model for Anticancer Peptide Prediction",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S1093326326004109"
+    },
     "doi:10.1016/j.jsb.2026.108368": {
       "first_seen": "2026-09-13",
       "source": "Journal of Structural Biology",
@@ -1014,6 +1020,12 @@
       "title": "Protein Language Model Decoys for Target Decoy Competition in Proteomics: Quality Assessment and Benchmarks.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42695896/"
     },
+    "doi:10.1021/acs.molpharmaceut.6c01080": {
+      "first_seen": "2026-12-08",
+      "source": "PubMed",
+      "title": "End-to-End Prediction of Subcutaneous Peptide Absorption Rates from Amino Acid Sequences Using Physics-Informed Machine Learning.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124229/"
+    },
     "doi:10.1021/acscatal.6c04637": {
       "first_seen": "2026-10-06",
       "source": "ACS Catalysis",
@@ -1236,6 +1248,12 @@
       "title": "Sculpting semisynthetic conducting protein pores by de novo design",
       "url": "https://www.nature.com/articles/s41594-026-01880-x"
     },
+    "doi:10.1038/s41594-026-01951-z": {
+      "first_seen": "2026-12-08",
+      "source": "Nat Struct Mol Biol",
+      "title": "Benchmarking MSA pairing for protein–protein complex structure prediction reveals a depth-over-pairing principle for AlphaFold3",
+      "url": "https://www.nature.com/articles/s41594-026-01951-z"
+    },
     "doi:10.1038/s41598-026-56450-4": {
       "first_seen": "2026-06-30",
       "source": "PubMed",
@@ -1301,6 +1319,12 @@
       "source": "Commun Biol",
       "title": "Enhancing protein structure prediction accuracy by prioritizing important residues using protein language models",
       "url": "https://www.nature.com/articles/s42003-026-10725-8"
+    },
+    "doi:10.1038/s42003-026-10807-7": {
+      "first_seen": "2026-12-08",
+      "source": "Commun Biol",
+      "title": "Ensemble-conditioned inverse folding enables scalable and diverse protein binder design",
+      "url": "https://www.nature.com/articles/s42003-026-10807-7"
     },
     "doi:10.1038/s42003-026-10816-6": {
       "first_seen": "2026-10-27",
@@ -1703,6 +1727,12 @@
       "source": "PubMed",
       "title": "Evaluating Protein Language Model Embeddings for Viral Clade Assignment.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42011844/"
+    },
+    "doi:10.1186/s13321-026-01347-7": {
+      "first_seen": "2026-12-08",
+      "source": "PubMed",
+      "title": "Predicting CYP2D6 variant-drug metabolic activity through experimental profiling and contrastive protein language modeling.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150370/"
     },
     "doi:10.13345/j.cjb.260422": {
       "first_seen": "2026-10-25",
@@ -2681,6 +2711,12 @@
       "source": "bioRxiv",
       "title": "Structural resolution of T-cell receptor specificity in AlphaFold 3 predictions",
       "url": "https://doi.org/10.64898/2026.12.03.770993"
+    },
+    "doi:10.64898/2026.12.04.771313": {
+      "first_seen": "2026-12-08",
+      "source": "bioRxiv",
+      "title": "Expanding protein language models beyond natural sequences improves single sequence structure prediction",
+      "url": "https://doi.org/10.64898/2026.12.04.771313"
     }
   }
 }

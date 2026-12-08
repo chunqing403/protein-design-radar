@@ -477,6 +477,15 @@
       "title": "Boltz raises $110 million Series A for AI drug discovery",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY0NpeGdJaW9MNEpDVThQaHNqbG9WeHo0UDRDbmg4TG54WHZ1bU12TUxtcjRPOEJ2R2t5SWFubk9QTXItU043NW5SMmhmTU1wbXF2c1hOaDdQaXdfU0J3dmdVSkxlXy1IWTJ2RFFFY19wTzJ6bGpxQTB2X2xibkxtOW5iM3gxcUFvOXZJdA?oc=5"
     },
+    "2525ef1f2c78c5776e53b1638477def6aa15c3d0": {
+      "category": "产业动态",
+      "first_seen": "2026-12-08",
+      "published": "2026-12-07",
+      "source": "GeekWire",
+      "summary": "From proteins to RNA: Nobel laureate David Baker's UW institute expands its AI design toolkit GeekWire",
+      "title": "From proteins to RNA: Nobel laureate David Baker's UW institute expands its AI design toolkit",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1M1X0Z3SGZTdGUwNDhpUFJwbVpQc2ZkNUtXdElIQmZHVjR2TTRuSzVCa25vVjJYcjhQUXkzTWE2eTRqTm1uNm5QMlhaRUYtN015QlpZM2NKd2lMVEVBR01BLXFuenRlU1RzTk1UaHNlcFRkV2JCNjd5U0g2aVY1WVNPclFqenBwOGl0SVpKXzN4cGxxMTVrRnB6ek1Va1lSTzRUNW1KX1ZvdTVmeW1QXzNxTnE0WnlwUzBBZmFZbw?oc=5"
+    },
     "25bfd3c10b731c47a1d5235abe55480258a8cb27": {
       "category": "产业动态",
       "first_seen": "2026-09-29",
@@ -1214,6 +1223,15 @@
       "summary": "The AlphaFold judge who built an AI drug company 헤럴드경제",
       "title": "The AlphaFold judge who built an AI drug company",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96dTJfNmE2ZGNKd3RSdk1OcVZwRG5mbG9Qbzd3d2ZuR0RaTmE4cmdWdzBoZVhpazlyS3FTd3NsYzNVR0s2TnpyTEg5eFV3WlZlQ2M4dkVrcw?oc=5"
+    },
+    "6882fb656f735a944a014be07776b4f868c07194": {
+      "category": "研究机构",
+      "first_seen": "2026-12-08",
+      "published": "2026-12-07",
+      "source": "Institute for Protein Design",
+      "summary": "New computational frameworks expand de novo design beyond proteins, opening pathways to novel therapeutics, diagnostics, and synthetic biological systems The post Researchers Leverage AI Protein Design to Create Novel RNA Structures first…",
+      "title": "Researchers Leverage AI Protein Design to Create Novel RNA Structures",
+      "url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/"
     },
     "6980ea379e3b24f4a82a5bef9a6537151b42a17b": {
       "category": "产业动态",
@@ -2331,6 +2349,15 @@
       "title": "NVIDIA unveils partnerships to expand healthcare AI, protein design tools",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUl9ybHI2RHF3RktLUm5MdTktNzBlTFFFV0dwcWdfR2gxdUM1Sl9Fd3VtNlVVVEtfMkxSa3BKSXN4V1VwdFMzNXpaZ1pHWkptX0VQM2hKVk82T1VSWktsVTdlTk54eElSamRqUnd2SlZWOGtQalhEZXlhcUtnYWNwcmMyYUZFbWV3RmlldDNacjBzWG1kcXBRN0ZSYzZWTHJuN2phZDFseG8?oc=5"
     },
+    "c72fee218f6ec9413156679a89ba98a18e9bae15": {
+      "category": "产业动态",
+      "first_seen": "2026-12-08",
+      "published": "2026-12-04",
+      "source": "RuntimeWire",
+      "summary": "AlphaFold 3's latest release pins Mac GPU dependency tied to corrupted inputs RuntimeWire",
+      "title": "AlphaFold 3's latest release pins Mac GPU dependency tied to corrupted inputs",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRzl4QXdQTDBLN3F1NTRJQ2FUcXo0akxsT19SdjdFam94S0ttbHJ5RHM2STM4TWdlUmViMkJnR2UyV3FPZmVTUVBnY29XdnNsNG1LZ21zQzdzZ0tuQ0w2TTlIVVZrQnJpOUw2OEZZbDhlLWxfdFZQTEh6ckExWXdDNFBJN05wWEdQaVBoeks5ZnhKTkRZbm1vWm1NbFFZZ3hRUUVpSFhlQ0M2QVpmTmc?oc=5"
+    },
     "c750cf0fe18cc3f8e36d26c7612c897750cabc8c": {
       "category": "产业动态",
       "first_seen": "2026-11-27",
@@ -2898,6 +2925,15 @@
       "title": "AI Drug Discovery Forecasts Vary Widely as Sector Shifts to Deployment",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcFNGaFM2X3V5dGVYUWFiMWdhajd6dUZlV2JHQ21oYUtnbklNek5pUEFiOTBaNGNzcmVzdi1HMUllNmlkYTk2aUl0UVRRc2NmTWlmYmJZa08tMUFwU2ZPc19hU1RZRnliUHd4VmFOcW03SFB4UlhQem9fMHZBR1RMT1NURW9xbEJrRmFZbUtKbjRxeGFJcmt1aGlBblpTSjU1bk4xblgyVnRwbnBCZmlJUWlkZ1JmVk9YWHcxd0FaMWNVVEFOeklQeVBRRQ?oc=5"
     },
+    "f5c79c853ace7fb414ca419d7571b6bb43680e0d": {
+      "category": "产业动态",
+      "first_seen": "2026-12-08",
+      "published": "2026-11-27",
+      "source": "Nature",
+      "summary": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion Nature",
+      "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zVTc0aDB5eTh4MzV2alp4bHJIQ1oyc1lGT0c0T3YzT0NSdVh2X1E2djh4c2hCbFJ4Yk5LTHVCUnVRcGt6SFEwS2pNTW9URkhCWnQtRzFLODJnSjRvZmlz?oc=5"
+    },
     "f67bfd9e3c3bd005ac414334e427127f9a2b8cac": {
       "category": "模型与工具",
       "first_seen": "2026-10-30",
@@ -3025,5 +3061,5 @@
       "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.5.1"
     }
   },
-  "updated_at": "2026-12-07T08:31:16+00:00"
+  "updated_at": "2026-12-08T11:02:43+00:00"
 }

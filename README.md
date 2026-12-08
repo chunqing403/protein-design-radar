@@ -7,29 +7,38 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-07** (`2026-12-07T08:31:14Z`)
+Updated: **2026-12-08** (`2026-12-08T11:02:40Z`)
 
 ### Today's New Papers
 
-No newly collected high-confidence papers today. The cumulative library below is still preserved.
+| # | Paper | Source | Topics |
+|---|---|---|---|
+| 1 | [Expanding protein language models beyond natural sequences improves single sequence structure prediction](https://doi.org/10.64898/2026.12.04.771313)<br><sub>Yoon, M. S., Baek, M.</sub> | bioRxiv<br>2026-12-07 | Structure generation, Protein language models |
+| 2 | [Benchmarking MSA pairing for protein–protein complex structure prediction reveals a depth-over-pairing principle for AlphaFold3](https://www.nature.com/articles/s41594-026-01951-z)<br><sub>Yuxian Luo, Wenkai Wang, Zhenling Peng et al.</sub> | Nat Struct Mol Biol<br>2026-12-07 | General |
+| 3 | [Ensemble-conditioned inverse folding enables scalable and diverse protein binder design](https://www.nature.com/articles/s42003-026-10807-7)<br><sub>Andrejs Tučs, Liyao Wang, Takanori Uzawa et al.</sub> | Commun Biol<br>2026-12-07 | Structure generation, Sequence design, Binders and therapeutics, Experimental validation |
+| 4 | [Stable-ESMC: A Lightweight Transformer Framework with Protein Language Model for Anticancer Peptide Prediction](https://linkinghub.elsevier.com/retrieve/pii/S1093326326004109)<br><sub>Jialing Chen, Yu Gao, Yue Yin et al.</sub> | Journal of Molecular Graphics and Modelling<br>2026-12 | Protein language models, Binders and therapeutics |
+| 5 | [Predicting CYP2D6 variant-drug metabolic activity through experimental profiling and contrastive protein language modeling.](https://pubmed.ncbi.nlm.nih.gov/43150370/)<br><sub>Kim H, Ryu CS, Na Y et al.</sub> | PubMed<br>2026 Dec 07 | Sequence design, Protein language models, Enzymes and function, Experimental validation |
+| 6 | [End-to-End Prediction of Subcutaneous Peptide Absorption Rates from Amino Acid Sequences Using Physics-Informed Machine Learning.](https://pubmed.ncbi.nlm.nih.gov/43124229/)<br><sub>Chandran Suja V, Estabrook D, Oucherif KA</sub> | PubMed<br>2026 Dec 07 | Protein language models, Binders and therapeutics |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 103 |
-| [Sequence Design / 序列设计](#paper-category-sequence-design) | 45 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 124 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 105 |
+| [Sequence Design / 序列设计](#paper-category-sequence-design) | 46 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 126 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 80 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 22 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 7 |
-| [General / 综合](#paper-category-general) | 49 |
+| [General / 综合](#paper-category-general) | 50 |
 
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (103)
+#### Structure Generation / 结构生成 (105)
 
+- [Expanding protein language models beyond natural sequences improves single sequence structure prediction](https://doi.org/10.64898/2026.12.04.771313) (bioRxiv, 2026-12-07; first seen 2026-12-08; Structure generation, Protein language models)
+- [Ensemble-conditioned inverse folding enables scalable and diverse protein binder design](https://www.nature.com/articles/s42003-026-10807-7) (Commun Biol, 2026-12-07; first seen 2026-12-08; Structure generation, Sequence design, Binders and therapeutics, Experimental validation)
 - [Prediction of residue-level protein hydrogen exchange using a physics-informed graph neural network and characterization of the information limits of mHDX-MS](https://doi.org/10.64898/2026.12.01.770242) (bioRxiv, 2026-12-02; first seen 2026-12-02; Structure generation)
 - [Uncovering distinct protein conformations using coevolutionary information and AlphaFold](https://doi.org/10.1101/2025.10.08.681198) (bioRxiv, 2026-12-01; first seen 2026-12-02; Structure generation)
 - [Guiding a generative model of protein motion with enhanced-sampling methods](https://doi.org/10.64898/2026.11.29.770068) (bioRxiv, 2026-12-01; first seen 2026-12-02; Structure generation, Binders and therapeutics)
@@ -135,8 +144,9 @@ No newly collected high-confidence papers today. The cumulative library below is
 - [CFlowAMP: Property controllable De Novo AMP design via integrating ESM-2 with conditional flow matching.](https://pubmed.ncbi.nlm.nih.gov/41941849/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Structure generation, Protein language models, Binders and therapeutics, Experimental validation)
 
 <a id="paper-category-sequence-design"></a>
-#### Sequence Design / 序列设计 (45)
+#### Sequence Design / 序列设计 (46)
 
+- [Predicting CYP2D6 variant-drug metabolic activity through experimental profiling and contrastive protein language modeling.](https://pubmed.ncbi.nlm.nih.gov/43150370/) (PubMed, 2026 Dec 07; first seen 2026-12-08; Sequence design, Protein language models, Enzymes and function, Experimental validation)
 - [Protein language models miss activating mutations at regulatory interfaces: a mechanism-resolved analysis of glioma driver genes](https://doi.org/10.64898/2026.12.02.770896) (bioRxiv, 2026-12-03; first seen 2026-12-04; Sequence design, Protein language models, Enzymes and function)
 - [Enzymado: Are Protein Language Models Getting Better at Enzyme Tasks?](https://doi.org/10.64898/2026.11.26.769339) (bioRxiv, 2026-11-28; first seen 2026-11-29; Sequence design, Protein language models, Enzymes and function, Experimental validation)
 - [Biophysically grounded deep learning improves protein–protein ΔΔG prediction](https://dx.plos.org/10.1371/journal.pcbi.1014965) (PLoS Comput Biol, 2026-11-25; first seen 2026-11-26; Sequence design, Protein language models)
@@ -155,7 +165,7 @@ No newly collected high-confidence papers today. The cumulative library below is
 - [Artificial intelligence for predicting mutation effects on enzyme kinetics](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002095) (Current Opinion in Structural Biology, 2027-02; first seen 2026-11-04; Sequence design, Enzymes and function)
 - [Learning inhibitor interactions from protein deep mutational scanning data and deep learning models](https://doi.org/10.64898/2026.11.01.763444) (bioRxiv, 2026-11-13; first seen 2026-11-04; Sequence design, Protein language models, Binders and therapeutics, Enzymes and function)
 - [De novo design of mini-proteins as specific binders to PACAP-38, a key mediator of migraine](https://doi.org/10.64898/2026.10.30.763049) (bioRxiv, 2026-11-02; first seen 2026-11-03; Sequence design, Binders and therapeutics)
-- [Characterization of selective pressures acting on protein sites with Deep Learning](https://doi.org/10.1101/2025.07.01.662578) (bioRxiv, 2026-10-22; first seen 2026-10-23; Sequence design, Protein language models, Enzymes and function)
+- [Characterization of selective pressures acting on protein sites with Deep Learning](https://doi.org/10.1101/2025.07.01.662578) (bioRxiv, 2026-12-07; first seen 2026-10-23; Sequence design, Protein language models, Enzymes and function)
 - [Benchmarking Molecular Methods of Protein Engineering and Surveying Protein Search Space to Bolster Artificial Intelligence-Based Designs](https://doi.org/10.64898/2026.10.16.759664) (bioRxiv, 2026-10-22; first seen 2026-10-23; Sequence design, Enzymes and function)
 - [Artificial Intelligence-Driven Multiscale Design of Protein-Based Materials.](https://pubmed.ncbi.nlm.nih.gov/42902938/) (PubMed, 2026 Oct 21; first seen 2026-10-23; Sequence design, Enzymes and function)
 - [Decision benchmarking reveals when protein foundation models add experimental value](https://doi.org/10.64898/2026.10.13.758966) (bioRxiv, 2026-10-20; first seen 2026-10-21; Sequence design, Protein language models, Experimental validation)
@@ -184,8 +194,10 @@ No newly collected high-confidence papers today. The cumulative library below is
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (124)
+#### Protein Language Models / 蛋白质语言模型 (126)
 
+- [Stable-ESMC: A Lightweight Transformer Framework with Protein Language Model for Anticancer Peptide Prediction](https://linkinghub.elsevier.com/retrieve/pii/S1093326326004109) (Journal of Molecular Graphics and Modelling, 2026-12; first seen 2026-12-08; Protein language models, Binders and therapeutics)
+- [End-to-End Prediction of Subcutaneous Peptide Absorption Rates from Amino Acid Sequences Using Physics-Informed Machine Learning.](https://pubmed.ncbi.nlm.nih.gov/43124229/) (PubMed, 2026 Dec 07; first seen 2026-12-08; Protein language models, Binders and therapeutics)
 - [Unsupervised mapping of anti-arboviral peptide sequence space using protein language models](https://linkinghub.elsevier.com/retrieve/pii/S1687157X26002209) (Journal of Genetic Engineering and Biotechnology, 2027-03; first seen 2026-12-06; Protein language models, Binders and therapeutics)
 - [Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes](https://doi.org/10.64898/2026.12.01.769756) (bioRxiv, 2026-12-03; first seen 2026-12-05; Protein language models, Enzymes and function, Experimental validation)
 - [Protein disorder prediction in the post-AlphaFold and protein language models era](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002277) (Current Opinion in Structural Biology, 2027-02; first seen 2026-12-02; Protein language models)
@@ -433,8 +445,9 @@ No newly collected high-confidence papers today. The cumulative library below is
 - [Transferable Implicit Solvent Machine Learning Potential for Drugs and Proteins Approaching Ab Initio Accuracy](http://arxiv.org/abs/2607.10887v1) (arXiv, 2026-07-12; first seen 2026-07-14; Experimental validation)
 
 <a id="paper-category-general"></a>
-#### General / 综合 (49)
+#### General / 综合 (50)
 
+- [Benchmarking MSA pairing for protein–protein complex structure prediction reveals a depth-over-pairing principle for AlphaFold3](https://www.nature.com/articles/s41594-026-01951-z) (Nat Struct Mol Biol, 2026-12-07; first seen 2026-12-08; General)
 - [Author Correction: De novo designed protein guiding targeted protein degradation](https://www.nature.com/articles/s41467-026-79940-5) (Nat Commun, 2026-12-02; first seen 2026-12-02; General)
 - [Effects of grain- and oilseed-based fermented protein on the growth and health of penaeid shrimp: An AI-driven meta-analysis](https://linkinghub.elsevier.com/retrieve/pii/S2352513426005831) (Aquaculture Reports, 2026-12; first seen 2026-12-01; General)
 - [ppigFinder: an integrated desktop application for bacterial genome annotation and AlphaFold 3 based protein protein interaction screening](https://doi.org/10.64898/2026.08.23.746524) (bioRxiv, 2026-11-30; first seen 2026-12-01; General)
@@ -487,7 +500,7 @@ No newly collected high-confidence papers today. The cumulative library below is
 
 ### Archive
 
-- [Daily report for 2026-12-07](outputs/daily/2026-12-07.md)
+- [Daily report for 2026-12-08](outputs/daily/2026-12-08.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

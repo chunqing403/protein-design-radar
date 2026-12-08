@@ -2966,6 +2966,37 @@
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1093326326002974"
     },
+    "doi:10.1016/j.jmgm.2026.109684": {
+      "abstract": "",
+      "authors": [
+        "Jialing Chen",
+        "Yu Gao",
+        "Yue Yin",
+        "Yingying Guo",
+        "Yuhang Hu",
+        "Jia Xue",
+        "Cheng Chi",
+        "Yaping Lu",
+        "Xin Liu"
+      ],
+      "doi": "10.1016/j.jmgm.2026.109684",
+      "first_seen": "2026-12-08",
+      "published": "2026-12",
+      "reasons": [
+        "protein language model",
+        "transformer",
+        "protein",
+        "peptide"
+      ],
+      "source": "Journal of Molecular Graphics and Modelling",
+      "source_id": "10.1016/j.jmgm.2026.109684",
+      "title": "Stable-ESMC: A Lightweight Transformer Framework with Protein Language Model for Anticancer Peptide Prediction",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S1093326326004109"
+    },
     "doi:10.1016/j.jsb.2026.108368": {
       "abstract": "",
       "authors": [
@@ -4444,6 +4475,32 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42695896/"
     },
+    "doi:10.1021/acs.molpharmaceut.6c01080": {
+      "abstract": "The subcutaneous (SC) absorption rate constant (ka) dictates critical pharmacokinetic and dosing parameters of injectable peptide therapeutics, yet currently, it cannot be predicted prior to clinical testing, forcing empirical decisions at the discovery and formulation stages. We address this important gap by constructing the first end-to-end machine learning framework that predicts SC ka, both point predictions and prediction intervals, purely from the amino acid sequence and conjugate chemistry. For developing the model, we first curated a comprehensive database of 41 human clinical ka values (0.0077-7.61 h-1), covering unmodified, fatty-acid-acylated, and protein-conjugated peptides. These data were subsequently encoded into a combination of protein language model (ESM-2) embeddings, chemical language model (ChemBERTa) embeddings, and 30 physics-informed molecular descriptors designed to capture the physical variables governing SC transport. Seven machine learning (ML) architectures and ensembles thereof were trained, with the best model (NGBoost) achieving R2 = 0.850 under leave-one-out cross-validation, a markedly high accuracy given the large variance in the clinically reported ka values. Notably, models trained on the physics-informed molecular descriptors or combinations thereof substantially outperformed models trained purely on learned embeddings (ESM-2, ChemBERTa)a direct consequence of the small scale of our training dataset. SHAP interpretability analysis indicates that predictions are consistent with established SC absorption physics, with properties including molecular weight, net charge, hydrophobicity, and acyl chain molecular characteristics dictating model predictions. Leveraging Jackknife+, the developed framework also reports ka prediction uncertainties (prediction intervals). Overall, this framework enables high-throughput sequence-level candidate ranking before in vivo data become available, supporting the rational early-stage development of peptide therapeutics.",
+      "authors": [
+        "Chandran Suja V",
+        "Estabrook D",
+        "Oucherif KA"
+      ],
+      "doi": "10.1021/acs.molpharmaceut.6c01080",
+      "first_seen": "2026-12-08",
+      "published": "2026 Dec 07",
+      "reasons": [
+        "protein language model",
+        "ESM",
+        "protein",
+        "peptide",
+        "sequence"
+      ],
+      "source": "PubMed",
+      "source_id": "43124229",
+      "title": "End-to-End Prediction of Subcutaneous Peptide Absorption Rates from Amino Acid Sequences Using Physics-Informed Machine Learning.",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124229/"
+    },
     "doi:10.1021/acscatal.6c04637": {
       "abstract": "Abstract A key challenge in enzymatic electrocatalysis is the precise control of enzyme orientation on electrode surfaces to enable efficient direct electron transfer. Binding peptides have been reported to be helpful in assisting the favorable orientation of multicopper oxidases, while seeking and engineering natural binding peptides for various oxidoreductases is a huge workload. De novo peptide design may provide a versatile and promising approach to tailor binding peptides. Here, we combine de novo design with molecular dynamics (MD) simulations to generate binding peptides that guide laccase into an optimal orientation on the electrode surface. Specifically, we present a rational design pipeline driven by ESM-2 clustering, RFdiffusion, and MD. For experimental validation, the direct bioelectrocatalytic index of laccase from Bacillus pumilus (BpL) was used as a probe to reflect the interaction between binding peptides and carbon nanotubes (CNTs). Consequently, almost half (7/14) of the designed peptides exhibited improved bioelectrocatalytic performance. Notably, BpL-DP-6-11 (de novo designed peptide) assisted the highest electrocatalytic activity of BpL, with a 35.5% increase in current density compared to the wild type, approaching the upper limit of the interfacial electron transfer rate of BpL. Moreover, BpL-DP-6-5 and BpL-DP-1-9, compared to BpL only, improved enzyme loading by 5.7-fold and 3.9-fold, respectively, reaching geometric loadings of 62.9 ± 8.6 and 42.3 ± 11.9 pmol·cm–2, which are 12.3 ± 1.7-fold and 8.2 ± 2.3-fold higher than the theoretical monolayer density of BpL (5.13 pmol·cm–2), respectively. This is attributed to the synergistic effects of oriented immobilization and surface roughness of CNT-modified electrodes. Molecular-level analyses indicate that synergistic π–π stacking and van der Waals interactions enable a reoriented binding configuration that effectively displaces the interfacial hydration layer, thereby enhancing direct electron transfer efficiency. This work establishes a generalizable framework for binding peptide design to reprogram enzyme–material interactions, overcoming the limitations of random physical adsorption and enabling next-generation high-performance bioelectrocatalytic systems.",
       "authors": [
@@ -5453,6 +5510,30 @@
       ],
       "url": "https://www.nature.com/articles/s41594-026-01880-x"
     },
+    "doi:10.1038/s41594-026-01951-z": {
+      "abstract": "",
+      "authors": [
+        "Yuxian Luo",
+        "Wenkai Wang",
+        "Zhenling Peng",
+        "Jianyi Yang"
+      ],
+      "doi": "10.1038/s41594-026-01951-z",
+      "first_seen": "2026-12-08",
+      "published": "2026-12-07",
+      "reasons": [
+        "structure prediction",
+        "protein",
+        "structure"
+      ],
+      "source": "Nat Struct Mol Biol",
+      "source_id": "10.1038/s41594-026-01951-z",
+      "title": "Benchmarking MSA pairing for protein–protein complex structure prediction reveals a depth-over-pairing principle for AlphaFold3",
+      "topics": [
+        "General"
+      ],
+      "url": "https://www.nature.com/articles/s41594-026-01951-z"
+    },
     "doi:10.1038/s41598-026-56450-4": {
       "abstract": "Accurate prediction of protein-protein interaction interfaces is critical for understanding molecular recognition and guiding therapeutic design. This study presents a comprehensive machine learning pipeline for predicting interface residues in permanent homodimeric protein complexes. Using a curated dataset of 1311 homodimers, we benchmarked six widely used machine learning algorithms and identified multilayer perceptron and XGBoost as top performers, achieving Matthews correlation coefficients (MCC) exceeding 0.93. To enhance interpretability and efficiency, we employed recursive feature elimination to derive a minimal set of six biologically meaningful features, including solvent accessibility, surface roughness, planarity, and average protrusion index, that retained high predictive power (MCC > 0.90). Structurally stratified models tailored to α-helical, β-strand, and membrane proteins demonstrated comparable or improved accuracy relative to generalized models, particularly when utilizing the reduced feature subset. As a preliminary demonstration of generalizability, we applied our approach to an external heterodimer complex (PDB ID: 9ETL). While limited to a single case study, the structurally specialized models maintained high accuracy, suggesting potential applicability beyond the training domain. Furthermore, our residue-level feature-driven models demonstrated highly competitive performance when compared against the baseline established by the general-purpose ColabFold pipeline. The results highlight the importance of structural context in interface prediction and demonstrate that compact, structure-aware models can achieve high accuracy while reducing computational complexity. This work provides a scalable, interpretable, and biologically informed approach to protein interface prediction, with implications for large-scale structural descriptor, drug target characterization, and protein engineering applications.",
       "authors": [
@@ -5750,6 +5831,36 @@
         "Protein language models"
       ],
       "url": "https://www.nature.com/articles/s42003-026-10725-8"
+    },
+    "doi:10.1038/s42003-026-10807-7": {
+      "abstract": "Abstract Inverse folding models such as ProteinMPNN enable efficient protein sequence design but typically operate on a single static backbone conformation, limiting exploration of sequence space. Conditioning inference on conformational ensembles can enhance sequence diversity; however, generating such ensembles using molecular dynamics (MD) remains a major computational bottleneck for scalable protein design. Here we introduce FlexMPNN, a framework that conditions ProteinMPNN inference on conformational ensembles generated using computationally efficient rigidity-theory-based constrained geometric simulations. We apply FlexMPNN to protein binder design targeting the epidermal growth factor receptor (EGFR) and human serum albumin (hSA). Relative to single-structure inference, FlexMPNN substantially increases sequence diversity and achieves levels comparable to those obtained with MD-conditioned design while reducing ensemble-generation cost by approximately 500-700-fold. Experimental testing of selected designs identified multiple binders for both targets, including variants with affinities comparable to wild-type binders and, in one case, exceptionally strong binding approaching the detection limits of the assay. Together, these results establish FlexMPNN as a scalable framework for ensemble-conditioned inverse folding that avoids the computational cost of MD-based sampling.",
+      "authors": [
+        "Andrejs Tučs",
+        "Liyao Wang",
+        "Takanori Uzawa",
+        "Koji Tsuda"
+      ],
+      "doi": "10.1038/s42003-026-10807-7",
+      "first_seen": "2026-12-08",
+      "published": "2026-12-07",
+      "reasons": [
+        "protein design",
+        "inverse folding",
+        "binder design",
+        "ProteinMPNN",
+        "sequence design",
+        "folding"
+      ],
+      "source": "Commun Biol",
+      "source_id": "10.1038/s42003-026-10807-7",
+      "title": "Ensemble-conditioned inverse folding enables scalable and diverse protein binder design",
+      "topics": [
+        "Structure generation",
+        "Sequence design",
+        "Binders and therapeutics",
+        "Experimental validation"
+      ],
+      "url": "https://www.nature.com/articles/s42003-026-10807-7"
     },
     "doi:10.1038/s42003-026-10816-6": {
       "abstract": "",
@@ -7033,7 +7144,7 @@
       ],
       "doi": "10.1101/2025.07.01.662578",
       "first_seen": "2026-10-23",
-      "published": "2026-10-22",
+      "published": "2026-12-07",
       "reasons": [
         "deep learning",
         "transformer",
@@ -7541,6 +7652,39 @@
         "Protein language models"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42011844/"
+    },
+    "doi:10.1186/s13321-026-01347-7": {
+      "abstract": "Genetic variation in cytochrome P450 2D6 (CYP2D6) accounts for a large fraction of inter-individual differences in the metabolism of clinically prescribed drugs. However, systematic prediction of variant-drug metabolic activity remains limited by heterogeneous experimental data and by the difficulty of transferring general knowledge to this narrow pharmacogenomic task. In this study, a uniformly generated dataset was combined with a task-adapted protein language modeling strategy. Intrinsic clearance was measured for nine CYP2D6 haplotypes across 35 drugs (291 variant-drug pairs) under uniform recombinant expression conditions. An ESM protein language model (pre-trained ESM) was fine-tuned on 3,708 CYP2 subfamily missense variants using AlphaMissense, ESM-1v log-likelihood difference, and FoldX ΔΔG as pseudo-labels, together with a wild-type-conditioned continuously weighted contrastive loss that was coupled to regression to reshape the encoder. Conventional downstream regressors trained on the concatenated fine-tuned ESM (FT-ESM) and MoleBERT features improved prediction of variant-drug intrinsic clearance over the pre-trained ESM and over the additive one-hot, variant-effect and single-modality baselines, under four internal protocols. The exception is the absolute clearance of a drug absent from training, which no design recovers. FT-ESM also improved prediction over the pre-trained ESM on an independent external test set, including alleles absent from the training data. Ablation showed that both loss terms improved prediction for unseen alleles, with the best performance achieved when used together. Attention analysis further showed that fine-tuning makes received attention at catalytic-pocket residues respond more strongly to a single missense mutation, without structural supervision. Furthermore, FT-ESM cosine distance to wild-type separated no-function from normal-function CYP2D6 star alleles, consistent with Clinical Pharmacogenetics Implementation Consortium (CPIC) classifications not used during training. Collectively, these contributions provide a practical framework for pharmacogenomic prediction of variant-drug metabolism in low-data regimes, offering structurally coherent representations and allele rankings consistent with clinical function classes. Scientific contributionThis study provides, to our knowledge, the first publicly available CYP2D6 variant-drug intrinsic-clearance dataset generated under uniform experimental conditions. Combining variant-effect regression with contrastive learning improved drug-specific clearance prediction, including for alleles absent from training.",
+      "authors": [
+        "Kim H",
+        "Ryu CS",
+        "Na Y",
+        "Yoo S",
+        "Cho H",
+        "Jeong HJ",
+        "Lee SM",
+        "Kim JH",
+        "Kang MG"
+      ],
+      "doi": "10.1186/s13321-026-01347-7",
+      "first_seen": "2026-12-08",
+      "published": "2026 Dec 07",
+      "reasons": [
+        "protein language model",
+        "ESM",
+        "protein",
+        "mutation"
+      ],
+      "source": "PubMed",
+      "source_id": "43150370",
+      "title": "Predicting CYP2D6 variant-drug metabolic activity through experimental profiling and contrastive protein language modeling.",
+      "topics": [
+        "Sequence design",
+        "Protein language models",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150370/"
     },
     "doi:10.13345/j.cjb.260422": {
       "abstract": "Major histocompatibility complex class I (MHC I) molecules initiate CD8+ T cell immune responses by presenting antigenic peptides, a process fundamentally governed by the spatial interaction network mediated by multi-residue synergy between the binding groove and the peptide. Accurate modeling of this mechanism is crucial for tumor neoantigen screening and personalized immunotherapy. However, existing methods are largely confined to sequence-level modeling, failing to capture cross-residue higher-order structural dependencies and fine-grained binding interface interactions. To address these challenges, we propose pMHCBind, a prediction model that integrates a protein language model with a hypergraph neural network. The model employs ESM-MSA-1b and ESM-2 to extract evolution-aware residue-level embeddings for MHC I molecules and antigenic peptides, respectively, and constructs a peptide-specific hypergraph based on spatial contact relationships to model higher-order interactions via hypergraph convolution. Subsequently, cross-molecular feature fusion is employed to characterize the interaction patterns on the binding interface for presentation ability prediction. In five-fold cross-validation on the NetMHCpan-4.1 benchmark dataset and the test performance on the Anthem independent test dataset, pMHCBind consistently outperforms a variety of state-of-the-art methods across multiple metrics, including the area under receiver operating characteristic curve (AUC) and area under the precision-recall curve (AUPR). Furthermore, interpretability analysis reveals that the model effectively identifies key interaction modes, such as hydrogen bonds, salt bridges, and hydrophobic interactions, between the binding groove and the peptide, demonstrating strong structural interpretability. Collectively, pMHCBind provides a promising and biologically interpretable computational tool for neoantigen recognition in precision cancer immunotherapy. 主要组织相容性复合体I类分子(major histocompatibility complex class I, MHC I)通过呈递抗原肽激活CD8+ T细胞免疫应答，其结合槽与抗原肽之间的多位点残基协同互作决定了抗原呈递的特异性。准确刻画这一互作过程对于肿瘤新抗原筛选和个体化免疫治疗至关重要。然而，现有预测方法多基于序列信息建模，难以充分表征结合过程中复杂的高阶结构依赖及跨分子残基互作。为此，本文提出融合蛋白质大语言模型与超图神经网络的MHC I-抗原肽互作预测模型pMHCBind。该模型利用ESM-MSA-1b与ESM-2分别提取MHC分子与抗原肽的残基级表示，并基于空间接触关系构建抗原肽超图，通过超图卷积建模残基间高阶关联;随后融合MHC与抗原肽特征，刻画结合界面的互作模式，实现抗原呈递能力预测。在NetMHCpan-4.1基准数据集的五折交叉验证以及Anthem独立测试集上的实验结果表明，pMHCBind在受试者工作特征曲线下面积(area under the receiver operating characteristic curve, AUC)、精确率-召回率曲线下面积(area under the precision-recall curve, AUPR)等评价指标上均优于多种主流方法。可解释性分析进一步表明，该模型能够有效识别结合槽与抗原肽之间的氢键、盐桥及疏水相互作用等关键结合模式，展现出良好的结构解析能力。综上，pMHCBind能够兼顾预测性能与生物学可解释性，可为精准肿瘤免疫治疗中的新抗原筛选提供有效的计算工具。.",
@@ -12307,6 +12451,32 @@
         "Binders and therapeutics"
       ],
       "url": "https://doi.org/10.64898/2026.12.03.770993"
+    },
+    "doi:10.64898/2026.12.04.771313": {
+      "abstract": "Predicting a protein's structure from its sequence remains difficult when few related sequences are known. Proteins with very different sequences can share a fold, but natural sequence databases capture only part of this variation. We asked whether designing additional sequences on known backbones could help a model recognize known folds in natural proteins. We designed sequences on representative CATH domain backbones and mixed them with natural sequences to fine-tune ESM-2, the language model in ESMFold. The resulting predictor, ESMPrime, recovered the fold for 85 of 640 proteins that ESMFold had predicted poorly, including 33 structures released after the CATH cutoff. These rescued proteins had few natural homologs, whereas the designs substantially expanded their sequence coverage; in contrast, the designs added little coverage for targets that did not improve. We also fine-tuned the language model in ESMFold2, which had been pretrained on a larger collection of natural sequences. The resulting ESMFold2-Prime rescued 186 targets, including 55 that met the rescue criterion only after designed sequence adaptation. These findings show that known structures can guide the design of training sequences that help language models recognize folds even where natural sequence data are sparse.",
+      "authors": [
+        "Yoon, M. S.",
+        "Baek, M."
+      ],
+      "doi": "10.64898/2026.12.04.771313",
+      "first_seen": "2026-12-08",
+      "published": "2026-12-07",
+      "reasons": [
+        "protein language model",
+        "structure prediction",
+        "ESM",
+        "protein",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.04.771313",
+      "title": "Expanding protein language models beyond natural sequences improves single sequence structure prediction",
+      "topics": [
+        "Structure generation",
+        "Protein language models"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.04.771313"
     }
   }
 }
