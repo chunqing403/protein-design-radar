@@ -1322,6 +1322,30 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42721858/"
     },
+    "doi:10.1016/j.bbrc.2026.154952": {
+      "abstract": "",
+      "authors": [
+        "Jixian Zheng",
+        "Meng Sun",
+        "Hao Xiu",
+        "Yonghong Lan",
+        "Li Yin"
+      ],
+      "doi": "10.1016/j.bbrc.2026.154952",
+      "first_seen": "2026-12-09",
+      "published": "2026-12",
+      "reasons": [
+        "AI-driven",
+        "peptide"
+      ],
+      "source": "Biochemical and Biophysical Research Communications",
+      "source_id": "10.1016/j.bbrc.2026.154952",
+      "title": "AI-Driven Prioritization of a Non-canonical PMS2 Epitope and In Silico Design of a Stabilizing Peptide Binder for dMMR Immunotherapy: An HLA-A*02:01 Computational Proof-of-Concept",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0006291X26017183"
+    },
     "doi:10.1016/j.bej.2026.110442": {
       "abstract": "",
       "authors": [
@@ -2700,6 +2724,35 @@
         "Binders and therapeutics"
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1687157X26002209"
+    },
+    "doi:10.1016/j.jid.2026.11.338": {
+      "abstract": "",
+      "authors": [
+        "Patrick Bogdanowicz",
+        "Amaury Alvez",
+        "luciana bostan",
+        "Michel Simon",
+        "Nicolas Gaudenzio",
+        "Sophie Guyonnet",
+        "Bruno Vellas",
+        "Gwendal Josse",
+        "Hélène DUPLAN",
+        "Sandrine Bessou-Touya"
+      ],
+      "doi": "10.1016/j.jid.2026.11.338",
+      "first_seen": "2026-12-09",
+      "published": "2026-12",
+      "reasons": [
+        "artificial intelligence",
+        "protein"
+      ],
+      "source": "Journal of Investigative Dermatology",
+      "source_id": "10.1016/j.jid.2026.11.338",
+      "title": "328 Artificial intelligence-driven protein clock to estimate epidermal biological age - results from the inspire-T cohort",
+      "topics": [
+        "General"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0022202X26042107"
     },
     "doi:10.1016/j.jmb.2026.169660": {
       "abstract": "The precise localization of proteins within prokaryotic cells is fundamental to understanding their function. However, existing models still struggle with challenging localization classes, such as cell wall or outer membrane proteins. We introduce LocPred-Prok, a novel deep learning framework that redefines performance standards for prokaryotic subcellular localization. LocPred-Prok employs a purpose-built dual-branch architecture that synergistically integrates global and local sequence features extracted from pLM embeddings. On a stringent, homology-partitioned benchmark, LocPred-Prok achieves a state-of-the-art accuracy of 91.2 % and a Matthews Correlation Coefficient (MCC) of 0.889. Critically, it resolves long-standing prediction challenges, demonstrating exceptional performance on notoriously difficult classes like Gram-positive cell wall and Gram-negative outer membrane proteins. It substantially outperforms recent and classic methods across all organismal subgroups, representing a significant leap forward in the field. The LocPred-Prok web server is freely accessible athttps://huggingface.co/spaces/isyslab/LocPred-Prok.",
@@ -4314,6 +4367,31 @@
         "Experimental validation"
       ],
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03241/5471549/An-Integrated-Coarse-Grained-Simulation-and-Graph"
+    },
+    "doi:10.1021/acs.jcim.6c03271": {
+      "abstract": "Abstract The accurate prediction of drug-target interactions (DTIs) is a key challenge in computational drug discovery which plays a central role in the identification of mutation-specific inhibitors and the systematic repurposing of existing therapeutic agents. For example, despite the importance of protein kinases as therapeutic targets, their complex polypharmacology and the emergence of resistance mutations resulted in the need for improved computational methods to assist with drug development. Herein, we present TargetTrace, a deep learning-based application capable of predicting potential target binding interactions and binding potency (pIC50). TargetTrace incorporates protein sequence information with a multiradius fingerprint encoding and a two-layer stacked cross-attention mechanism that allows molecular embeddings to directly query these residue-level protein representations. When TargetTrace was evaluated on a cluster-split BindingDB data set with zero target–ligand overlaps between splits, TargetTrace outperformed DrugBAN and MolTrans which were retrained from scratch on the same partitions under matched data and evaluation conditions. Subsequent evaluation of TargetTrace on a PDBbind test subset comprising 317 training-represented targets, after removing all compound/target overlaps with ChEMBL, demonstrated an AUC-ROC of 0.776. A residue-level attention-versus-binding-pocket analysis against real PDBbind crystal structures further showed that the model’s attention weights are significantly enriched toward true binding-site residues. TargetTrace is open-source and provides a web interface that retrieves bioactivity data automatically from ChEMBL or by manual input, enabling retraining on new data sets.",
+      "authors": [
+        "Hossam Hammouda Nada"
+      ],
+      "doi": "10.1021/acs.jcim.6c03271",
+      "first_seen": "2026-12-09",
+      "published": "2026-12-09",
+      "reasons": [
+        "deep learning",
+        "protein",
+        "binding",
+        "mutation",
+        "sequence"
+      ],
+      "source": "Journal of Chemical Information and Modeling",
+      "source_id": "10.1021/acs.jcim.6c03271",
+      "title": "TargetTrace: An Interpretable Deep Learning Framework for Residue-Level Drug–Target Interaction and Potency Profiling",
+      "topics": [
+        "Sequence design",
+        "Binders and therapeutics",
+        "Experimental validation"
+      ],
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03271/5483754/TargetTrace-An-Interpretable-Deep-Learning"
     },
     "doi:10.1021/acs.jcim.6c03837": {
       "abstract": "Proteins are highly diverse functional polymers where the specific sequence of amino acids, selected from a standard genetically encoded alphabet of 20 (C20), determines the structure and ultimately the function of the resulting folded protein. This standard alphabet has been identified to be nonrandomly distributed in physicochemical properties crucial to both structure formation and function, often referred to as coverage theory. While machine learning models have drastically improved protein structure prediction, success of protein design models lags structure prediction, particularly for custom secondary structure motifs and amino acid alphabets. Here, we therefore bridge contemporary biological theory with recent advancements in artificial intelligence (AI) to develop and evaluate a generative AI protein design model, trained on hundreds of thousands of proteins within the RCSB PDB, for custom secondary structure motifs using reduced amino acid alphabets (RAAs). Results indicate an overall success in designing novel proteins with desired secondary structure motifs for a broad range of amino acid alphabets and complexity of designs. Interestingly, for a substantial fraction of designs, ESMFold predicts a fold close to that of the target structure despite training only on physicochemical sequence space and secondary structure information. The development of this model advances research across multiple disciplines, from general scientific AI architecture development to protein design for biotechnology, astrobiology, and early-Earth evolutionary biology.",
@@ -6716,6 +6794,41 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43108763/"
     },
+    "doi:10.1093/bioinformatics/btag922": {
+      "abstract": "Abstract Motivation Deep learning models have become central to the computational analysis of RNA-binding proteins (RBPs). Nevertheless, accurately identifying RNA-binding residues and predicting protein-RNA binding affinities remain challenging, owing to the structural complexity of protein-RNA interfaces and the limited availability of high-quality experimental structures. Results Here, we present RBP-FAM (RBP Functional Annotation Model), a framework for RBP function annotation that predicts RNA-binding residues and estimates protein-RNA binding affinities from protein or paired protein-RNA sequences, without relying on experimentally determined structures. RBP-FAM integrates representations and confidence metrics derived from AlphaFold3 with graph neural networks to model local residue interactions within a broader structural context inferred in silico. Across benchmark datasets, RBP-FAM achieves state-of-the-art performance in both tasks. It also provides interpretable residue-level attributions, quantifying the contribution of residues to binding site and binding affinity prediction. As a case study, RBP-FAM was applied to the newly reported MERS coronavirus proofreading exoribonuclease and its RNA binders, where it demonstrated top-tier performance. Together, these results demonstrate that AlphaFold3-derived representations can be directly leveraged for RBP function annotation, offering a scalable and interpretable approach for studying RBP-RNA interactions and supporting applications such as RNA aptamer selection. Availability The source code and datasets for RBP-FAM are available at https://github.com/ChaoyuCao/RBP-FAM and https://doi.org/10.5281/zenodo.24863357, respectively. Supplementary information Supplementary data are available at Bioinformatics online.",
+      "authors": [
+        "Chaoyu Cao",
+        "Jinpei Du",
+        "Zedong Li",
+        "Haoqing Zhang",
+        "Chunyan Yao",
+        "Ang Li",
+        "Bin Li",
+        "Xiayu Xu",
+        "Feng Xu",
+        "Ting Wen",
+        "Minli You"
+      ],
+      "doi": "10.1093/bioinformatics/btag922",
+      "first_seen": "2026-12-09",
+      "published": "2026-12-08",
+      "reasons": [
+        "deep learning",
+        "graph neural network",
+        "protein",
+        "binding",
+        "sequence"
+      ],
+      "source": "Bioinformatics",
+      "source_id": "10.1093/bioinformatics/btag922",
+      "title": "RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations",
+      "topics": [
+        "Binders and therapeutics",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag922/9201794"
+    },
     "doi:10.1093/gigascience/giag081": {
       "abstract": "The transformer architecture in deep learning has revolutionized protein sequence analysis. Recent advancements in protein language models have paved the way for significant progress across various domains, including protein function and structure prediction, multiple sequence alignments and mutation effect prediction. A protein language model is commonly trained on individual proteins, ignoring the interdependencies between sequences within a genome. However, biological understanding reveals that protein-protein interactions span entire genomic regions, underscoring the limitations of focusing solely on individual proteins. To address these limitations, we propose a novel approach that extends the context size of transformer models across the entire viral genome. By training on large genomic fragments, our method captures putative long-range dependencies consistent with inter-protein relationships and encodes protein sequences with integrated information from distant proteins within the same genome, offering benefits across downstream tasks. Viruses, with their densely packed genomes, minimal intergenic regions, and protein annotation challenges, are ideal candidates for genome-wide learning. We introduce a long-context protein language model, trained on entire viral genomes, leveraging a biologically informed sparse attention mechanism in which inter-protein links are inferred computationally and used as sparsity priors. Our semi-supervised approach supports long sequences of up to 61,000 amino acids (aa). Our evaluations show improved prediction of masked amino acids and improved downstream discrimination relative to single-protein models and long-context baselines, with additional validation that our inferred links correlate with independently curated interaction resources.",
       "authors": [
@@ -8125,6 +8238,39 @@
         "Binders and therapeutics"
       ],
       "url": "https://doi.org/10.64898/2026.04.03.716280"
+    },
+    "doi:10.64898/2026.04.12.717919": {
+      "abstract": "De novo design of small-molecule binding proteins requires atomic-level control over protein-ligand interactions, a persistent challenge for generative models. While current diffusion methods allow binding geometries to emerge implicitly, applications like biosensing and allosteric switching demand installing predefined, high-fidelity interaction networks, a capability that to date is primarily restricted to topologically simple helical bundles. Here we introduce CLAIRE, a scaffolding framework that extends atomically precise binder design to complex /{beta} topologies common in natural binding proteins. CLAIRE combinatorially assembles statistically enriched interaction motifs, screens them in silico against de novo backbones with finely tunable diversity, and combines physics-based and deep-learning methods to optimize hydrogen bonding and structural compatibility. Applied to two steroids, CLAIRE yielded four confirmed binders from only 26 experimentally tested designs. NMR structures agreed closely with the design models, and the structure of a steroid-bound design confirmed the retention of all designed hydrogen bonds. CLAIRE thus provides an interpretable, atomically precise, and high efficiency route to custom small-molecule binders.",
+      "authors": [
+        "Galvin, C. V.",
+        "Guo, A. B.",
+        "Chen, M. N.",
+        "Alfonso, I. L.",
+        "Grisingher, D.",
+        "Kretschmer, S.",
+        "Kranthi, D.",
+        "Kelly, M. J.",
+        "Kortemme, T."
+      ],
+      "doi": "10.64898/2026.04.12.717919",
+      "first_seen": "2026-12-09",
+      "published": "2026-12-08",
+      "reasons": [
+        "deep learning",
+        "binder design",
+        "de novo design",
+        "generative model",
+        "protein",
+        "binding"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.04.12.717919",
+      "title": "A hybrid physics-deep learning framework for designing small-molecule binders with defined interactions",
+      "topics": [
+        "Structure generation",
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.04.12.717919"
     },
     "doi:10.64898/2026.04.16.718914": {
       "abstract": "Despite transformative advances in protein structure prediction, generating conformational ensembles directly from sequence in an efficient and accessible manner remains a central challenge. We introduce a heuristic importance sampling framework for the zero-shot prediction of functionally relevant, conformationally diverse structures, bypassing the need for extensive physics-based modeling or prior domain knowledge. Guided by an analysis of massive activations in AlphaFold (AF), we develop a latent flooding algorithm that enables adversarial exploration of the latent space while preserving local geometric integrity. We show that the AF latent flooding (AFLF) method robustly recovers experimental structural fluctuations, captures function-relevant conformational states, and reveals cryptic binding sites across diverse protein systems. These results suggest that the AF latent space encodes functionally relevant conformational variability in a structured form that is readily amenable to post hoc exploration. Finally, we show that AFLF is computationally accessible and interoperable, offering a test-time generalization of AF for investigating protein dynamics and accelerating structure-based ligand discovery.",
@@ -12232,6 +12378,32 @@
       ],
       "url": "https://doi.org/10.64898/2026.11.29.769981"
     },
+    "doi:10.64898/2026.11.29.770019": {
+      "abstract": "Scorpion stings are estimated to kill more than 3,250 people a year, with children the most severely affected. Here we evaluated whether Claude can design binders against medically relevant scorpion toxins. Working from an initial prompt and four follow-ups, Claude chose epitope residues on five sodium-channel toxins that we had selected (Cn2, Ts1, AaH II, AaH I, and LqhIII), generated 318,484 designs, and selected 180, to which we added 31 more with its help, for experimental characterization by Adaptyv Bio and Twist Bioscience. Of the designs tested, 17 bound a toxin they were made against and met our quality criteria. Seven designs bound Cn2, four bound AaH II, four bound AaH I, two bound LqhIII (measured at one lab only), and none met our criteria against Ts1. The tightest Cn2 binder, Cn2-B1, had single-digit nanomolar affinity or better, and a competition assay showed that it competed with LR, an antibody fragment that targets Cn2 at its channel-binding site. Claude also tried to design the multi-toxin binders our prompt called for, but none of the 151 designs made against two or more toxins met our criteria against more than one. We have not yet tested whether any binder neutralizes its toxin, either in functional assays or in vivo. This work shows that Claude can design protein binders with potential therapeutic relevance for scorpion envenomation, suggesting an increasingly important role for AI systems in treating neglected diseases.",
+      "authors": [
+        "Shanehsazzadeh, A.",
+        "Horwitz, N.",
+        "van Geelen, J.",
+        "Kajderowicz, K."
+      ],
+      "doi": "10.64898/2026.11.29.770019",
+      "first_seen": "2026-12-09",
+      "published": "2026-12-08",
+      "reasons": [
+        "de novo design",
+        "protein",
+        "antibody",
+        "binding"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.11.29.770019",
+      "title": "De novo design of protein binders against scorpion toxins with Claude",
+      "topics": [
+        "Binders and therapeutics",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.29.770019"
+    },
     "doi:10.64898/2026.11.29.770068": {
       "abstract": "Partially unfolded states and folding intermediates are rarely reached by molecular dynamics starting from the native state, and enhanced sampling methods that push simulations over such barriers still require simulation time. Here the same ideas steer a generative model of protein motion, trained on molecular dynamics of many proteins, that proposes how a backbone moves over a time lag; no molecular dynamics is run. A flat-bottomed condition restraint on a collective variable requests a structural feature, and a history-dependent bias of the exploratory on--the fly probability-enhanced sampling (OPES) type pushes the search away from the structures already found. Every proposed structure is rebuilt to all atoms and minimized in implicit solvent under a restraint against stereocentre inversion: none of 803,971 kept structures in the 280 runs of the guidance-scheme and mode comparisons contain an inverted stereocentre, nor do the runs that request a feature, and the rebuilt peptide units of the domains are planar to within 0.15 degrees. From the native state of the FF domain, Fyn SH3 and the engrailed homeodomain, unguided generation reaches force-field minima with the topology of published folding intermediates, and in GB3 minima with a displaced helix or a cracked hairpin. Only the model reaches the undocked helix-1 arrangement of the engrailed homeodomain (4 of 5 runs); moves along soft vibrational or elastic-network modes of the same size, or two and three times larger, reach it in none. Once a run has reached the FF helix-4-loss class, the history-dependent bias raises the number of class members about 55-fold at 150 cycles and about 13-fold at 300; by the prespecified criterion, no scheme reached a protein class sooner or in more runs than unguided generation. When a feature is requested, 9 of 12 pre-specified conditions returned minima that still show it after unrestrained minimization, at 3.6-9.8 times the rate at which unguided generation yields qualifying structures; the gain held against new unguided runs in 9 of the 11 successful conditions, and component-removal runs place it on the condition restraint. The structures are strained local minima, and we do not estimate their populations.",
       "authors": [
@@ -12452,6 +12624,38 @@
       ],
       "url": "https://doi.org/10.64898/2026.12.03.770993"
     },
+    "doi:10.64898/2026.12.03.771211": {
+      "abstract": "Proteins that form covalent bonds with their partners are a growing class of molecular probes and potential drugs. Established methods to engineer covalent protein binders generally first develop a noncovalent binder, then modify it by introducing reactive sidechains. However, the geometry of the noncovalent complex is not always conducive to conversion into a proximity-induced covalent binder. We instead first identify a potentially reactive sidechain on the receptor surface and then design a binder around the site. We illustrate the approach with the human epidermal growth factor receptor 2 (HER2), targeting Tyr112 on its extracellular domain. We form a virtual covalent bond between Tyr112 and a proximity-induced probe, fluorosulfate-L-tyrosine, around which we use computational de novo protein design to build a full protein binder. Molecular dynamics simulations are then used to assure the structural stability of the complex and the proximity of the reactive groups. The resulting de novo proteins bind reversibly to the HER2 with sub-micromolar affinity, and their fluorosulfate-L-tyrosine-containing versions selectively label HER2-overexpressing cancer cells.",
+      "authors": [
+        "Horst, M.",
+        "Chen, H.",
+        "Iyer, S.",
+        "Zheng, Y.",
+        "Li, Q.",
+        "Zhang, P.",
+        "Schnaider, L.",
+        "Grabe, M.",
+        "Wang, L.",
+        "DeGrado, W. F."
+      ],
+      "doi": "10.64898/2026.12.03.771211",
+      "first_seen": "2026-12-09",
+      "published": "2026-12-08",
+      "reasons": [
+        "protein design",
+        "de novo protein",
+        "de novo design",
+        "stability",
+        "protein"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.03.771211",
+      "title": "Zero-shot de novo design of covalent protein binders",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.03.771211"
+    },
     "doi:10.64898/2026.12.04.771313": {
       "abstract": "Predicting a protein's structure from its sequence remains difficult when few related sequences are known. Proteins with very different sequences can share a fold, but natural sequence databases capture only part of this variation. We asked whether designing additional sequences on known backbones could help a model recognize known folds in natural proteins. We designed sequences on representative CATH domain backbones and mixed them with natural sequences to fine-tune ESM-2, the language model in ESMFold. The resulting predictor, ESMPrime, recovered the fold for 85 of 640 proteins that ESMFold had predicted poorly, including 33 structures released after the CATH cutoff. These rescued proteins had few natural homologs, whereas the designs substantially expanded their sequence coverage; in contrast, the designs added little coverage for targets that did not improve. We also fine-tuned the language model in ESMFold2, which had been pretrained on a larger collection of natural sequences. The resulting ESMFold2-Prime rescued 186 targets, including 55 that met the rescue criterion only after designed sequence adaptation. These findings show that known structures can guide the design of training sequences that help language models recognize folds even where natural sequence data are sparse.",
       "authors": [
@@ -12477,6 +12681,163 @@
         "Protein language models"
       ],
       "url": "https://doi.org/10.64898/2026.12.04.771313"
+    },
+    "doi:10.64898/2026.12.04.771467": {
+      "abstract": "De-novo protein-design pipelines currently do not account for host-cell toxicity that may arise during and after expression of designed constructs. As a consequence, toxicity of designed constructs can lead to otherwise avoidable attrition during functional screening. We observe that in a library of ~7,000 computationally designed peptide binders, approximately 30% are toxic to host bacteria in a pooled growth assay. Using a classifier built on top of the protein language model ESM-C, we demonstrate that toxicity can be predicted from amino acid sequence alone. Notably, the toxicity of proteins generated by leading binder design programs such as BindCraft, RFdiffusion3, or BoltzGen can be predicted by a classifier trained exclusively on BindCraft-designed sequences. In addition to our toxicity metric, we also develop natural-sequence similarity as a metric that enriches for less-toxic and more recoverable designs. Our combined predictor, which we call ToxSynFilter (Toxicity and Syntheticness Filter), integrates host-toxicity prediction with optional natural-sequence-similarity prediction for identification of the most promising non-toxic candidates. Furthermore, we identify the widely used inverse folding model ProteinMPNN as a major source of toxic designs, and we demonstrate that the default low sampling temperature is particularly problematic. However, toxic sequences can be resurfaced at higher ProteinMPNN sampling temperatures and subsequently scored for toxicity with ToxSynFilter. In combination, these strategies enable the design of de-novo proteins with substantially reduced risk of host-cell toxicity.",
+      "authors": [
+        "Chang, D. H.",
+        "Zhang, H.",
+        "El-Guindy, A.",
+        "Handojo, M. L.",
+        "Kim, D. W.",
+        "Erwin, K. L.",
+        "Carneiro, P.",
+        "Kothapalli, S.",
+        "Wylie, D. C.",
+        "Iyer, V. R.",
+        "Ma, C.-H.",
+        "Forsberg, K. J.",
+        "Finkelstein, I. J.",
+        "Ellington, A. D.",
+        "Wilke, C. O."
+      ],
+      "doi": "10.64898/2026.12.04.771467",
+      "first_seen": "2026-12-09",
+      "published": "2026-12-08",
+      "reasons": [
+        "inverse folding",
+        "protein language model",
+        "binder design",
+        "ESM",
+        "ProteinMPNN",
+        "folding"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.04.771467",
+      "title": "Designing de-novo proteins with low host-cell toxicity through protein language model screening",
+      "topics": [
+        "Sequence design",
+        "Protein language models",
+        "Binders and therapeutics",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.04.771467"
+    },
+    "doi:10.64898/2026.12.04.771526": {
+      "abstract": "RseP is an intramembrane metalloprotease that cleaves substrate transmembrane segments with an N-in/C-out topology. A recent cryo-EM structure of RseP from Aquifex aeolicus revealed a substrate-like polypeptide in the transmembrane cavity, but the model lacks assigned side chains and the substrate C-terminal segment. We used AlphaFold 3 and molecular dynamics simulations in a lipid bilayer to model two complexes: AaRseP with a CyoE fragment and Escherichia coli RseP with RseA. The predicted AaRseP-CyoE complex reproduced the substrate backbone arrangement in the cryo-EM structure, which postdates the AlphaFold 3 training cutoff, and provided the substrate side chains absent from the cryo-EM model. In three simulations of each complex, the substrate formed backbone hydrogen bonds with the membrane-reentrant {beta} sheet, the conserved asparagine on TM3, and the PCT loop at corresponding positions in both systems, consistent with previous studies. The models also placed the substrate C terminus in the PDZ-C groove, a region not included in the cryo-EM model. Although this interaction has been reported not to contribute to substrate selection by RseP, the principal C-terminal hydrogen bonds observed in an isolated PDZ-C-peptide structure persisted in the simulations, with the scissile bond restrained near the catalytic zinc, suggesting that RseP PDZ-C, like canonical PDZ domains, stably binds a peptide C terminus. Contacts in the segment connecting the PCT region and PDZ-C varied among runs. These models suggest that RseP accommodates its substrate through spatially separated contacts, although the contribution of C-terminal binding to cleavage remains to be established.",
+      "authors": [
+        "Inoue, M.",
+        "Takahashi, R.",
+        "Oheda, H.",
+        "Ekimoto, T.",
+        "Yamane, T.",
+        "Hizukuri, Y.",
+        "Nogi, T.",
+        "Akiyama, Y.",
+        "Ikeguchi, M."
+      ],
+      "doi": "10.64898/2026.12.04.771526",
+      "first_seen": "2026-12-09",
+      "published": "2026-12-08",
+      "reasons": [
+        "AlphaFold",
+        "peptide",
+        "binding",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.04.771526",
+      "title": "Modeling the substrate binding mode of the intramembrane protease RseP using AlphaFold 3 and molecular dynamics simulations",
+      "topics": [
+        "Structure generation",
+        "Binders and therapeutics",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.04.771526"
+    },
+    "doi:10.64898/2026.12.05.771571": {
+      "abstract": "Protein language models (PLMs) are widely used to annotate protein families, but it is unclear whether they outperform sequence-homology tools on plant lectins when training and test proteins are separated by cluster. We built a benchmark of 411 plant lectins and 611 non-lectin decoys, cluster-disjoint at 30% sequence identity and 80% bidirectional coverage, and compared eight PLMs with homology, structure and composition baselines (paired cluster bootstrap, {+/-}0.02 Macro-F1 margin). On full-length sequences (749 held-out predictions, 348 proteins, 35 clusters), ESM-2 650M (Macro-F1 0.893) was equivalent to MMseqs2 1-NN (0.893) and train-only HMMER3 (0.894); iterative MMseqs2 had the highest train-only score (0.980), but its difference was statistically inconclusive. The near-equivalence reflected shared errors: all 46 unique proteins misclassified at least once by HMMER3 are L-type lectin receptor kinases from one cluster, which single-pass methods assigned to the GNA-like family because their kinase region resembles G-type receptor kinases in training. Classifying the lectin region alone raised ESM-2 650M accuracy on this cluster from 0.35 to 1.00. On 197 externally sourced L-type receptor-kinase clusters, removing L-type receptor kinases from training while keeping G-type ones lowered full-length accuracy to 0.20, 0.17 and 0.17 (ESM-2 650M, MMseqs2 1-NN, HMMER3). Lectin-region evaluation of the same clusters gave approximately 0.99 or higher, deleting the kinase region (no lectin label needed) gave 0.86 to 0.97, and adding one L-type receptor-kinase cluster to training raised ESM-2 650M accuracy to 0.75. Homology tools remain strong baselines for plant lectin annotation; the principal comparisons showed no PLM advantage.",
+      "authors": [
+        "Noor, D. H.",
+        "Alam, M. T."
+      ],
+      "doi": "10.64898/2026.12.05.771571",
+      "first_seen": "2026-12-09",
+      "published": "2026-12-09",
+      "reasons": [
+        "protein language model",
+        "ESM",
+        "kinase",
+        "protein",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.05.771571",
+      "title": "Homology-aware benchmarking of protein language models for plant lectin classification reveals a receptor-kinase clade-absence effect",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.05.771571"
+    },
+    "doi:10.64898/2026.12.05.771604": {
+      "abstract": "Lipids can bind to well-defined protein pockets to form non-annular lipid--protein complexes that regulate immune recognition, lipid transport, cell signaling, metabolism, and other biological processes. However, existing general- purpose docking and co-folding methods often struggle to accurately predict lipid binding poses while maintaining physical plausibility. To address this challenge, we introduce LipidBoltz, an open-source co-folding model that adapts Boltz-1 through fine-tuning on 1,839 curated experimental non-annular lipid--protein complexes, incorporating protein-based rigid alignment and an enhanced diffusion loss that emphasizes lipid coordinate accuracy and lipid--protein interfacial geometry. On a benchmark of 54 held-out lipid--protein complexes, LipidBoltz achieves higher mean lipid-pose success rates than pretrained Boltz-1 and AlphaFold 3 (60% versus 44% and 50% at a 3 [A] RMSD threshold, respectively). LipidBoltz also achieves higher mean PoseBusters-valid success rates at a 3 [A] RMSD threshold (54% versus 40% and 33%, respectively) while preserving high protein structure prediction accuracy (LDDT 0.91, TM-score 0.96). These improvements extend to lipid--protein complexes with low similarity to the training data, although generalization to structurally distant complexes remains challenging. By improving the accuracy and physical plausibility of predicted lipid binding poses, LipidBoltz provides a foundation for investigating lipid--protein binding modes at the atomic level and generating experimentally testable hypotheses in lipid biology.",
+      "authors": [
+        "Yang, L.-Y.",
+        "Luo, Y.",
+        "McShan, A. C."
+      ],
+      "doi": "10.64898/2026.12.05.771604",
+      "first_seen": "2026-12-09",
+      "published": "2026-12-09",
+      "reasons": [
+        "structure prediction",
+        "AlphaFold",
+        "folding",
+        "protein",
+        "binding",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.05.771604",
+      "title": "LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid-protein complexes",
+      "topics": [
+        "Structure generation",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.05.771604"
+    },
+    "doi:10.64898/2026.12.06.771805": {
+      "abstract": "Pretrained protein language models (PLMs) capture sequence-derived regularities but do not directly encode heterogeneous biological relationships. Here we introduce Graph-Residual, a controlled relational adaptation framework that adds graph-derived context to pretrained protein representations through a bounded residual while retaining the sequence representation as the base. We evaluated ESM-2 and AMPLIFY-120M across variant-effect, protein-function and relational benchmarks with matched splits and candidate pools. In the ESM-2 experiments, Graph-Residual improved disease-associated variant-effect classification, mutation-centred retrieval, disease-similarity retrieval and held-out protein-protein interaction retrieval. On AMPLIFY-120M, the clearest gains appeared in strict pairwise interaction discrimination, competitive partner ranking and top-ranked network recovery. The adapted representation remained closely aligned with the sequence space while selectively remodelling local relational structure, with a median per-protein cosine similarity of 0.8534 and the highest point estimates in the strict R1, R2 and H3 relational settings. Direct KG controls, Reactome pathway hierarchy retrieval and disease-conditioned PPI prioritization extended the evaluation to complementary relational settings. A broader downstream evidence layer further connected the same residual interface to seven-candidate PPI retrieval, a matched ClinVar extension, Reactome pathway membership and Open Targets protein-disease association prediction, with task-specific improvements over the strongest available non-Graph-Residual comparator in each setting. Together, the results show how an embedding-level residual can match heterogeneous biological context to relational prediction tasks.",
+      "authors": [
+        "Zhang, H.",
+        "He, Y.",
+        "Liu, Z.",
+        "Yang, C.",
+        "LU, T."
+      ],
+      "doi": "10.64898/2026.12.06.771805",
+      "first_seen": "2026-12-09",
+      "published": "2026-12-09",
+      "reasons": [
+        "protein language model",
+        "ESM",
+        "protein",
+        "mutation",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.06.771805",
+      "title": "Graph-Residual: Controlled Relational Adaptation of Protein Language Model Embeddings with Heterogeneous Biological Context",
+      "topics": [
+        "Sequence design",
+        "Protein language models",
+        "Enzymes and function"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.06.771805"
     }
   }
 }

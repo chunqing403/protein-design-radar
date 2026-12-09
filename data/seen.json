@@ -300,6 +300,12 @@
       "title": "NeoGen-BC: A Synergistic Framework Combining Generative Protein Language Models and Multi-Window Deep Learning for Designing Shared Neoantigens in Breast Cancer",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0006291X26013318"
     },
+    "doi:10.1016/j.bbrc.2026.154952": {
+      "first_seen": "2026-12-09",
+      "source": "Biochemical and Biophysical Research Communications",
+      "title": "AI-Driven Prioritization of a Non-canonical PMS2 Epitope and In Silico Design of a Stabilizing Peptide Binder for dMMR Immunotherapy: An HLA-A*02:01 Computational Proof-of-Concept",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0006291X26017183"
+    },
     "doi:10.1016/j.bej.2026.110442": {
       "first_seen": "2026-10-19",
       "source": "Biochemical Engineering Journal",
@@ -623,6 +629,12 @@
       "source": "Journal of Genetic Engineering and Biotechnology",
       "title": "Unsupervised mapping of anti-arboviral peptide sequence space using protein language models",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1687157X26002209"
+    },
+    "doi:10.1016/j.jid.2026.11.338": {
+      "first_seen": "2026-12-09",
+      "source": "Journal of Investigative Dermatology",
+      "title": "328 Artificial intelligence-driven protein clock to estimate epidermal biological age - results from the inspire-T cohort",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0022202X26042107"
     },
     "doi:10.1016/j.jmb.2026.169660": {
       "first_seen": "2026-09-15",
@@ -983,6 +995,12 @@
       "source": "Journal of Chemical Information and Modeling",
       "title": "An Integrated Coarse-Grained Simulation and Graph-Transformer Framework for the Discovery of Self-Assembling Cyclic Peptides",
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03241/5471549/An-Integrated-Coarse-Grained-Simulation-and-Graph"
+    },
+    "doi:10.1021/acs.jcim.6c03271": {
+      "first_seen": "2026-12-09",
+      "source": "Journal of Chemical Information and Modeling",
+      "title": "TargetTrace: An Interpretable Deep Learning Framework for Residue-Level Drug–Target Interaction and Potency Profiling",
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03271/5483754/TargetTrace-An-Interpretable-Deep-Learning"
     },
     "doi:10.1021/acs.jcim.6c03837": {
       "first_seen": "2026-11-04",
@@ -1530,6 +1548,12 @@
       "title": "AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43108763/"
     },
+    "doi:10.1093/bioinformatics/btag922": {
+      "first_seen": "2026-12-09",
+      "source": "Bioinformatics",
+      "title": "RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations",
+      "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag922/9201794"
+    },
     "doi:10.1093/gigascience/giag081": {
       "first_seen": "2026-07-22",
       "source": "PubMed",
@@ -1823,6 +1847,12 @@
       "source": "bioRxiv",
       "title": "A geometry-over-coevolution principle governs protein complex assembly in AlphaFold",
       "url": "https://doi.org/10.64898/2026.04.03.716280"
+    },
+    "doi:10.64898/2026.04.12.717919": {
+      "first_seen": "2026-12-09",
+      "source": "bioRxiv",
+      "title": "A hybrid physics-deep learning framework for designing small-molecule binders with defined interactions",
+      "url": "https://doi.org/10.64898/2026.04.12.717919"
     },
     "doi:10.64898/2026.04.16.718914": {
       "first_seen": "2026-11-26",
@@ -2658,6 +2688,12 @@
       "title": "CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model",
       "url": "https://doi.org/10.64898/2026.11.29.769981"
     },
+    "doi:10.64898/2026.11.29.770019": {
+      "first_seen": "2026-12-09",
+      "source": "bioRxiv",
+      "title": "De novo design of protein binders against scorpion toxins with Claude",
+      "url": "https://doi.org/10.64898/2026.11.29.770019"
+    },
     "doi:10.64898/2026.11.29.770068": {
       "first_seen": "2026-12-02",
       "source": "bioRxiv",
@@ -2712,11 +2748,47 @@
       "title": "Structural resolution of T-cell receptor specificity in AlphaFold 3 predictions",
       "url": "https://doi.org/10.64898/2026.12.03.770993"
     },
+    "doi:10.64898/2026.12.03.771211": {
+      "first_seen": "2026-12-09",
+      "source": "bioRxiv",
+      "title": "Zero-shot de novo design of covalent protein binders",
+      "url": "https://doi.org/10.64898/2026.12.03.771211"
+    },
     "doi:10.64898/2026.12.04.771313": {
       "first_seen": "2026-12-08",
       "source": "bioRxiv",
       "title": "Expanding protein language models beyond natural sequences improves single sequence structure prediction",
       "url": "https://doi.org/10.64898/2026.12.04.771313"
+    },
+    "doi:10.64898/2026.12.04.771467": {
+      "first_seen": "2026-12-09",
+      "source": "bioRxiv",
+      "title": "Designing de-novo proteins with low host-cell toxicity through protein language model screening",
+      "url": "https://doi.org/10.64898/2026.12.04.771467"
+    },
+    "doi:10.64898/2026.12.04.771526": {
+      "first_seen": "2026-12-09",
+      "source": "bioRxiv",
+      "title": "Modeling the substrate binding mode of the intramembrane protease RseP using AlphaFold 3 and molecular dynamics simulations",
+      "url": "https://doi.org/10.64898/2026.12.04.771526"
+    },
+    "doi:10.64898/2026.12.05.771571": {
+      "first_seen": "2026-12-09",
+      "source": "bioRxiv",
+      "title": "Homology-aware benchmarking of protein language models for plant lectin classification reveals a receptor-kinase clade-absence effect",
+      "url": "https://doi.org/10.64898/2026.12.05.771571"
+    },
+    "doi:10.64898/2026.12.05.771604": {
+      "first_seen": "2026-12-09",
+      "source": "bioRxiv",
+      "title": "LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid-protein complexes",
+      "url": "https://doi.org/10.64898/2026.12.05.771604"
+    },
+    "doi:10.64898/2026.12.06.771805": {
+      "first_seen": "2026-12-09",
+      "source": "bioRxiv",
+      "title": "Graph-Residual: Controlled Relational Adaptation of Protein Language Model Embeddings with Heterogeneous Biological Context",
+      "url": "https://doi.org/10.64898/2026.12.06.771805"
     }
   }
 }

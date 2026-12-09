@@ -333,6 +333,15 @@
       "title": "Manchester helps validate AI protein design breakthrough",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFM4Zlh3SjBvU0hUaUc1WTctc19pZmRFOEJyZjM1UkV1cERDVGJFanB4dGRsbVpheHhPdWJBV2o0OVJrY2FQc0hlcGZWVTNMbzFJMmtQMWhjc2oxUGZiTjY0N0Z3T182Y3NXZkdwaFkyZW1zUnFBdjVIUFVzTTdNbGc3SzA?oc=5"
     },
+    "165e50870c5c292e92d308283b99ba0685dfa657": {
+      "category": "产业动态",
+      "first_seen": "2026-12-09",
+      "published": "2026-12-09",
+      "source": "DongA Science",
+      "summary": "SNU Teams Win Two Top Prizes at CASP17 Protein Structure Prediction Challenge DongA Science",
+      "title": "SNU Teams Win Two Top Prizes at CASP17 Protein Structure Prediction Challenge",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GektPS0xjekR1aEV0S2s3YWxBNVZRS3FNV0RPOXloMFhfTmt4UXdrRHV2TUduOW9Rald5WU1zVHVMWkFwT0FKa3RyZlVhRWtGeDFGQw?oc=5"
+    },
     "16759893872f827bc75bc9e474a8565c4b756fef": {
       "category": "产业动态",
       "first_seen": "2026-12-05",
@@ -660,7 +669,7 @@
     "35f38a794d8314586b7dd5e0abdf0de4e765249b": {
       "category": "产业动态",
       "first_seen": "2026-12-05",
-      "published": "2026-11-11",
+      "published": "2026-11-10",
       "source": "Dealroom",
       "summary": "Third Rock Ventures signs up to $2.16B AI antibody-discovery deal with China's Funnel Biosciences Dealroom",
       "title": "Third Rock Ventures signs up to $2.16B AI antibody-discovery deal with China's Funnel Biosciences",
@@ -2748,7 +2757,7 @@
     "e2e24a5e827586c7070fad297ab89699a1e9d578": {
       "category": "产业动态",
       "first_seen": "2026-11-29",
-      "published": "2026-11-28",
+      "published": "2026-11-27",
       "source": "Medium",
       "summary": "AI Just Entered Protein Design. What Happens When Machines Start Creating the Building Blocks of Life? Medium",
       "title": "AI Just Entered Protein Design. What Happens When Machines Start Creating the Building Blocks of Life?",
@@ -2961,6 +2970,15 @@
       "title": "Ptarmigan-1: A Structure-Free AI Drug Discovery Model",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORWhEMEJRLUVfUDd5NkpGZWkybjQ3amozVTVzVDJGdGZHbGNOR3cwU2ZiTUo3eWNmWUVUM29PS3JGMWZxTkRQR19SS0doSnN4ZkNGQmNhQTZZWEluZUZfeEpCSXUtMWRtOURCVnI5WGR1YkYzUUpUZTdWZWJfZnNIT1lrbUFGLWJyVGpkWU5WZmI0V1lqRS1CcEJEZWtjNmc?oc=5"
     },
+    "f71054664db4bb77a0f28b4c871378b66babb421": {
+      "category": "产业动态",
+      "first_seen": "2026-12-09",
+      "published": "2026-12-09",
+      "source": "Dealroom",
+      "summary": "Yugong raises tens of millions in yuan to feed AI drug discovery Dealroom",
+      "title": "Yugong raises tens of millions in yuan to feed AI drug discovery",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNHNPZWs3czVOdlk4Nm51c29WUjJpeHpMdlVhZ3I2MVdac2o5Vm5uc05RYlczSDJqd1piSlVwc3dXUC1YRDcwdTk3eHhwQXRxN1lDSHpFTXdhbjl3WW5ZeU5Oc09KWUJRZ3FvUjNpZTk2ZzduN3lmNXVaV3Nqc0U0OU9tcEVhejFTdkhFd3FpdzZyOVVXWE01WHRBQWNTcG8?oc=5"
+    },
     "f830f9d92bed7d81f9b4013b0d503fa6a373ca45": {
       "category": "产业动态",
       "first_seen": "2026-10-13",
@@ -3061,5 +3079,5 @@
       "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.5.1"
     }
   },
-  "updated_at": "2026-12-08T11:02:43+00:00"
+  "updated_at": "2026-12-09T11:41:47+00:00"
 }
