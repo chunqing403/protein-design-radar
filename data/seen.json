@@ -1002,6 +1002,12 @@
       "title": "TargetTrace: An Interpretable Deep Learning Framework for Residue-Level Drug–Target Interaction and Potency Profiling",
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03271/5483754/TargetTrace-An-Interpretable-Deep-Learning"
     },
+    "doi:10.1021/acs.jcim.6c03275": {
+      "first_seen": "2026-12-10",
+      "source": "Journal of Chemical Information and Modeling",
+      "title": "Sequence-Clustered Active Learning Accelerates AlphaFold-Based Mapping of Peptide-Binding Epitopes",
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03275/5483925/Sequence-Clustered-Active-Learning-Accelerates"
+    },
     "doi:10.1021/acs.jcim.6c03837": {
       "first_seen": "2026-11-04",
       "source": "Journal of Chemical Information and Modeling",
@@ -1409,6 +1415,12 @@
       "source": "PubMed",
       "title": "Protein language model-assisted screening of bitter peptides from Prunus dulcis.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43043306/"
+    },
+    "doi:10.1039/d6lc00677a": {
+      "first_seen": "2026-12-10",
+      "source": "PubMed",
+      "title": "Generative machine learning harnesses droplet microfluidics to design improved enzymes beyond the screen.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158476/"
     },
     "doi:10.1039/d6sc02631a": {
       "first_seen": "2026-08-21",
@@ -2784,11 +2796,23 @@
       "title": "LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid-protein complexes",
       "url": "https://doi.org/10.64898/2026.12.05.771604"
     },
+    "doi:10.64898/2026.12.06.769917": {
+      "first_seen": "2026-12-10",
+      "source": "bioRxiv",
+      "title": "Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins",
+      "url": "https://doi.org/10.64898/2026.12.06.769917"
+    },
     "doi:10.64898/2026.12.06.771805": {
       "first_seen": "2026-12-09",
       "source": "bioRxiv",
       "title": "Graph-Residual: Controlled Relational Adaptation of Protein Language Model Embeddings with Heterogeneous Biological Context",
       "url": "https://doi.org/10.64898/2026.12.06.771805"
+    },
+    "doi:10.64898/2026.12.07.771887": {
+      "first_seen": "2026-12-10",
+      "source": "bioRxiv",
+      "title": "Closing the Loop: Enabling Cyclization in AlphaFold 3 for Protein-Cyclic Peptide Complex Modeling",
+      "url": "https://doi.org/10.64898/2026.12.07.771887"
     }
   }
 }

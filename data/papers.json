@@ -1333,14 +1333,14 @@
       ],
       "doi": "10.1016/j.bbrc.2026.154952",
       "first_seen": "2026-12-09",
-      "published": "2026-12",
+      "published": "2027-01",
       "reasons": [
         "AI-driven",
         "peptide"
       ],
       "source": "Biochemical and Biophysical Research Communications",
       "source_id": "10.1016/j.bbrc.2026.154952",
-      "title": "AI-Driven Prioritization of a Non-canonical PMS2 Epitope and In Silico Design of a Stabilizing Peptide Binder for dMMR Immunotherapy: An HLA-A*02:01 Computational Proof-of-Concept",
+      "title": "AI-driven prioritization of a non-canonical PMS2 epitope and in silico design of a stabilizing peptide binder for dMMR immunotherapy: An HLA-A*02:01 computational proof-of-concept",
       "topics": [
         "Binders and therapeutics"
       ],
@@ -4393,6 +4393,34 @@
       ],
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03271/5483754/TargetTrace-An-Interpretable-Deep-Learning"
     },
+    "doi:10.1021/acs.jcim.6c03275": {
+      "abstract": "Abstract Identifying the short peptide segments responsible for protein–protein interactions remains challenging. Pull-down experiments can nominate hundreds of candidate protein partners, but they neither establish that an interaction is direct nor locate the binding epitope. Mapping these epitopes by exhaustively evaluating overlapping peptide fragments with structure-prediction methods becomes computationally prohibitive for large interactomes and proteomes. Here, we formulate peptide-epitope mapping as a sequence-clustered multiarmed bandit problem. Peptide clusters define the bandit arms, and binary classifications from AlphaFold provide the rewards used by Thompson sampling, UCB, or ϵ-greedy policies to allocate subsequent queries. In a retrospective evaluation of 142,338 unique 25-residue fragments derived from 318 BRD3-associated proteins, all three policies recovered half of the 3393 predicted binders with about four times fewer queries than uniform random sampling and found previously characterized ET-binding epitopes earlier. The approach carried over to another property of the same library (predicted solubility) and to two public epitope data sets. By reducing the number of structure predictions required to explore peptide libraries, sequence-clustered active learning provides a route toward adaptive peptide screening at a proteome scale.",
+      "authors": [
+        "Jokent Gaza",
+        "Jherome Brylle Woody Santos",
+        "Bhumika Singh",
+        "Ramón Alain Miranda-Quintana",
+        "Alberto Perez"
+      ],
+      "doi": "10.1021/acs.jcim.6c03275",
+      "first_seen": "2026-12-10",
+      "published": "2026-12-09",
+      "reasons": [
+        "structure prediction",
+        "AlphaFold",
+        "active learning",
+        "protein",
+        "peptide",
+        "binding"
+      ],
+      "source": "Journal of Chemical Information and Modeling",
+      "source_id": "10.1021/acs.jcim.6c03275",
+      "title": "Sequence-Clustered Active Learning Accelerates AlphaFold-Based Mapping of Peptide-Binding Epitopes",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03275/5483925/Sequence-Clustered-Active-Learning-Accelerates"
+    },
     "doi:10.1021/acs.jcim.6c03837": {
       "abstract": "Proteins are highly diverse functional polymers where the specific sequence of amino acids, selected from a standard genetically encoded alphabet of 20 (C20), determines the structure and ultimately the function of the resulting folded protein. This standard alphabet has been identified to be nonrandomly distributed in physicochemical properties crucial to both structure formation and function, often referred to as coverage theory. While machine learning models have drastically improved protein structure prediction, success of protein design models lags structure prediction, particularly for custom secondary structure motifs and amino acid alphabets. Here, we therefore bridge contemporary biological theory with recent advancements in artificial intelligence (AI) to develop and evaluate a generative AI protein design model, trained on hundreds of thousands of proteins within the RCSB PDB, for custom secondary structure motifs using reduced amino acid alphabets (RAAs). Results indicate an overall success in designing novel proteins with desired secondary structure motifs for a broad range of amino acid alphabets and complexity of designs. Interestingly, for a substantial fraction of designs, ESMFold predicts a fold close to that of the target structure despite training only on physicochemical sequence space and secondary structure information. The development of this model advances research across multiple disciplines, from general scientific AI architecture development to protein design for biotechnology, astrobiology, and early-Earth evolutionary biology.",
       "authors": [
@@ -6182,6 +6210,41 @@
         "Experimental validation"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43043306/"
+    },
+    "doi:10.1039/d6lc00677a": {
+      "abstract": "Enzyme engineering plays a vital role in tailoring biocatalyst performance to meet the needs of target applications. However, the number of sequence trajectories possible from a single wildtype enzyme sequence is too vast to traverse experimentally. Here we present a novel approach that first expands the experimentally accessible sequence space using ultrahigh throughput screening (uHTS), and then uses these data to train a generative model, so enzyme design is not limited to variants that have been screened. We targeted the product profile of an unspecific peroxygenase from Aspergillus brasiliensis (AbrUPO), which converts styrene both to the desired styrene oxide and the undesired phenylacetaldehyde. We created a library with more than 5 million different variants expressed in Komagataella phaffii (Pichia pastoris). Microfluidic droplet sorting was then used to generate a dataset of >30 000 unique sequences paired with function data. This dataset was then used to train a task-specific generative model using the variational search distributions (VSD) framework. We compared the variants selected by rank aggregation from the screening data (R series) with novel sequences generated by the refined generative model (G series). Wildtype AbrUPO produces styrene oxide and phenylacetaldehyde in nearly equal amounts. Three of the five highest scoring G series variants had a more favorable product ratio, compared with one of the five highest scoring R series variants. The variant most enriched in desired product, G929, produced 2.4-fold more styrene oxide than phenylacetaldehyde, while G3 and G167 improved this ratio 2.3-fold and produced nearly 2-fold more styrene oxide than wildtype AbrUPO. Further analysis confirmed that our task-specific generative model outperforms existing models pre-trained on large publicly available datasets. This unique combination of uHTS and generative machine learning provides an intelligent exploration mechanism to design improved biocatalysts that would escape screening alone.",
+      "authors": [
+        "Nair PM",
+        "Steinberg DM",
+        "Resende T",
+        "Suarez AF",
+        "Power H",
+        "Ong CS",
+        "Sairam V",
+        "Cheng SH",
+        "Fragata L",
+        "Serafini A",
+        "Oh V",
+        "Tan SH"
+      ],
+      "doi": "10.1039/d6lc00677a",
+      "first_seen": "2026-12-10",
+      "published": "2026 Dec 09",
+      "reasons": [
+        "enzyme design",
+        "generative model",
+        "enzyme",
+        "sequence"
+      ],
+      "source": "PubMed",
+      "source_id": "43158476",
+      "title": "Generative machine learning harnesses droplet microfluidics to design improved enzymes beyond the screen.",
+      "topics": [
+        "Structure generation",
+        "Sequence design",
+        "Enzymes and function"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158476/"
     },
     "doi:10.1039/d6sc02631a": {
       "abstract": "Cyclic peptides are promising scaffolds for targeting protein surfaces due to their unique structural and functional advantages. However, the limited availability of cyclic peptide-protein complex structures severely restricts the design of target-specific cyclic peptides. Here, we introduce HFGuidedDesign, a de novo cyclic peptide design framework that integrates a discrete diffusion model with external structure guidance. By incorporating the high-accuracy complex structure predictor HighFold, the framework performs real-time structural evaluation during reverse diffusion sampling and dynamically steers sequence generation toward cyclic peptides with favorable structural plausibility and binding potential. The discrete diffusion model is trained using a two-stage strategy, including pre-training on peptide monomers and fine-tuning on peptide-protein complex structures. In design tasks targeting two distinct proteins, we evaluate two classical cyclization strategies-head-to-tail and disulfide bond cyclization. The resulting cyclic peptides achieved sequence design success rates of 75% and 66.7% for the two targets, demonstrating the effectiveness and generalizability of the framework. This study establishes an innovative and scalable computational framework for sequence-based cyclic peptide design, facilitating the development of peptide-based ligands for protein targeting.",
@@ -12809,6 +12872,30 @@
       ],
       "url": "https://doi.org/10.64898/2026.12.05.771604"
     },
+    "doi:10.64898/2026.12.06.769917": {
+      "abstract": "Small proteins encoded by bacteria and phages remain largely unexplored because their short, divergent sequences evade conventional annotation, and existing classifiers require flanking nucleotide context. We developed the MiniProt Suite, protein-embedding classifiers using amino acid sequence alone, comprising MetaMiniProt and PhageMiniProt, the first small-protein classifier trained specifically on phage sequences. MetaMiniProt classifies 17.4 million Global Microbial SmORF Catalog clusters, while PhageMiniProt uncovers 2.62 million viral candidates in IMG/VR 4.0, with 28.5% predicted secreted or membrane-associated. PhageMiniProt reveals 34,811 candidate antimicrobial peptides, including 10,858 lacking identical matches in published AMP catalogs, and 818 entericidin-family proteins, the first entericidins reported in any virus; expression in Escherichia coli confirms strong toxicity for a novel antimicrobial and three of four entericidins. In the early-life gut virome, it maps 21,325 clusters with age-associated richness and phage antimicrobial matches across 1,013 infant samples. Our open models, catalogs, and web interface accelerate bioactive small-protein discovery.",
+      "authors": [
+        "Fremin, B. J.",
+        "Wu, R. S.",
+        "Guerra, N. I.",
+        "Ronda, C."
+      ],
+      "doi": "10.64898/2026.12.06.769917",
+      "first_seen": "2026-12-10",
+      "published": "2026-12-09",
+      "reasons": [
+        "protein language model",
+        "protein",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.06.769917",
+      "title": "Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.06.769917"
+    },
     "doi:10.64898/2026.12.06.771805": {
       "abstract": "Pretrained protein language models (PLMs) capture sequence-derived regularities but do not directly encode heterogeneous biological relationships. Here we introduce Graph-Residual, a controlled relational adaptation framework that adds graph-derived context to pretrained protein representations through a bounded residual while retaining the sequence representation as the base. We evaluated ESM-2 and AMPLIFY-120M across variant-effect, protein-function and relational benchmarks with matched splits and candidate pools. In the ESM-2 experiments, Graph-Residual improved disease-associated variant-effect classification, mutation-centred retrieval, disease-similarity retrieval and held-out protein-protein interaction retrieval. On AMPLIFY-120M, the clearest gains appeared in strict pairwise interaction discrimination, competitive partner ranking and top-ranked network recovery. The adapted representation remained closely aligned with the sequence space while selectively remodelling local relational structure, with a median per-protein cosine similarity of 0.8534 and the highest point estimates in the strict R1, R2 and H3 relational settings. Direct KG controls, Reactome pathway hierarchy retrieval and disease-conditioned PPI prioritization extended the evaluation to complementary relational settings. A broader downstream evidence layer further connected the same residual interface to seven-candidate PPI retrieval, a matched ClinVar extension, Reactome pathway membership and Open Targets protein-disease association prediction, with task-specific improvements over the strongest available non-Graph-Residual comparator in each setting. Together, the results show how an embedding-level residual can match heterogeneous biological context to relational prediction tasks.",
       "authors": [
@@ -12838,6 +12925,34 @@
         "Enzymes and function"
       ],
       "url": "https://doi.org/10.64898/2026.12.06.771805"
+    },
+    "doi:10.64898/2026.12.07.771887": {
+      "abstract": "Cyclization expands the therapeutic potential of peptides by reshaping their conformational landscapes through diverse covalent constraints. Although diffusion-based structural prediction methods such as AlphaFold 3 (AF3) enable unified all-atom complex modeling, how best to represent cyclic peptides for accurate prediction of their conformation and target recognition remains unclear. Here, we systematically compare five training-free AF3 modeling strategies on cp40, a post-cutoff dataset of 40 protein-cyclic peptide complex structures spanning diverse cyclization chemistries. Modeling cyclic peptides as SMILES-defined ligands recovered the intended cyclization bonds but yielded generally poorer peptide conformations and binding poses than approaches retaining amino-acid information. Analyses of internal geometry and backbone conformational preferences highlight the importance of residue-level structural priors for peptide conformational sampling. We introduce two modeling strategies that combine cyclization chemistry with residue-level information through input design, improving prediction performance over baseline approaches. Together, these results establish that closure topology and conformational organization impose complementary requirements for accurate structure prediction and provide practical strategies and benchmarks to advance cyclic peptide modeling and design.",
+      "authors": [
+        "Niu, K.",
+        "Zhan, R.",
+        "Xu, Y.",
+        "Huang, J."
+      ],
+      "doi": "10.64898/2026.12.07.771887",
+      "first_seen": "2026-12-10",
+      "published": "2026-12-09",
+      "reasons": [
+        "structure prediction",
+        "AlphaFold",
+        "protein",
+        "peptide",
+        "binding",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.07.771887",
+      "title": "Closing the Loop: Enabling Cyclization in AlphaFold 3 for Protein-Cyclic Peptide Complex Modeling",
+      "topics": [
+        "Structure generation",
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.07.771887"
     }
   }
 }
