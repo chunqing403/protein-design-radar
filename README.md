@@ -7,34 +7,37 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-10** (`2026-12-10T14:38:52Z`)
+Updated: **2026-12-11** (`2026-12-11T15:22:29Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins](https://doi.org/10.64898/2026.12.06.769917)<br><sub>Fremin, B. J., Wu, R. S., Guerra, N. I. et al.</sub> | bioRxiv<br>2026-12-09 | Protein language models |
-| 2 | [Closing the Loop: Enabling Cyclization in AlphaFold 3 for Protein-Cyclic Peptide Complex Modeling](https://doi.org/10.64898/2026.12.07.771887)<br><sub>Niu, K., Zhan, R., Xu, Y. et al.</sub> | bioRxiv<br>2026-12-09 | Structure generation, Binders and therapeutics |
-| 3 | [Sequence-Clustered Active Learning Accelerates AlphaFold-Based Mapping of Peptide-Binding Epitopes](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03275/5483925/Sequence-Clustered-Active-Learning-Accelerates)<br><sub>Jokent Gaza, Jherome Brylle Woody Santos, Bhumika Singh et al.</sub> | Journal of Chemical Information and Modeling<br>2026-12-09 | Binders and therapeutics |
-| 4 | [Generative machine learning harnesses droplet microfluidics to design improved enzymes beyond the screen.](https://pubmed.ncbi.nlm.nih.gov/43158476/)<br><sub>Nair PM, Steinberg DM, Resende T et al.</sub> | PubMed<br>2026 Dec 09 | Structure generation, Sequence design, Enzymes and function |
+| 1 | [Mechanistic Interpretability of Antibody Language Models Using SAEs](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag923/9221689)<br><sub>Rebonto Haque, Oliver M Turnbull, Anisha Parsan et al.</sub> | Bioinformatics<br>2026-12-11 | Protein language models, Binders and therapeutics |
+| 2 | [RPcontact: improving RNA-protein contact prediction using language models](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag935/9217412)<br><sub>Jiuhong Jiang, Xing Zhang, Jian Zhan et al.</sub> | Bioinformatics<br>2026-12-11 | Protein language models |
+| 3 | [Physics-Informed Pre-Trained Graph Learning for Quantum-Mechanical Interaction-Energy Prioritization in Ligand Screening](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04163/5492480/Physics-Informed-Pre-Trained-Graph-Learning-for)<br><sub>Xuhao Wan, Xuefeng Yuan, Wei Yu et al.</sub> | Journal of Chemical Information and Modeling<br>2026-12-11 | Experimental validation |
+| 4 | [PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction](https://www.nature.com/articles/s41467-026-80211-6)<br><sub>Kexin Zhang, Yuanyuan Ma, Jiale Yu et al.</sub> | Nat Commun<br>2026-12-10 | Structure generation, Binders and therapeutics, Experimental validation |
+| 5 | [CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework.](https://pubmed.ncbi.nlm.nih.gov/43168463/)<br><sub>Xie X, Li CZ, Lee JS et al.</sub> | PubMed<br>2026 Dec 11 | Structure generation, Sequence design, Protein language models, Binders and therapeutics |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 110 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 112 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 49 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 128 |
-| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 85 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 131 |
+| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 84 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 22 |
-| [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 7 |
+| [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 8 |
 | [General / 综合](#paper-category-general) | 51 |
 
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (110)
+#### Structure Generation / 结构生成 (112)
 
+- [PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction](https://www.nature.com/articles/s41467-026-80211-6) (Nat Commun, 2026-12-10; first seen 2026-12-11; Structure generation, Binders and therapeutics, Experimental validation)
+- [CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework.](https://pubmed.ncbi.nlm.nih.gov/43168463/) (PubMed, 2026 Dec 11; first seen 2026-12-11; Structure generation, Sequence design, Protein language models, Binders and therapeutics)
 - [Closing the Loop: Enabling Cyclization in AlphaFold 3 for Protein-Cyclic Peptide Complex Modeling](https://doi.org/10.64898/2026.12.07.771887) (bioRxiv, 2026-12-09; first seen 2026-12-10; Structure generation, Binders and therapeutics)
 - [Generative machine learning harnesses droplet microfluidics to design improved enzymes beyond the screen.](https://pubmed.ncbi.nlm.nih.gov/43158476/) (PubMed, 2026 Dec 09; first seen 2026-12-10; Structure generation, Sequence design, Enzymes and function)
 - [LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid-protein complexes](https://doi.org/10.64898/2026.12.05.771604) (bioRxiv, 2026-12-09; first seen 2026-12-09; Structure generation, Experimental validation)
@@ -200,10 +203,13 @@ Updated: **2026-12-10** (`2026-12-10T14:38:52Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (128)
+#### Protein Language Models / 蛋白质语言模型 (131)
 
+- [Mechanistic Interpretability of Antibody Language Models Using SAEs](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag923/9221689) (Bioinformatics, 2026-12-11; first seen 2026-12-11; Protein language models, Binders and therapeutics)
+- [RPcontact: improving RNA-protein contact prediction using language models](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag935/9217412) (Bioinformatics, 2026-12-11; first seen 2026-12-11; Protein language models)
 - [Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins](https://doi.org/10.64898/2026.12.06.769917) (bioRxiv, 2026-12-09; first seen 2026-12-10; Protein language models)
 - [Homology-aware benchmarking of protein language models for plant lectin classification reveals a receptor-kinase clade-absence effect](https://doi.org/10.64898/2026.12.05.771571) (bioRxiv, 2026-12-09; first seen 2026-12-09; Protein language models, Binders and therapeutics)
+- [AI-driven prioritization of a non-canonical PMS2 epitope and in silico design of a stabilizing peptide binder for dMMR immunotherapy: An HLA-A*02:01 computational proof-of-concept.](https://pubmed.ncbi.nlm.nih.gov/43166016/) (PubMed, 2026 Dec 09; first seen 2026-12-09; Protein language models, Binders and therapeutics, Experimental validation)
 - [Stable-ESMC: A Lightweight Transformer Framework with Protein Language Model for Anticancer Peptide Prediction](https://linkinghub.elsevier.com/retrieve/pii/S1093326326004109) (Journal of Molecular Graphics and Modelling, 2026-12; first seen 2026-12-08; Protein language models, Binders and therapeutics)
 - [End-to-End Prediction of Subcutaneous Peptide Absorption Rates from Amino Acid Sequences Using Physics-Informed Machine Learning.](https://pubmed.ncbi.nlm.nih.gov/43124229/) (PubMed, 2026 Dec 07; first seen 2026-12-08; Protein language models, Binders and therapeutics)
 - [Unsupervised mapping of anti-arboviral peptide sequence space using protein language models](https://linkinghub.elsevier.com/retrieve/pii/S1687157X26002209) (Journal of Genetic Engineering and Biotechnology, 2027-03; first seen 2026-12-06; Protein language models, Binders and therapeutics)
@@ -332,10 +338,9 @@ Updated: **2026-12-10** (`2026-12-10T14:38:52Z`)
 - [Evaluating Protein Language Model Embeddings for Viral Clade Assignment.](https://pubmed.ncbi.nlm.nih.gov/42011844/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Protein language models)
 
 <a id="paper-category-binders-and-therapeutics"></a>
-#### Binders & Therapeutics / 结合蛋白与治疗 (85)
+#### Binders & Therapeutics / 结合蛋白与治疗 (84)
 
 - [Sequence-Clustered Active Learning Accelerates AlphaFold-Based Mapping of Peptide-Binding Epitopes](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03275/5483925/Sequence-Clustered-Active-Learning-Accelerates) (Journal of Chemical Information and Modeling, 2026-12-09; first seen 2026-12-10; Binders and therapeutics)
-- [AI-driven prioritization of a non-canonical PMS2 epitope and in silico design of a stabilizing peptide binder for dMMR immunotherapy: An HLA-A*02:01 computational proof-of-concept](https://linkinghub.elsevier.com/retrieve/pii/S0006291X26017183) (Biochemical and Biophysical Research Communications, 2027-01; first seen 2026-12-09; Binders and therapeutics)
 - [RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag922/9201794) (Bioinformatics, 2026-12-08; first seen 2026-12-09; Binders and therapeutics, Enzymes and function, Experimental validation)
 - [De novo design of protein binders against scorpion toxins with Claude](https://doi.org/10.64898/2026.11.29.770019) (bioRxiv, 2026-12-08; first seen 2026-12-09; Binders and therapeutics, Experimental validation)
 - [Zero-shot de novo design of covalent protein binders](https://doi.org/10.64898/2026.12.03.771211) (bioRxiv, 2026-12-08; first seen 2026-12-09; Binders and therapeutics)
@@ -447,8 +452,9 @@ Updated: **2026-12-10** (`2026-12-10T14:38:52Z`)
 - [EvoSeq-ML: Advancing Data-Centric Machine Learning with Evolutionary-Informed Protein Sequence Representation and Generation](https://doi.org/10.1101/2024.10.02.616302) (biorxiv, 2026-06-27; first seen 2026-06-30; Enzymes and function)
 
 <a id="paper-category-experimental-validation"></a>
-#### Experimental Validation / 实验验证 (7)
+#### Experimental Validation / 实验验证 (8)
 
+- [Physics-Informed Pre-Trained Graph Learning for Quantum-Mechanical Interaction-Energy Prioritization in Ligand Screening](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04163/5492480/Physics-Informed-Pre-Trained-Graph-Learning-for) (Journal of Chemical Information and Modeling, 2026-12-11; first seen 2026-12-11; Experimental validation)
 - [Agreement between structure prediction tools does not indicate biological plausibility in cancer fusion proteins](https://doi.org/10.64898/2026.11.20.768091) (bioRxiv, 2026-11-23; first seen 2026-11-24; Experimental validation)
 - [DAQplugin: Interactive deep learning-based validation of Cryo-EM protein models in ChimeraX](https://linkinghub.elsevier.com/retrieve/pii/S0969212626003308) (Structure, 2026-11; first seen 2026-11-19; Experimental validation)
 - [Proteome-Wide Identification and Membrane Positioning of Single-Pass Membrane Proteins Using AlphaFold Models](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03090/5468171/Proteome-Wide-Identification-and-Membrane) (Journal of Chemical Information and Modeling, 2026-11-10; first seen 2026-11-11; Experimental validation)
@@ -514,7 +520,7 @@ Updated: **2026-12-10** (`2026-12-10T14:38:52Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-10](outputs/daily/2026-12-10.md)
+- [Daily report for 2026-12-11](outputs/daily/2026-12-11.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

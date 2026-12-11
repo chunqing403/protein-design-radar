@@ -1,5 +1,14 @@
 {
   "items": {
+    "010ce4ae14e6f44c3b83c55428a60bb7f119ef54": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-11",
+      "source": "App Developer Magazine",
+      "summary": "AlphaFold Kinome Maps Cell Signaling App Developer Magazine",
+      "title": "AlphaFold Kinome Maps Cell Signaling",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KM3JoeUc2UW5QbzlFSXJnR2pFVGMwd0VHX1I1RmtNLUxQZHh0UGxzQ3JIU2p5dkVyYnNCYlVXcHhjNnZkb0RWTUJxR0JkM0YyNWx3dUNSMkprVW5RZEd0bjBaNTRodk1EYnQxM25uQm1Id0R6M3JvNUd3?oc=5"
+    },
     "01a4f6fb9b1d5eb1cc68418dc586e68c787a9426": {
       "category": "产业动态",
       "first_seen": "2026-09-29",
@@ -8,6 +17,15 @@
       "summary": "Anthropic & ByteDance Enter AI Drug Discovery: The \"Next Coding\" Faces Critical Data Bottlenecks eu.36kr.com",
       "title": "Anthropic & ByteDance Enter AI Drug Discovery: The \"Next Coding\" Faces Critical Data Bottlenecks",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pcmFLcU15OThWNElONmxmM0JWdE5odFd1VTJyLWJnZ3c3dDZldVlJc245UEs2a1YtdldRWVdmckxySVhSZEpiMFJ3MHRzNm1iV19j?oc=5"
+    },
+    "01be886136fe85fa8a99a457c53e31ca239a912a": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-11",
+      "source": "디지털투데이",
+      "summary": "Google DeepMind unveils AlphaFold Kinome AI model to predict cell signalling 디지털투데이",
+      "title": "Google DeepMind unveils AlphaFold Kinome AI model to predict cell signalling",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSG4wMmJTN0tpVjhuSXl4UTBsam5uOUlmMmRCUlhpa1BCRldiR0k2RmY0Mm9DQlA5Y0dnQl92bVNHRGlIc0QtQmJwNG52aldjajF6U2FoY0dVd1cxaGM2VGptbHRVU01iUDhIOXdpcW9UUlpZb1FXM1R0S2xKWmN4VHY4dXJQYWlYNVFLeUt4UXZ4QXJJYzljV0N1cjVXbkhwWlRUaUI1dUN5MHRLWkt2bmVYa1o1LVlQOEM4ZklkOA?oc=5"
     },
     "023549bbc49d12cd7a0f3597a4e22b6d949d6eb1": {
       "category": "产业动态",
@@ -107,6 +125,15 @@
       "summary": "Custom proteins made with AI bind disordered proteins and peptides with atomic precision. The post Hitting ‘undruggable’ disease targets first appeared on Institute for Protein Design .",
       "title": "Hitting ‘undruggable’ disease targets",
       "url": "https://www.ipd.uw.edu/2025/07/hitting-undruggable-disease-targets/"
+    },
+    "075b138312ef67aa8683b70b72eb47b4c3703e73": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-11",
+      "source": "Dataconomy",
+      "summary": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling Dataconomy",
+      "title": "Google DeepMind Releases AlphaFold Kinome To Map Cell Signaling",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUVtYmV5MkJYZDI5VmtTbnZkbDNlSlJCQmZHaXRERFlENHI5ZXZUb0NBdTV4Vll6dHVnN0MyajVhLVgxbm9zdy1TT0Rrc3JxQmdSNEhBblVaQmFsV203aGFwLTBhNEdZWUNoZng4UlhvWWlfYmo3UGVfVmNoRUoyanhXNmdDNE5DalQ2dVAzYVQ4QQ?oc=5"
     },
     "07c6075bcd980764b4f05f673110bd5042f1d085": {
       "category": "产业动态",
@@ -459,6 +486,15 @@
       "title": "Google unveils CellGemma AI drug discovery model, aims to map how cancer cells evade treatment",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSjd0QkthMThyVnl1RWo4a0QwdXQyZENQTW50R1A1UmlBNnQ1dzFvSHcxZDVaRnMtXzIyLXVJSXJTRkcwNUJ5ZUpZMGJGZktFNXhheVVWLUhGNkYtRE1tQlBoOUZKQnZhM2FacHZtTjhIbU5rUUE1bUo1Zk5Valc2UmFNeEluVzNlMThiQkUteWJubHROWmdWT2xfSEg4ejlSdGtqTU9aajQ5MHFNcXBnYk9hdmQ2d1hFSWFkM05ERTl2bU93NElMZ1lCVmV4TDNTb0gw?oc=5"
     },
+    "1ec5737927cbf55b43b789d6110e514cf432c283": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-10",
+      "source": "MLQ.ai",
+      "summary": "DeepMind's AlphaFold Kinome maps cellular kinase signaling networks MLQ.ai",
+      "title": "DeepMind's AlphaFold Kinome maps cellular kinase signaling networks",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGdUVHdoRDJVVG83Yk1tc3VBMHh0OTF0TW9nVFdIVk0zLTMtUFI2VjQyTzhxdW9xUngzbXFDRkRPSk5QbWFKck1KQlpHV01VZlBIaktUY1FkU2xUclZtVEMtN3psdzRqQnZCVGFMOUNKMTdFank3NXlPQnBYUmdLcDJkTFJrTnJab25WT0tZSFVxcTVxV1hBVFlaTFlKbndEM0ZlTmtnY1hLdw?oc=5"
+    },
     "1f6521088546f29ff551145811a8ac038c0d078c": {
       "category": "产业动态",
       "first_seen": "2026-09-29",
@@ -467,6 +503,15 @@
       "summary": "Test of AlphaFold 3 exposes limitations in amyloid structure prediction models Labmate Online",
       "title": "Test of AlphaFold 3 exposes limitations in amyloid structure prediction models",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYWtiZWtWamxrdktxSGZUanBaZjJRc0hCVGJlZjBkR3BLOEtPNW56U1VITGpZT0F0a3BmekZLeFVkWDN6Ykk0SmY3UTNHc1ZIb0YzUzlPV2hZTmVzSHFUdkhFVEV4czBJYmdIakRPMHVSOXVPQTZUc285M19OejRjVEF3QjgybGs3TzBjNXp3cXZFRHkyVW5zcmM3UGZwOTdJM19ROHlrQTZhR1dlSWhyLWM2WTEzS1hJUTVGZjF4MmlJZWZoeWJBMXlZX2VGblBzcGVFR3pRdjRpak9fM1JIVmRkQUhFaHZ3RGtR?oc=5"
+    },
+    "2217511f39bf5a5e9cacc5751ccb81cddb118fc3": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-11",
+      "source": "BigGo Finance",
+      "summary": "Google DeepMind Unveils AlphaFold Kinome, Cracking Cell Signaling Networks and Releasing 150 Million Predictions for Free BigGo Finance",
+      "title": "Google DeepMind Unveils AlphaFold Kinome, Cracking Cell Signaling Networks and Releasing 150 Million Predictions for Free",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52am9OOU9lV01Gend4MGpJOG13cFdIbWF5VGpuSFZXLXEyTVMxMzlnYzkwMUtIU21KSlJHZzVXNmZpNWFtOGdxZDRCd0t3X3FNTzhjVk52TENabk13N0MwM0Q3cEs3dlVaQXpBSEt4ZXlDdnZYdUE?oc=5"
     },
     "222b4b8991729710481815ea742471851c1cbec5": {
       "category": "产业动态",
@@ -531,6 +576,15 @@
       "title": "alphafold3 · AlphaFold v3.0.0",
       "url": "https://github.com/google-deepmind/alphafold3/releases/tag/v3.0.0"
     },
+    "267d32c8103225899619f1eb2c34d1d2e707f3c7": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-11",
+      "source": "Tech Times",
+      "summary": "AlphaFold Kinome Debuts: Median Kinase Shortlist Falls From 33 to 12, Weights Unreleased Tech Times",
+      "title": "AlphaFold Kinome Debuts: Median Kinase Shortlist Falls From 33 to 12, Weights Unreleased",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOU0td0ktbnM2LUZlSjkxOE40TkVFNWZFVGYzUEpZQlE1bVZSSUtSemYzYzRvalFDRDh4UW8xdnhoUVEtVlk2VXdTbGY1RWZMdFBWRnZEc0RpbmNrNjEyRFBwNnF2OHdrUHh2aWtiYnp0YWxrY00teWx3WUlhQzdUZFBfNlk2OHc3WUNkaXpnai1zLWtxcEVYbHRJWHplVTdYLWxibzY2dkxwQkFRbkY2THFrLVRVa2RSMERDT3NxNG1iRlNpRk1CRE5hSHM3UQ?oc=5"
+    },
     "2684e6b478229e2de4dca5df36504f5c4f2e95ef": {
       "category": "产业动态",
       "first_seen": "2026-11-26",
@@ -552,7 +606,7 @@
     "27886b2160ba26abaed5f585d55191bbd91abf89": {
       "category": "产业动态",
       "first_seen": "2026-11-30",
-      "published": "2026-11-30",
+      "published": "2026-11-29",
       "source": "The Scientist",
       "summary": "Competitions Give AI Drug Discovery a Reality Check The Scientist",
       "title": "Competitions Give AI Drug Discovery a Reality Check",
@@ -606,11 +660,20 @@
     "2f48df07b519ecf6faccddac8a6b23c201e3f7bf": {
       "category": "产业动态",
       "first_seen": "2026-11-26",
-      "published": "2026-11-24",
+      "published": "2026-11-23",
       "source": "R&D World",
       "summary": "Twist Bioscience CEO sees potential for another year of triple-digit AI drug discovery order growth R&D World",
       "title": "Twist Bioscience CEO sees potential for another year of triple-digit AI drug discovery order growth",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMVYtYlJqbnl3OU9EUV9jYllUSEVFc19FUHVkTXR1WHhGT19kbGVJQVY2RFE5aTNyREVndWRNbzZJcnpiYnlvUzljRnZSTi01VEEyWUx1aVFzM1cyejNKWWdqcHNaVEZZelgtYmxndU5ESWUyYlVYTEFrVHpyTlVPZVZnTWZ5eXlJenJMSW5mRG5xV2NLWHRYSlZmWUJQcmRVUHFodlBsVlYyOHRpV05fcTB2M0pKT2dDRkRHekhUNTFBQTk5bHNuLUdn?oc=5"
+    },
+    "2febf580702ec37e7ceaba2b5964cf3ae01afc41": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-09",
+      "source": "Gadget Flow",
+      "summary": "VERTU AlphaFold Luxury AI Foldable Phone Gadget Flow",
+      "title": "VERTU AlphaFold Luxury AI Foldable Phone",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaFB3LXFHcjZwVm5Edkh3YlB1UXJYWG53NFZTaWpEeXVMRVZMMVVlWWhiMmRNVDF1WEhhX21fNUZFSE1WVHZEbDluRms2c3phdlZGV195T2ZTdU44M0t6c3lvWHZRSjlHTENaVlBPa0pnVXZlMkV0Qlc0aURmdXhxbA?oc=5"
     },
     "3040ba56c0827ce0ddc76ac85a96525d2a2a49cf": {
       "category": "产业动态",
@@ -1052,6 +1115,15 @@
       "summary": "Global AI protein design challenge seeks participants worldwide China Daily",
       "title": "Global AI protein design challenge seeks participants worldwide",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tM1VVVzZNWW52ZDlnNU5aYjRMNlhkanZwd2x5SlVKUXFTMVNfMGdxUnNzYVlRV2xQXzdzTjU5US03LWN6aDBqS0dWOS0zQU5VdHVSNl81Rzc5dmFTVC1EQWduVHZ5MlB3Qm8wblBQMzZjRjlzT3JUWk5hV1dQZw?oc=5"
+    },
+    "50b818e5158a3106180f5fcc7ba933761091b872": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-01",
+      "source": "Wisevoter",
+      "summary": "Monod Bio Licenses AI Protein Tech to SignalChem Wisevoter",
+      "title": "Monod Bio Licenses AI Protein Tech to SignalChem",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRVBvLUFaVU1ydGxkTi1GX09HekVzR3NqUmZhSFN0S21KdDE1cWtfTzlybXB3TEtNX0V2V09ocExNN2U2SDI3eExrNVhkb1Jodm42TWZuUDQzRjltMmVXQTlTYXk1dEtRbTdKcHp1WXJjT0RNa0p6SE9BUWx4VWQ5VzlrSmUxckE3LVlzNw?oc=5"
     },
     "5213f7b6b1f15f7f58141e384781b4af5b5e8f38": {
       "category": "产业动态",
@@ -1539,6 +1611,15 @@
       "title": "Caravel Bio Wins $1.2M SBIR Grant From NSF for Protein Design Platform",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGR3JIMUk5NndPOUpTQkotWGUwZnFadHh6aVgyMXZPLVVYQnZQMnFVRzFRT3c0VDlkY2RXQjZGank1YzNwaTJaT1dOeTRqYThFTmw0bkY2bUxRLU9Xc1R3aE1qS0p5d05MajlldkZtQ2RvaHFkREdVQUJVTEtlUQ?oc=5"
     },
+    "8197b053af1a59d52a83401a1e290ad022df3e24": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-10",
+      "source": "Unite.AI",
+      "summary": "AlphaFold Kinome Predicts Kinase–Substrate Links in Six Species Unite.AI",
+      "title": "AlphaFold Kinome Predicts Kinase–Substrate Links in Six Species",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlFTbDdlMkFKTGI3ekR2dzlIU0hNRlM1aEp3TURKUjNRU1NPYnBNLWFzY0kyU0p2MkhsSXg2VXBrMWpTelBZVzRBVF9vd3hhQVExX0tGbGFiOVNsaVFqYUVqX2NfSnJfSy0yTTBMR1FTNF80cVkxVnFWY0xlTEFsUVRTa3d2NlRSVWQ4d0VR?oc=5"
+    },
     "82aa57fe5fc01441b6f1c335f0ee63df3cfdb141": {
       "category": "产业动态",
       "first_seen": "2026-11-26",
@@ -2007,6 +2088,15 @@
       "title": "AI agents target drug safety, protein discovery and secure health data analysis",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbWFRQ2VnM0RHMEJkWUpzd1A4MmoySktXODRrZml0QmlvckRaanFUdDJSRkxsZ2hMVlF0T0pRMHJvUTFQckptRW5GcHZVQm9mLTlTbUNJbHE4blFrRjF0bVRRVi1PcV90TWpLaHFvSEFOa0I3bmdabDFiTl90d29mbmItWlYzN2lpNC04?oc=5"
     },
+    "a3b08a42494de98c6837bdd8c1c04f3fee65ae8d": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-10",
+      "source": "Genetic Engineering and Biotechnology News",
+      "summary": "AI Drug Discovery Faces Its Reality Check Genetic Engineering and Biotechnology News",
+      "title": "AI Drug Discovery Faces Its Reality Check",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeWNSZ3dqWXVZWmtjMzRqYTBlOWNEcXpWV0tGaklVVXZOLTctR01lekVUNkluNEpEMFcwLWlybVZDbktEOTBoNm9oMU9oWm5IdEVuS3gyM3hIUUNZVERuRkRpX0Fsc1JaNHJyYjVmdXYzek51aVp5YzB2SHVpZUFIblg5eXlmZ3YyZkpNR3dGYjN0V0k4WXVyMzN5LS1wejAwcmc?oc=5"
+    },
     "a4018f8a046c42b0f46026da7d9f61c4a1d4cf95": {
       "category": "产业动态",
       "first_seen": "2026-11-12",
@@ -2205,6 +2295,15 @@
       "title": "Hopkins students rethink who gets to do protein engineering",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeEg2aFB4QklqbU9JSjFfc1BZMy1fZlhaTmlDYjNCTjRRVTlybGRmdlViZi12X1hZUEJnaFlzd0h3Mlg4QUl0aEl2dGZpalFIYXE4V3R0VlVUbjI2dTNIbVN5cGJCN2pwX19vd3JDN2lacVJMdDNlb3B0NHV6NjQ5OUlzTFJHM3RjNDY1Z2tkSkcwRElSbHVYUjROYjBRdlZZZ19Tbnh0b3k?oc=5"
     },
+    "b55ab4bc038a5368417c820167bc8c9754e187ea": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-10",
+      "source": "NeoTeo",
+      "summary": "AlphaFold Kinome’s kinase predictions: what tests show NeoTeo",
+      "title": "AlphaFold Kinome’s kinase predictions: what tests show",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHA3T3FUdFYxSVJkV3FyNUlka1ZJWngwSzctRXVES2FZRHpLMkp2bVJhaTJ2RmxNV1pEbnh0SG1pRkc1RE1UWUJLMTlsaXVVZDRfSDZTaXgwR3BkNDVvdFVoVlVFSGFLVFZvamllWjN2RGZ3SVBFeVlvWU4zTERVQW54eTI?oc=5"
+    },
     "b61534eee2c22715d7f7e7d23dc06d44e9ab24a3": {
       "category": "产业动态",
       "first_seen": "2026-11-20",
@@ -2304,6 +2403,15 @@
       "title": "Founded by MIT and Flagship Alum, AI Drug Discovery Company Reflector Bio Emerges from Stealth",
       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNam15akVDUFdpQUlEUlpoUDQ3VWkzSERDRUNacEFqV3BBMklmcUlvNXNySEtyQ0tmZGJvazZady1SeUNrQWlkSnZCMkU5Q0ZzaEM0UGU3NkZ5VzVHQjRZRzlJMWNPMzhzZGhqRWVWdFl2WTJDRzdZc0V6aTFteVB2MDFXZXRlbDdIUGlMUmI5Uzc0TGhEa1l2Z3J6S0xudV9mUHQ5SW9fMHAySHpZNGtPM2szU1pXZ2JfYzV1M0FwSVVqbFpJY1lCMXNhX1FSWWZoTUVqeG9CMlBLUU94aGp4NC1uNlRDTzlrOW40T3Ezd0lBMzVDODFPeHlnelBVbWZuRXFxMGVRM243d3I0X2FETVMyMGJOaGRMdnFIOGlVRFVBcDVWTC1obEtwa2k2UXA1RHJkUGsxcw?oc=5"
     },
+    "ba8aae22125e7074997f4e3471c1fa89794ec811": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-10",
+      "source": "Digg",
+      "summary": "DeepMind’s AlphaFold Kinome tackles the cell’s big ‘who tagged it?’ mystery Digg",
+      "title": "DeepMind’s AlphaFold Kinome tackles the cell’s big ‘who tagged it?’ mystery",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5SNWRoWTl1THoxZlJvZ1BNa0ZObFNfR3FwcGdoejd6N0xKUlpqd3RLRjdDSlBlQk1oQ2RheVFWeVRidw?oc=5"
+    },
     "bbde918339f15accfdb160ab84c17530d3d8d812": {
       "category": "产业动态",
       "first_seen": "2026-11-26",
@@ -2393,6 +2501,15 @@
       "summary": "AlphaFold 3 Advances Plant Protein Modeling but Faces Structural and Dynamic Limits Bioengineer.org",
       "title": "AlphaFold 3 Advances Plant Protein Modeling but Faces Structural and Dynamic Limits",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPckpWWnR5eEhwV2dKdTdNNF9kUUp2UGxtU1VWSjRLbjdyRFpUemdfenFvMHpXM0VKMl91cVNWb3E1OE0xOVU0U0pjQjR2cFJhanZDb25UTzMzZHJOUDhkeWZBVVN2eTNEc3lfbVJrRTNWSGwwTERzQ082VWtSbU5hR05jX3BqeTU3b3F1VzBaaGdFZWNqdUZJTmJRVkkzRjItNFdpZ1pBVElwcVhn?oc=5"
+    },
+    "c29739e89318ef5ffc84074b3e8c5598fb3a079a": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-10",
+      "source": "FourWeekMBA",
+      "summary": "AlphaFold Kinome Cuts a Kinase Shortlist From 33 to 12 FourWeekMBA",
+      "title": "AlphaFold Kinome Cuts a Kinase Shortlist From 33 to 12",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMnQxb3RIdmNoTlRXb2FLN3l4LTJmVWotaWVoazlQWXdEYlVZMWhDdVZRTDFfMmNJeWlfLVVKWDF5cTZvMU1tZUVqNEFpY1djOGZWUFZqSVA5TWE1Y1ozZC05R1k1Z01TNkpXdVJnT1NRZUlzb0dqZ09lanNWTF8xZ0tFaWdLUVk1Z1E?oc=5"
     },
     "c3322c59bce5b9181f2cbf1f1dbb96fe5033a029": {
       "category": "产业动态",
@@ -2835,6 +2952,15 @@
       "title": "NVIDIA Expands Healthcare AI With Protein Design & Cancer Treatment Partnerships",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNanF5X09HMG1RdmhOTV96NjR6NHppTXRrRUNZYkdjajl5UHJoTU1JSXFwcnBhdTd1czZQeFJfQkhNYklhS3FKdGlWTU9wbUdTMUJfTkNwUWNJZmpoWjA0V2FYMGptUkNJVmFyRGhwR2pZX201aUo0ZDZldmM4VUw1RTZid0ZPWWw5MFphQ3l4NHk2Y1pKMUlBOXpsbkh4Zjd5N0djMDNpNmtNTE03S0VUTDNUalhlRkE?oc=5"
     },
+    "e5ece761bb73e0a2becc18faa8aee26dc157ffb8": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-10",
+      "source": "Phys.org",
+      "summary": "AlphaFold Database to integrate kinase data Phys.org",
+      "title": "AlphaFold Database to integrate kinase data",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qdnFKVW9iVkp4XzF0bDRxMlQ2bi1DekowbW85VGtSQWI4a0c2d2hGNGhDenVaamhaWTdPUG9YNC1GeW1nbUxWS05SLV9oUUdYZHI5Smh0NnQzdW9meDAtajFraDVjQUFjdDZzbQ?oc=5"
+    },
     "e73abe0ce2e8e88316aea4bcaaa417243e7e9630": {
       "category": "模型与工具",
       "first_seen": "2026-11-19",
@@ -3006,6 +3132,15 @@
       "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zVTc0aDB5eTh4MzV2alp4bHJIQ1oyc1lGT0c0T3YzT0NSdVh2X1E2djh4c2hCbFJ4Yk5LTHVCUnVRcGt6SFEwS2pNTW9URkhCWnQtRzFLODJnSjRvZmlz?oc=5"
     },
+    "f62224b05a822738b1035c37b1dc96d64c126e66": {
+      "category": "产业动态",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-10",
+      "source": "CASRAI",
+      "summary": "ProteinMPNN: Inputs, Outputs and RFdiffusion Use CASRAI",
+      "title": "ProteinMPNN: Inputs, Outputs and RFdiffusion Use",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEeVBHV2tkUzJ2WEtYUXUwcXdnZEM0emxHYzBBODlFV3o5eU5DRjVJNFl6eE1PR01MaXhmT0lKLWdxVE5NSldROUtwdm85dw?oc=5"
+    },
     "f67bfd9e3c3bd005ac414334e427127f9a2b8cac": {
       "category": "模型与工具",
       "first_seen": "2026-10-30",
@@ -3142,5 +3277,5 @@
       "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.5.1"
     }
   },
-  "updated_at": "2026-12-10T14:38:53+00:00"
+  "updated_at": "2026-12-11T15:22:32+00:00"
 }

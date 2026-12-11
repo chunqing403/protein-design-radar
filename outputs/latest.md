@@ -1,51 +1,62 @@
-# Protein Design Paper Radar - 2026-12-10
+# Protein Design Paper Radar - 2026-12-11
 
-Generated on 2026-12-10T14:38:52Z.
+Generated on 2026-12-11T15:22:29Z.
 
-Found 4 recommended papers.
+Found 5 recommended papers.
 
 ## Highlights
 
-### 1. Sequence-Clustered Active Learning Accelerates AlphaFold-Based Mapping of Peptide-Binding Epitopes
+### 1. CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework.
 
-- **Status:** NEW | **Source:** Journal of Chemical Information and Modeling | **Date:** 2026-12-09
-- **Authors:** Jokent Gaza, Jherome Brylle Woody Santos, Bhumika Singh et al.
-- **Topics:** Binders and therapeutics
-- **Why it matched:** structure prediction, AlphaFold, active learning, protein, peptide, binding
-- **Link:** https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03275/5483925/Sequence-Clustered-Active-Learning-Accelerates
-- **DOI:** 10.1021/acs.jcim.6c03275
+- **Status:** NEW | **Source:** PubMed | **Date:** 2026 Dec 11
+- **Authors:** Xie X, Li CZ, Lee JS et al.
+- **Topics:** Structure generation, Sequence design, Protein language models, Binders and therapeutics
+- **Why it matched:** protein language model, deep learning, structure prediction, binder design, AlphaFold, ProteinMPNN
+- **Link:** https://pubmed.ncbi.nlm.nih.gov/43168463/
+- **DOI:** 10.1093/bioinformatics/btag910
 
-Abstract Identifying the short peptide segments responsible for protein–protein interactions remains challenging. Pull-down experiments can nominate hundreds of candidate protein partners, but they neither establish that an interaction is direct nor locate the binding epitope. Mapping these epitopes by exhaustively evaluating overlapping peptide fragments...
+Cyclic peptides are promising candidates as therapeutics. While the design and modeling of peptides in general have seen rapid advances since the advent of modern machine learning methods, existing deep learning models cannot effectively predict cyclic peptide structures containing non-canonical amino acids (ncAAs), which are often crucial for peptide...
 
-### 2. Closing the Loop: Enabling Cyclization in AlphaFold 3 for Protein-Cyclic Peptide Complex Modeling
+### 2. RPcontact: improving RNA-protein contact prediction using language models
 
-- **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-12-09
-- **Authors:** Niu, K., Zhan, R., Xu, Y. et al.
-- **Topics:** Structure generation, Binders and therapeutics
-- **Why it matched:** structure prediction, AlphaFold, protein, peptide, binding, structure
-- **Link:** https://doi.org/10.64898/2026.12.07.771887
-- **DOI:** 10.64898/2026.12.07.771887
-
-Cyclization expands the therapeutic potential of peptides by reshaping their conformational landscapes through diverse covalent constraints. Although diffusion-based structural prediction methods such as AlphaFold 3 (AF3) enable unified all-atom complex modeling, how best to represent cyclic peptides for accurate prediction of their conformation and target...
-
-### 3. Generative machine learning harnesses droplet microfluidics to design improved enzymes beyond the screen.
-
-- **Status:** NEW | **Source:** PubMed | **Date:** 2026 Dec 09
-- **Authors:** Nair PM, Steinberg DM, Resende T et al.
-- **Topics:** Structure generation, Sequence design, Enzymes and function
-- **Why it matched:** enzyme design, generative model, enzyme, sequence
-- **Link:** https://pubmed.ncbi.nlm.nih.gov/43158476/
-- **DOI:** 10.1039/d6lc00677a
-
-Enzyme engineering plays a vital role in tailoring biocatalyst performance to meet the needs of target applications. However, the number of sequence trajectories possible from a single wildtype enzyme sequence is too vast to traverse experimentally. Here we present a novel approach that first expands the experimentally accessible sequence space using...
-
-### 4. Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins
-
-- **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-12-09
-- **Authors:** Fremin, B. J., Wu, R. S., Guerra, N. I. et al.
+- **Status:** NEW | **Source:** Bioinformatics | **Date:** 2026-12-11
+- **Authors:** Jiuhong Jiang, Xing Zhang, Jian Zhan et al.
 - **Topics:** Protein language models
-- **Why it matched:** protein language model, protein, sequence
-- **Link:** https://doi.org/10.64898/2026.12.06.769917
-- **DOI:** 10.64898/2026.12.06.769917
+- **Why it matched:** protein language model, structure prediction, AlphaFold, ESM, protein, sequence
+- **Link:** https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag935/9217412
+- **DOI:** 10.1093/bioinformatics/btag935
 
-Small proteins encoded by bacteria and phages remain largely unexplored because their short, divergent sequences evade conventional annotation, and existing classifiers require flanking nucleotide context. We developed the MiniProt Suite, protein-embedding classifiers using amino acid sequence alone, comprising MetaMiniProt and PhageMiniProt, the first...
+Abstract Motivation Experimentally resolved RNA-protein complex structures remain scarce, limiting contact-level interpretation of RNA-protein recognition. Existing biomolecular language models have been incorporated into RNA-protein contact and complex modeling. These models often rely on predicted monomer structures or other structural inputs. Given...
+
+### 3. PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction
+
+- **Status:** NEW | **Source:** Nat Commun | **Date:** 2026-12-10
+- **Authors:** Kexin Zhang, Yuanyuan Ma, Jiale Yu et al.
+- **Topics:** Structure generation, Binders and therapeutics, Experimental validation
+- **Why it matched:** deep learning, diffusion model, kinase, protein, structure, kinase
+- **Link:** https://www.nature.com/articles/s41467-026-80211-6
+- **DOI:** 10.1038/s41467-026-80211-6
+
+Abstract Accurate prediction of protein-ligand complexes remains a central challenge in structural biology. Traditional methods are often computationally inefficient and prone to local minima, while deep learning approaches struggle to capture structural flexibility and physical plausibility. We present PhysDock, a physics-guided diffusion model that...
+
+### 4. Physics-Informed Pre-Trained Graph Learning for Quantum-Mechanical Interaction-Energy Prioritization in Ligand Screening
+
+- **Status:** NEW | **Source:** Journal of Chemical Information and Modeling | **Date:** 2026-12-11
+- **Authors:** Xuhao Wan, Xuefeng Yuan, Wei Yu et al.
+- **Topics:** Experimental validation
+- **Why it matched:** experimental validation, graph neural network, protein
+- **Link:** https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04163/5492480/Physics-Informed-Pre-Trained-Graph-Learning-for
+- **DOI:** 10.1021/acs.jcim.6c04163
+
+Abstract We introduce a scalable workflow that couples molecular dynamics (MD) ensembles with a physics-informed, pretrained graph neural network (GNN) to approximate quantum-mechanical (QM)-level electronic interaction energies (Eint) for ligand prioritization. MD frames of protein–ligand complexes are converted to complex graphs (covalent and interfacial...
+
+### 5. Mechanistic Interpretability of Antibody Language Models Using SAEs
+
+- **Status:** NEW | **Source:** Bioinformatics | **Date:** 2026-12-11
+- **Authors:** Rebonto Haque, Oliver M Turnbull, Anisha Parsan et al.
+- **Topics:** Protein language models, Binders and therapeutics
+- **Why it matched:** protein language model, protein, antibody
+- **Link:** https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag923/9221689
+- **DOI:** 10.1093/bioinformatics/btag923
+
+Abstract Motivation Sparse autoencoders (SAEs) are a mechanistic interpretability technique that has been used to provide insight into learned concepts within large protein language models. Here, we employ TopK and Ordered SAEs to investigate autoregressive antibody language models, and steer their generation. Results We show that TopK SAEs can reveal...

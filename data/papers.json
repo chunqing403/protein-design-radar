@@ -1323,28 +1323,34 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42721858/"
     },
     "doi:10.1016/j.bbrc.2026.154952": {
-      "abstract": "",
+      "abstract": "Genomic instability in DNA mismatch repair deficiency (dMMR) tumors generates a complex landscape of antigens, yet many potential targets remain hidden due to suboptimal MHC anchoring. Here, we present an integrated framework that combines the ESM-2 protein language model with physics-constrained filtering to prioritize candidate non-canonical epitopes from the PMS2 protein, focusing on the HLA-A*02:01 allele. By processing 11.32 million sequences, we prioritized a lead candidate, CHSNQEDTG, which lies in a region of the ESM-2 latent space close to known immunogenic peptides but lacks classical anchoring motifs and is predicted to be a non-binder by NetMHCpan 4.1 (%Rank = 95.0); it is therefore a computational hypothesis rather than a validated epitope. To explore whether such a weak signal could in principle be stabilized, a linear nonapeptide binder (CDTQNRKSG) was designed in silico as a conceptual TCR-mimetic stabilizer. A single 100 ns molecular dynamics (MD) simulation and single-trajectory MM/GBSA estimates suggested that the binder may reinforce the peptide-MHC interface, giving a ternary complex with an estimated binding free energy of -22.1 kcal/mol, which is 14.9 kcal/mol lower than the estimated peptide-MHC value (-7.2 kcal/mol); given the known error of MM/GBSA, these values are indicative only. The proposed \"molecular stapling\" concept may offer a route to stabilizing low-affinity cryptic signals, but it remains a computational hypothesis, restricted to a single HLA allele, that requires experimental validation (e.g., peptide-MHC stability assays, SPR and T-cell assays). Our pipeline is presented as a hypothesis-generating proof-of-concept workflow; its generality to other HLA alleles and its therapeutic relevance remain to be established.",
       "authors": [
-        "Jixian Zheng",
-        "Meng Sun",
-        "Hao Xiu",
-        "Yonghong Lan",
-        "Li Yin"
+        "Zheng J",
+        "Sun M",
+        "Xiu H",
+        "Lan Y",
+        "Yin L"
       ],
       "doi": "10.1016/j.bbrc.2026.154952",
       "first_seen": "2026-12-09",
-      "published": "2027-01",
+      "published": "2026 Dec 09",
       "reasons": [
+        "protein language model",
+        "experimental validation",
+        "ESM",
         "AI-driven",
-        "peptide"
+        "stability",
+        "protein"
       ],
-      "source": "Biochemical and Biophysical Research Communications",
-      "source_id": "10.1016/j.bbrc.2026.154952",
-      "title": "AI-driven prioritization of a non-canonical PMS2 epitope and in silico design of a stabilizing peptide binder for dMMR immunotherapy: An HLA-A*02:01 computational proof-of-concept",
+      "source": "PubMed",
+      "source_id": "43166016",
+      "title": "AI-driven prioritization of a non-canonical PMS2 epitope and in silico design of a stabilizing peptide binder for dMMR immunotherapy: An HLA-A*02:01 computational proof-of-concept.",
       "topics": [
-        "Binders and therapeutics"
+        "Protein language models",
+        "Binders and therapeutics",
+        "Experimental validation"
       ],
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0006291X26017183"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166016/"
     },
     "doi:10.1016/j.bej.2026.110442": {
       "abstract": "",
@@ -4448,6 +4454,32 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43070950/"
     },
+    "doi:10.1021/acs.jcim.6c04163": {
+      "abstract": "Abstract We introduce a scalable workflow that couples molecular dynamics (MD) ensembles with a physics-informed, pretrained graph neural network (GNN) to approximate quantum-mechanical (QM)-level electronic interaction energies (Eint) for ligand prioritization. MD frames of protein–ligand complexes are converted to complex graphs (covalent and interfacial contact edges with 3D geometry) and a frozen encoder with lightweight readout then predicts QM -level energies with a dropout-based uncertainty proxy, which then guides a minimal set of QM single points. The resulting ligand-level Eint descriptors show empirical rank-level associations with experimental potency within tested congeneric benchmark series. Across representative targets, the fine-tuned model reproduces QM references with low error while reducing quantum calculations by prioritizing informative microstates; single-molecule biophysical assays provide orthogonal evidence for selected ligand–receptor engagement and kinetic context. This MD-GNN-QM pipeline delivers interpretable, cost-efficient, interaction-energy-based ligand prioritization upstream of rigorous free-energy calculations and experimental validation, closing the gap between throughput and quantum fidelity.",
+      "authors": [
+        "Xuhao Wan",
+        "Xuefeng Yuan",
+        "Wei Yu",
+        "Guanwu Wu",
+        "Yuzheng Guo",
+        "Feng Liang"
+      ],
+      "doi": "10.1021/acs.jcim.6c04163",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-11",
+      "reasons": [
+        "experimental validation",
+        "graph neural network",
+        "protein"
+      ],
+      "source": "Journal of Chemical Information and Modeling",
+      "source_id": "10.1021/acs.jcim.6c04163",
+      "title": "Physics-Informed Pre-Trained Graph Learning for Quantum-Mechanical Interaction-Energy Prioritization in Ligand Screening",
+      "topics": [
+        "Experimental validation"
+      ],
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04163/5492480/Physics-Informed-Pre-Trained-Graph-Learning-for"
+    },
     "doi:10.1021/acs.jctc.6c00574": {
       "abstract": "Implicit solvent models (ISMs) promise to deliver the accuracy of explicit solvent simulations at a fraction of their computational cost. However, despite decades of development, their accuracy has remained insufficient for many critical applications, particularly for simulating protein folding and the behavior of intrinsically disordered proteins. Developing a transferable, data-driven ISM that overcomes the limitations of traditional analytical formulas remains a central challenge in computational chemistry. Here, we address this challenge by introducing a novel strategy that distills the evolutionary information learned by a protein language model, ESM3, into a computationally efficient graph neural network (GNN). We show that this GNN potential, trained on effective energies from ESM3, is robust enough to drive stable, long time-scale molecular dynamics simulations. When combined with a standard electrostatics term, our hybrid model accurately reproduces protein folding free energy landscapes and predicts the structural ensembles of intrinsically disordered proteins. This approach yields a single, unified model that can be transferred across both folded and disordered protein states, resolving a long-standing limitation of conventional ISMs. By successfully distilling evolutionary knowledge into a physical potential, our work delivers a foundational ISM poised to accelerate the development of predictive large-scale simulation tools.",
       "authors": [
@@ -5406,6 +5438,43 @@
         "General"
       ],
       "url": "https://www.nature.com/articles/s41467-026-79940-5"
+    },
+    "doi:10.1038/s41467-026-80211-6": {
+      "abstract": "Abstract Accurate prediction of protein-ligand complexes remains a central challenge in structural biology. Traditional methods are often computationally inefficient and prone to local minima, while deep learning approaches struggle to capture structural flexibility and physical plausibility. We present PhysDock, a physics-guided diffusion model that integrates (i) all-atom diffusion to model ligand flexibility and protein precision-flexibility (i.e., conformational adjustments); (ii) physical priors as diffusion conditioning, alongside two-phase physics guidance during the denoising diffusion to ensure physical plausibility. PhysDock achieves state-of-the-art performance on redocking benchmarks and outperforms leading models by 15% on more challenging cross-docking tasks. Demonstrating practical utility, PhysDock resolves cannabinoid receptor selectivity across diverse molecules, with accuracy matching experimental observations. It also distinguishes most drug candidates from weak binders in virtual screening of TrkC kinase and identifies candidates with structural insights. PhysDock offers a versatile framework for protein-ligand complex prediction, with potential to accelerate structure-based drug discovery.",
+      "authors": [
+        "Kexin Zhang",
+        "Yuanyuan Ma",
+        "Jiale Yu",
+        "Huiting Luo",
+        "Jinyu Lin",
+        "Yifan Qin",
+        "Xiangcheng Li",
+        "Qian Jiang",
+        "Fang Bai",
+        "Jiayi Dou",
+        "Jie Zheng",
+        "Jingyi Yu"
+      ],
+      "doi": "10.1038/s41467-026-80211-6",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-10",
+      "reasons": [
+        "deep learning",
+        "diffusion model",
+        "kinase",
+        "protein",
+        "structure",
+        "kinase"
+      ],
+      "source": "Nat Commun",
+      "source_id": "10.1038/s41467-026-80211-6",
+      "title": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
+      "topics": [
+        "Structure generation",
+        "Binders and therapeutics",
+        "Experimental validation"
+      ],
+      "url": "https://www.nature.com/articles/s41467-026-80211-6"
     },
     "doi:10.1038/s41538-026-01159-x": {
       "abstract": "",
@@ -6857,6 +6926,37 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43108763/"
     },
+    "doi:10.1093/bioinformatics/btag910": {
+      "abstract": "Cyclic peptides are promising candidates as therapeutics. While the design and modeling of peptides in general have seen rapid advances since the advent of modern machine learning methods, existing deep learning models cannot effectively predict cyclic peptide structures containing non-canonical amino acids (ncAAs), which are often crucial for peptide therapeutics. To address this limitation, we extend the AlphaFold3-style model Boltz1 to cyclic peptides with ncAAs. In this paper, we modify the positional offset encoding, using a simple yet effective extension of the cyclic offset encoding based on AlphaFold3's tokenization scheme that allows the modeling of cyclic peptides with modified residues. On a benchmark of 17 ncAA-containing cyclic peptides, CyclicBoltz1 achieved the lowest mean Cα-RMSD of 2.132 Å and the best Cα-RMSD in 9 of 17 cases, while substantially improving upon the original Boltz1 across Cα, backbone, and all-atom RMSD metrics. Furthermore, by integrating the protein language model ProteinMPNN, we develop a cyclic peptide binder design pipeline capable of incorporating ncAAs. In benchmarking against Evobind2, our method achieves lower ligand RMSD in 4 out of 6 test cases. Molecular dynamics simulations of MDM2-targeting designs suggest that the generated cyclic peptides are structurally stable and compatible with known binding interfaces. Together, these results establish CyclicBoltz1 as an effective framework for structure prediction and structure-guided design of cyclic peptides with non-canonical amino acids, providing a foundation for future integration with optimization strategies. The source code is available at github (https://github.com/xxiexuezhi/CyclicBoltz1). Supplementary data are available at Bioinformatics online.",
+      "authors": [
+        "Xie X",
+        "Li CZ",
+        "Lee JS",
+        "Jagannathan D",
+        "Kim PM"
+      ],
+      "doi": "10.1093/bioinformatics/btag910",
+      "first_seen": "2026-12-11",
+      "published": "2026 Dec 11",
+      "reasons": [
+        "protein language model",
+        "deep learning",
+        "structure prediction",
+        "binder design",
+        "AlphaFold",
+        "ProteinMPNN"
+      ],
+      "source": "PubMed",
+      "source_id": "43168463",
+      "title": "CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework.",
+      "topics": [
+        "Structure generation",
+        "Sequence design",
+        "Protein language models",
+        "Binders and therapeutics"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168463/"
+    },
     "doi:10.1093/bioinformatics/btag922": {
       "abstract": "Abstract Motivation Deep learning models have become central to the computational analysis of RNA-binding proteins (RBPs). Nevertheless, accurately identifying RNA-binding residues and predicting protein-RNA binding affinities remain challenging, owing to the structural complexity of protein-RNA interfaces and the limited availability of high-quality experimental structures. Results Here, we present RBP-FAM (RBP Functional Annotation Model), a framework for RBP function annotation that predicts RNA-binding residues and estimates protein-RNA binding affinities from protein or paired protein-RNA sequences, without relying on experimentally determined structures. RBP-FAM integrates representations and confidence metrics derived from AlphaFold3 with graph neural networks to model local residue interactions within a broader structural context inferred in silico. Across benchmark datasets, RBP-FAM achieves state-of-the-art performance in both tasks. It also provides interpretable residue-level attributions, quantifying the contribution of residues to binding site and binding affinity prediction. As a case study, RBP-FAM was applied to the newly reported MERS coronavirus proofreading exoribonuclease and its RNA binders, where it demonstrated top-tier performance. Together, these results demonstrate that AlphaFold3-derived representations can be directly leveraged for RBP function annotation, offering a scalable and interpretable approach for studying RBP-RNA interactions and supporting applications such as RNA aptamer selection. Availability The source code and datasets for RBP-FAM are available at https://github.com/ChaoyuCao/RBP-FAM and https://doi.org/10.5281/zenodo.24863357, respectively. Supplementary information Supplementary data are available at Bioinformatics online.",
       "authors": [
@@ -6891,6 +6991,62 @@
         "Experimental validation"
       ],
       "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag922/9201794"
+    },
+    "doi:10.1093/bioinformatics/btag923": {
+      "abstract": "Abstract Motivation Sparse autoencoders (SAEs) are a mechanistic interpretability technique that has been used to provide insight into learned concepts within large protein language models. Here, we employ TopK and Ordered SAEs to investigate autoregressive antibody language models, and steer their generation. Results We show that TopK SAEs can reveal biologically meaningful latent features, but high feature–concept correlation does not guarantee control over generation. In a systematic benchmark performing steering toward six heavy J genes using three antibody language models, the latents most predictive of a gene steered generation toward it no more often than randomly chosen baseline latents. Latents selected instead by the amino acids their decoder vectors favour in the model’s output did steer all three models toward the target J gene more often than baseline latents. These findings advance the mechanistic interpretability of domain-specific protein language models and suggest that, while SAE latents suffice for mapping latent features to concepts, steering generation is better served by selecting latents for their effect on the output than for their correlation with a concept. Availability and implementation The code is available at https://github.com/oxpig/plm-sae; an archived snapshot with datasets, SAE checkpoints, result tables and steered libraries is on Zenodo (https://doi.org/10.5281/zenodo.23769036). Supplementary information Supplementary data are available at Bioinformatics online.",
+      "authors": [
+        "Rebonto Haque",
+        "Oliver M Turnbull",
+        "Anisha Parsan",
+        "Nithin Parsan",
+        "John J Yang",
+        "Anna L Beukenhorst",
+        "Charlotte M Deane"
+      ],
+      "doi": "10.1093/bioinformatics/btag923",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-11",
+      "reasons": [
+        "protein language model",
+        "protein",
+        "antibody"
+      ],
+      "source": "Bioinformatics",
+      "source_id": "10.1093/bioinformatics/btag923",
+      "title": "Mechanistic Interpretability of Antibody Language Models Using SAEs",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics"
+      ],
+      "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag923/9221689"
+    },
+    "doi:10.1093/bioinformatics/btag935": {
+      "abstract": "Abstract Motivation Experimentally resolved RNA-protein complex structures remain scarce, limiting contact-level interpretation of RNA-protein recognition. Existing biomolecular language models have been incorporated into RNA-protein contact and complex modeling. These models often rely on predicted monomer structures or other structural inputs. Given uncertain accuracy associated with RNA structure and complex-structure prediction, it is highly desirable to improve the accuracy of nucleotide-amino acid contact prediction based on sequence only. Results We present RPcontact, a language-model-based sequence framework for predicting nucleotide-amino acid contacts between RNA and protein molecules. RPcontact combines ERNIE-RNA and ESM-2 representations with attention-based contact inference, without using multiple sequence alignments (MSA), structural templates, or predicted monomer/complex structures. Trained on ribosome-associated complexes, RPcontact generalizes to non-ribosomal dimeric complexes and multimeric RNA-protein interfaces. On TS_hard, a primary benchmark filtered by sequence similarity and complex-level structural redundancy (USalign TM-score &lt; 0.45), RPcontact achieved a Global auROC of 0.78 and a Global auPR of 0.0098, outperforming MSA- and template-assisted AlphaFold 3 and RoseTTAFoldNA for global contact ranking. Other RNA and protein language models were also examined for replacement of ERNIE-RNA or ESM-2. Combining the best replacements (RESM-650M and ESMC-6B, respectively) showed a slight further improvement over the ERNIE-RNA and ESM-2 combination. However, overall precision remained low across all methods, highlighting the challenge of the protein-RNA contact prediction. Availability and implementation Code (v1.1) is available at https://github.com/JulseJiang/RPcontact and archived with test data at https://doi.org/10.5281/zenodo.24282893. Supplementary Information Supplementary data are available online.",
+      "authors": [
+        "Jiuhong Jiang",
+        "Xing Zhang",
+        "Jian Zhan",
+        "Zhichao Miao",
+        "Yaoqi Zhou"
+      ],
+      "doi": "10.1093/bioinformatics/btag935",
+      "first_seen": "2026-12-11",
+      "published": "2026-12-11",
+      "reasons": [
+        "protein language model",
+        "structure prediction",
+        "AlphaFold",
+        "ESM",
+        "protein",
+        "sequence"
+      ],
+      "source": "Bioinformatics",
+      "source_id": "10.1093/bioinformatics/btag935",
+      "title": "RPcontact: improving RNA-protein contact prediction using language models",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag935/9217412"
     },
     "doi:10.1093/gigascience/giag081": {
       "abstract": "The transformer architecture in deep learning has revolutionized protein sequence analysis. Recent advancements in protein language models have paved the way for significant progress across various domains, including protein function and structure prediction, multiple sequence alignments and mutation effect prediction. A protein language model is commonly trained on individual proteins, ignoring the interdependencies between sequences within a genome. However, biological understanding reveals that protein-protein interactions span entire genomic regions, underscoring the limitations of focusing solely on individual proteins. To address these limitations, we propose a novel approach that extends the context size of transformer models across the entire viral genome. By training on large genomic fragments, our method captures putative long-range dependencies consistent with inter-protein relationships and encodes protein sequences with integrated information from distant proteins within the same genome, offering benefits across downstream tasks. Viruses, with their densely packed genomes, minimal intergenic regions, and protein annotation challenges, are ideal candidates for genome-wide learning. We introduce a long-context protein language model, trained on entire viral genomes, leveraging a biologically informed sparse attention mechanism in which inter-protein links are inferred computationally and used as sparsity priors. Our semi-supervised approach supports long sequences of up to 61,000 amino acids (aa). Our evaluations show improved prediction of masked amino acids and improved downstream discrimination relative to single-protein models and long-context baselines, with additional validation that our inferred links correlate with independently curated interaction resources.",

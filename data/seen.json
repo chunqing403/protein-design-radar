@@ -1014,6 +1014,12 @@
       "title": "Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets",
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03837/5463265/Artificial-Intelligence-Aided-Design-of-Peptides"
     },
+    "doi:10.1021/acs.jcim.6c04163": {
+      "first_seen": "2026-12-11",
+      "source": "Journal of Chemical Information and Modeling",
+      "title": "Physics-Informed Pre-Trained Graph Learning for Quantum-Mechanical Interaction-Energy Prioritization in Ligand Screening",
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04163/5492480/Physics-Informed-Pre-Trained-Graph-Learning-for"
+    },
     "doi:10.1021/acs.jctc.6c00574": {
       "first_seen": "2026-07-06",
       "source": "PubMed",
@@ -1217,6 +1223,12 @@
       "source": "Nat Commun",
       "title": "Author Correction: De novo designed protein guiding targeted protein degradation",
       "url": "https://www.nature.com/articles/s41467-026-79940-5"
+    },
+    "doi:10.1038/s41467-026-80211-6": {
+      "first_seen": "2026-12-11",
+      "source": "Nat Commun",
+      "title": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
+      "url": "https://www.nature.com/articles/s41467-026-80211-6"
     },
     "doi:10.1038/s41538-026-01159-x": {
       "first_seen": "2026-10-08",
@@ -1560,11 +1572,29 @@
       "title": "AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43108763/"
     },
+    "doi:10.1093/bioinformatics/btag910": {
+      "first_seen": "2026-12-11",
+      "source": "PubMed",
+      "title": "CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168463/"
+    },
     "doi:10.1093/bioinformatics/btag922": {
       "first_seen": "2026-12-09",
       "source": "Bioinformatics",
       "title": "RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations",
       "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag922/9201794"
+    },
+    "doi:10.1093/bioinformatics/btag923": {
+      "first_seen": "2026-12-11",
+      "source": "Bioinformatics",
+      "title": "Mechanistic Interpretability of Antibody Language Models Using SAEs",
+      "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag923/9221689"
+    },
+    "doi:10.1093/bioinformatics/btag935": {
+      "first_seen": "2026-12-11",
+      "source": "Bioinformatics",
+      "title": "RPcontact: improving RNA-protein contact prediction using language models",
+      "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag935/9217412"
     },
     "doi:10.1093/gigascience/giag081": {
       "first_seen": "2026-07-22",
