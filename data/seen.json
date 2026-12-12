@@ -2843,6 +2843,18 @@
       "source": "bioRxiv",
       "title": "Closing the Loop: Enabling Cyclization in AlphaFold 3 for Protein-Cyclic Peptide Complex Modeling",
       "url": "https://doi.org/10.64898/2026.12.07.771887"
+    },
+    "doi:10.64898/2026.12.09.772648": {
+      "first_seen": "2026-12-12",
+      "source": "bioRxiv",
+      "title": "Protein language models and early sampling reveal lineage-specific gene families in mayfly gill regeneration",
+      "url": "https://doi.org/10.64898/2026.12.09.772648"
+    },
+    "doi:10.64898/2026.12.11.773280": {
+      "first_seen": "2026-12-12",
+      "source": "bioRxiv",
+      "title": "Steering protein language models at single-residue resolution accelerates low-N protein engineering",
+      "url": "https://doi.org/10.64898/2026.12.11.773280"
     }
   }
 }

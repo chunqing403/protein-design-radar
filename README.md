@@ -7,25 +7,22 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-11** (`2026-12-11T15:22:29Z`)
+Updated: **2026-12-12** (`2026-12-12T14:55:53Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Mechanistic Interpretability of Antibody Language Models Using SAEs](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag923/9221689)<br><sub>Rebonto Haque, Oliver M Turnbull, Anisha Parsan et al.</sub> | Bioinformatics<br>2026-12-11 | Protein language models, Binders and therapeutics |
-| 2 | [RPcontact: improving RNA-protein contact prediction using language models](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag935/9217412)<br><sub>Jiuhong Jiang, Xing Zhang, Jian Zhan et al.</sub> | Bioinformatics<br>2026-12-11 | Protein language models |
-| 3 | [Physics-Informed Pre-Trained Graph Learning for Quantum-Mechanical Interaction-Energy Prioritization in Ligand Screening](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04163/5492480/Physics-Informed-Pre-Trained-Graph-Learning-for)<br><sub>Xuhao Wan, Xuefeng Yuan, Wei Yu et al.</sub> | Journal of Chemical Information and Modeling<br>2026-12-11 | Experimental validation |
-| 4 | [PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction](https://www.nature.com/articles/s41467-026-80211-6)<br><sub>Kexin Zhang, Yuanyuan Ma, Jiale Yu et al.</sub> | Nat Commun<br>2026-12-10 | Structure generation, Binders and therapeutics, Experimental validation |
-| 5 | [CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework.](https://pubmed.ncbi.nlm.nih.gov/43168463/)<br><sub>Xie X, Li CZ, Lee JS et al.</sub> | PubMed<br>2026 Dec 11 | Structure generation, Sequence design, Protein language models, Binders and therapeutics |
+| 1 | [Steering protein language models at single-residue resolution accelerates low-N protein engineering](https://doi.org/10.64898/2026.12.11.773280)<br><sub>Feller, A. L., Madrigal Harrison, I., Woolley, P. R. et al.</sub> | bioRxiv<br>2026-12-12 | Structure generation, Protein language models, Enzymes and function, Experimental validation |
+| 2 | [Protein language models and early sampling reveal lineage-specific gene families in mayfly gill regeneration](https://doi.org/10.64898/2026.12.09.772648)<br><sub>Medina, P., Martin-Blanco, C., Barrios-Nunez, I. et al.</sub> | bioRxiv<br>2026-12-11 | Protein language models |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 112 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 113 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 49 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 131 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 132 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 84 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 22 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 8 |
@@ -34,8 +31,9 @@ Updated: **2026-12-11** (`2026-12-11T15:22:29Z`)
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (112)
+#### Structure Generation / 结构生成 (113)
 
+- [Steering protein language models at single-residue resolution accelerates low-N protein engineering](https://doi.org/10.64898/2026.12.11.773280) (bioRxiv, 2026-12-12; first seen 2026-12-12; Structure generation, Protein language models, Enzymes and function, Experimental validation)
 - [PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction](https://www.nature.com/articles/s41467-026-80211-6) (Nat Commun, 2026-12-10; first seen 2026-12-11; Structure generation, Binders and therapeutics, Experimental validation)
 - [CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework.](https://pubmed.ncbi.nlm.nih.gov/43168463/) (PubMed, 2026 Dec 11; first seen 2026-12-11; Structure generation, Sequence design, Protein language models, Binders and therapeutics)
 - [Closing the Loop: Enabling Cyclization in AlphaFold 3 for Protein-Cyclic Peptide Complex Modeling](https://doi.org/10.64898/2026.12.07.771887) (bioRxiv, 2026-12-09; first seen 2026-12-10; Structure generation, Binders and therapeutics)
@@ -203,10 +201,11 @@ Updated: **2026-12-11** (`2026-12-11T15:22:29Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (131)
+#### Protein Language Models / 蛋白质语言模型 (132)
 
+- [Protein language models and early sampling reveal lineage-specific gene families in mayfly gill regeneration](https://doi.org/10.64898/2026.12.09.772648) (bioRxiv, 2026-12-11; first seen 2026-12-12; Protein language models)
 - [Mechanistic Interpretability of Antibody Language Models Using SAEs](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag923/9221689) (Bioinformatics, 2026-12-11; first seen 2026-12-11; Protein language models, Binders and therapeutics)
-- [RPcontact: improving RNA-protein contact prediction using language models](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag935/9217412) (Bioinformatics, 2026-12-11; first seen 2026-12-11; Protein language models)
+- [RPcontact: improving RNA-protein contact prediction using language models](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag935/9217412) (Bioinformatics, 2026-12-10; first seen 2026-12-11; Protein language models)
 - [Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins](https://doi.org/10.64898/2026.12.06.769917) (bioRxiv, 2026-12-09; first seen 2026-12-10; Protein language models)
 - [Homology-aware benchmarking of protein language models for plant lectin classification reveals a receptor-kinase clade-absence effect](https://doi.org/10.64898/2026.12.05.771571) (bioRxiv, 2026-12-09; first seen 2026-12-09; Protein language models, Binders and therapeutics)
 - [AI-driven prioritization of a non-canonical PMS2 epitope and in silico design of a stabilizing peptide binder for dMMR immunotherapy: An HLA-A*02:01 computational proof-of-concept.](https://pubmed.ncbi.nlm.nih.gov/43166016/) (PubMed, 2026 Dec 09; first seen 2026-12-09; Protein language models, Binders and therapeutics, Experimental validation)
@@ -520,7 +519,7 @@ Updated: **2026-12-11** (`2026-12-11T15:22:29Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-11](outputs/daily/2026-12-11.md)
+- [Daily report for 2026-12-12](outputs/daily/2026-12-12.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

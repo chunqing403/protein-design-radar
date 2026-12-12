@@ -7031,7 +7031,7 @@
       ],
       "doi": "10.1093/bioinformatics/btag935",
       "first_seen": "2026-12-11",
-      "published": "2026-12-11",
+      "published": "2026-12-10",
       "reasons": [
         "protein language model",
         "structure prediction",
@@ -13109,6 +13109,64 @@
         "Binders and therapeutics"
       ],
       "url": "https://doi.org/10.64898/2026.12.07.771887"
+    },
+    "doi:10.64898/2026.12.09.772648": {
+      "abstract": "Cloeon dipterum, a mayfly with high regenerative capacity, provides a non-model system for investigating appendage regeneration in insects. Its gills, involved in respiration and osmoregulation, regenerate within days of amputation. Here, we investigate transcriptional changes during gill regeneration, from the wound response to full recovery. Because only 40% of the 16,287 C. dipterum genes had Gene Ontology annotation from D. melanogaster orthologs, we first expanded the proteome annotation: homology-based transfer raised coverage to 68%, and protein language model (ProtT5) predictions extended it to nearly all genes. Combined with temporal RNA-seq data, these annotations revealed a progression from an extensive early response involving immunity, signaling and tissue remodeling toward programmes associated with DNA replication, structural reorganization and recovery. It also identified Yellow/MRJP-like proteins and a mayfly-specific lineage of Methuselah-like G protein-coupled receptors with significant differential temporal regulation during early regeneration, illustrating how protein language models aid discovery in poorly characterized organisms.",
+      "authors": [
+        "Medina, P.",
+        "Martin-Blanco, C.",
+        "Barrios-Nunez, I.",
+        "Cases, I.",
+        "Casares, F.",
+        "Rojas, A. M."
+      ],
+      "doi": "10.64898/2026.12.09.772648",
+      "first_seen": "2026-12-12",
+      "published": "2026-12-11",
+      "reasons": [
+        "protein language model",
+        "protein"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.09.772648",
+      "title": "Protein language models and early sampling reveal lineage-specific gene families in mayfly gill regeneration",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.09.772648"
+    },
+    "doi:10.64898/2026.12.11.773280": {
+      "abstract": "The central challenge in protein engineering is navigating the immense space of possible amino acid sequences to identify rare, function-improving variants. While deep learning has accelerated this search, adapting foundation models to predict beneficial mutations for specific engineering campaigns remains difficult, as models tend to either overfit to existing data or average out site-specific information when regressing against mean-pooled sequence representations. Here, we avoid both failure modes via a novel, regularized dynamic-margin ranking objective that is particularly effective under data-sparse conditions. Our method, named SMITEpro, achieves up to 4.6-fold top-1% enrichment across 106 deep mutational scanning assays, outperforming the prior state-of-the-art sequence-level regression model, EVOLVEpro (3.2-fold). Ensembling SMITEpro with EVOLVEpro further improves discovery of top mutants with a 5.5-fold enrichment. In a prospective experimental campaign, we use this method to engineer a natural catalyst, HpaB, for increased L-DOPA production, evaluating 119 novel amino acid substitutions across six progressively mutated backgrounds. Experimental validation shows a 23.5% hit rate, where several novel mutations match or exceed previously measured variants, ultimately achieving a 42.5-fold improvement over wild-type. A post-hoc analysis suggests that experimental failure is often due to loss of thermodynamic stability, which, when considered, elevated the hit rate to 40.0%. In summary, we believe that the combination of SMITEpro, EVOLVEpro, and stability filtering sets a new standard for protein engineering under data-sparse conditions.",
+      "authors": [
+        "Feller, A. L.",
+        "Madrigal Harrison, I.",
+        "Woolley, P. R.",
+        "Gutierrez, D.",
+        "Fisher, E.",
+        "Ellington, A.",
+        "Wilke, C. O."
+      ],
+      "doi": "10.64898/2026.12.11.773280",
+      "first_seen": "2026-12-12",
+      "published": "2026-12-12",
+      "reasons": [
+        "protein engineering",
+        "protein language model",
+        "deep learning",
+        "experimental validation",
+        "stability",
+        "foundation model"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.11.773280",
+      "title": "Steering protein language models at single-residue resolution accelerates low-N protein engineering",
+      "topics": [
+        "Structure generation",
+        "Protein language models",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.11.773280"
     }
   }
 }
