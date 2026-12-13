@@ -1,29 +1,18 @@
-# Protein Design Paper Radar - 2026-12-12
+# Protein Design Paper Radar - 2026-12-13
 
-Generated on 2026-12-12T14:55:53Z.
+Generated on 2026-12-13T13:35:46Z.
 
-Found 2 recommended papers.
+Found 1 recommended papers.
 
 ## Highlights
 
-### 1. Steering protein language models at single-residue resolution accelerates low-N protein engineering
+### 1. Protein language models reveal a conserved evolutionary mechanism of thermal adaptation in TIM-barrel glycoside hydrolases
 
-- **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-12-12
-- **Authors:** Feller, A. L., Madrigal Harrison, I., Woolley, P. R. et al.
+- **Status:** NEW | **Source:** Sci Rep | **Date:** 2026-12-12
+- **Authors:** Thien-Hoang Ho, Ngoc-Hue Le Thi
 - **Topics:** Structure generation, Protein language models, Enzymes and function, Experimental validation
-- **Why it matched:** protein engineering, protein language model, deep learning, experimental validation, stability, foundation model
-- **Link:** https://doi.org/10.64898/2026.12.11.773280
-- **DOI:** 10.64898/2026.12.11.773280
+- **Why it matched:** protein language model, protein, structure
+- **Link:** https://www.nature.com/articles/s41598-026-83998-y
+- **DOI:** 10.1038/s41598-026-83998-y
 
-The central challenge in protein engineering is navigating the immense space of possible amino acid sequences to identify rare, function-improving variants. While deep learning has accelerated this search, adapting foundation models to predict beneficial mutations for specific engineering campaigns remains difficult, as models tend to either overfit to...
-
-### 2. Protein language models and early sampling reveal lineage-specific gene families in mayfly gill regeneration
-
-- **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-12-11
-- **Authors:** Medina, P., Martin-Blanco, C., Barrios-Nunez, I. et al.
-- **Topics:** Protein language models
-- **Why it matched:** protein language model, protein
-- **Link:** https://doi.org/10.64898/2026.12.09.772648
-- **DOI:** 10.64898/2026.12.09.772648
-
-Cloeon dipterum, a mayfly with high regenerative capacity, provides a non-model system for investigating appendage regeneration in insects. Its gills, involved in respiration and osmoregulation, regenerate within days of amputation. Here, we investigate transcriptional changes during gill regeneration, from the wound response to full recovery. Because only...
+Abstract Thermophilic enzymes generally carry more charged residues than mesophilic homologues, but which positions drive thermal adaptation remains unclear. We studied glycoside hydrolase family 5 (GH5), a TIM-barrel cellulase family. Using ESM2 embeddings on 757 domain-verified sequences, we predicted optimal growth temperature under homology-aware...

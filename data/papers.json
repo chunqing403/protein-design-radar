@@ -5982,6 +5982,31 @@
       ],
       "url": "https://www.nature.com/articles/s41598-026-81809-y"
     },
+    "doi:10.1038/s41598-026-83998-y": {
+      "abstract": "Abstract Thermophilic enzymes generally carry more charged residues than mesophilic homologues, but which positions drive thermal adaptation remains unclear. We studied glycoside hydrolase family 5 (GH5), a TIM-barrel cellulase family. Using ESM2 embeddings on 757 domain-verified sequences, we predicted optimal growth temperature under homology-aware cross-validation, consistent with experimental melting temperatures. We identified 66 of 272 aligned positions significantly enriched for charged residues in thermophiles. The catalytic glutamates were not among these positions. They remained invariant and buried, whereas the enriched positions were variable, mostly surface exposed, distal to the active site, and predominantly occupied by glutamate and lysine residues. In a mesophilic structure, combining these substitutions was cumulatively stabilizing, while single changes were weak. The same pattern recurred in GH1 and GH10 but not the β-jelly-roll family GH11. Rather than a thermostability predictor, the study yields a residue-level map of thermal adaptation in the GH5 fold, a candidate fold-level evolutionary mechanism, and a defined set of engineering targets.",
+      "authors": [
+        "Thien-Hoang Ho",
+        "Ngoc-Hue Le Thi"
+      ],
+      "doi": "10.1038/s41598-026-83998-y",
+      "first_seen": "2026-12-13",
+      "published": "2026-12-12",
+      "reasons": [
+        "protein language model",
+        "protein",
+        "structure"
+      ],
+      "source": "Sci Rep",
+      "source_id": "10.1038/s41598-026-83998-y",
+      "title": "Protein language models reveal a conserved evolutionary mechanism of thermal adaptation in TIM-barrel glycoside hydrolases",
+      "topics": [
+        "Structure generation",
+        "Protein language models",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://www.nature.com/articles/s41598-026-83998-y"
+    },
     "doi:10.1038/s42003-026-10725-8": {
       "abstract": "",
       "authors": [

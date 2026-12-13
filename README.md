@@ -7,20 +7,19 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-12** (`2026-12-12T14:55:53Z`)
+Updated: **2026-12-13** (`2026-12-13T13:35:46Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Steering protein language models at single-residue resolution accelerates low-N protein engineering](https://doi.org/10.64898/2026.12.11.773280)<br><sub>Feller, A. L., Madrigal Harrison, I., Woolley, P. R. et al.</sub> | bioRxiv<br>2026-12-12 | Structure generation, Protein language models, Enzymes and function, Experimental validation |
-| 2 | [Protein language models and early sampling reveal lineage-specific gene families in mayfly gill regeneration](https://doi.org/10.64898/2026.12.09.772648)<br><sub>Medina, P., Martin-Blanco, C., Barrios-Nunez, I. et al.</sub> | bioRxiv<br>2026-12-11 | Protein language models |
+| 1 | [Protein language models reveal a conserved evolutionary mechanism of thermal adaptation in TIM-barrel glycoside hydrolases](https://www.nature.com/articles/s41598-026-83998-y)<br><sub>Thien-Hoang Ho, Ngoc-Hue Le Thi</sub> | Sci Rep<br>2026-12-12 | Structure generation, Protein language models, Enzymes and function, Experimental validation |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 113 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 114 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 49 |
 | [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 132 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 84 |
@@ -31,8 +30,9 @@ Updated: **2026-12-12** (`2026-12-12T14:55:53Z`)
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (113)
+#### Structure Generation / 结构生成 (114)
 
+- [Protein language models reveal a conserved evolutionary mechanism of thermal adaptation in TIM-barrel glycoside hydrolases](https://www.nature.com/articles/s41598-026-83998-y) (Sci Rep, 2026-12-12; first seen 2026-12-13; Structure generation, Protein language models, Enzymes and function, Experimental validation)
 - [Steering protein language models at single-residue resolution accelerates low-N protein engineering](https://doi.org/10.64898/2026.12.11.773280) (bioRxiv, 2026-12-12; first seen 2026-12-12; Structure generation, Protein language models, Enzymes and function, Experimental validation)
 - [PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction](https://www.nature.com/articles/s41467-026-80211-6) (Nat Commun, 2026-12-10; first seen 2026-12-11; Structure generation, Binders and therapeutics, Experimental validation)
 - [CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework.](https://pubmed.ncbi.nlm.nih.gov/43168463/) (PubMed, 2026 Dec 11; first seen 2026-12-11; Structure generation, Sequence design, Protein language models, Binders and therapeutics)
@@ -519,7 +519,7 @@ Updated: **2026-12-12** (`2026-12-12T14:55:53Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-12](outputs/daily/2026-12-12.md)
+- [Daily report for 2026-12-13](outputs/daily/2026-12-13.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->
