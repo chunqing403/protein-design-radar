@@ -4427,6 +4427,35 @@
       ],
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03275/5483925/Sequence-Clustered-Active-Learning-Accelerates"
     },
+    "doi:10.1021/acs.jcim.6c03318": {
+      "abstract": "Abstract Generating antimicrobial peptide (AMP)-like sequences is increasingly tractable, but prospectively converting inactive or weakly active starting sequences into experimentally active peptides through interpretable optimization remains challenging. Here, we establish a prospective, mechanism-aware peptide optimization framework that integrates quantitative activity prediction, biophysically constrained sequence evolution, mechanism prediction and experimental validation. For the 654 held-out AMPs with measurement-derived minimum inhibitory concentration (MIC) targets, the ESM-2 ensemble achieved a Pearson correlation of 0.449 between predicted and reference log10 MIC. The correlation was 0.900 on the full test set of 1,309 peptides, which included 655 non-AMPs each assigned a fixed MIC of 8,192 μM. The model then provided a continuous fitness signal for a beam search that introduced traceable, stepwise amino-acid substitutions under physicochemical constraints. Seven of nine synthesized candidates inhibited at least one tested bacterial strain, two exhibited broad-spectrum activity, and model-guided substitutions restored antibacterial activity to an inactive natural peptide scaffold. A multilabel mechanism model trained on a curated, cluster-aware dataset achieved a microaveraged ROC-AUC of 0.950 and micro-AUPRC of 0.941 on an independent test set. Sequence analyses identified aromatic enrichment and lineage-dependent changes in cationicity, while structure predictions generated testable conformational hypotheses. In Aeromonas veronii, electron microscopy and NPN- and PI-uptake assays supported disruption of both the outer and cytoplasmic membranes, whereas gel retardation demonstrated concentration-dependent genomic DNA binding in vitro, consistent with the predicted dual-action mechanism. Preliminary qualitative safety assessments showed no visible hemolytic halos on sheep-blood agar and no overt morphological damage to HEK293T cells exposed to the lead peptides at 300 μg mL–1 for 12 h. Together, these results move protein-language-model-guided AMP discovery beyond static sequence scoring toward a prospective and experimentally accountable design–evolve–test–explain workflow.",
+      "authors": [
+        "Lemin Yin",
+        "Linger Qian",
+        "Shengbiao Hu"
+      ],
+      "doi": "10.1021/acs.jcim.6c03318",
+      "first_seen": "2026-12-14",
+      "published": "2026-12-14",
+      "reasons": [
+        "protein language model",
+        "structure prediction",
+        "experimental validation",
+        "ESM",
+        "protein",
+        "peptide"
+      ],
+      "source": "Journal of Chemical Information and Modeling",
+      "source_id": "10.1021/acs.jcim.6c03318",
+      "title": "A Traceable Workflow Using a Protein Language Model for Prospective Antimicrobial Peptide Optimization and Mechanistic Characterization",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03318/5493360/A-Traceable-Workflow-Using-a-Protein-Language"
+    },
     "doi:10.1021/acs.jcim.6c03837": {
       "abstract": "Proteins are highly diverse functional polymers where the specific sequence of amino acids, selected from a standard genetically encoded alphabet of 20 (C20), determines the structure and ultimately the function of the resulting folded protein. This standard alphabet has been identified to be nonrandomly distributed in physicochemical properties crucial to both structure formation and function, often referred to as coverage theory. While machine learning models have drastically improved protein structure prediction, success of protein design models lags structure prediction, particularly for custom secondary structure motifs and amino acid alphabets. Here, we therefore bridge contemporary biological theory with recent advancements in artificial intelligence (AI) to develop and evaluate a generative AI protein design model, trained on hundreds of thousands of proteins within the RCSB PDB, for custom secondary structure motifs using reduced amino acid alphabets (RAAs). Results indicate an overall success in designing novel proteins with desired secondary structure motifs for a broad range of amino acid alphabets and complexity of designs. Interestingly, for a substantial fraction of designs, ESMFold predicts a fold close to that of the target structure despite training only on physicochemical sequence space and secondary structure information. The development of this model advances research across multiple disciplines, from general scientific AI architecture development to protein design for biotechnology, astrobiology, and early-Earth evolutionary biology.",
       "authors": [
@@ -10971,7 +11000,7 @@
       ],
       "doi": "10.64898/2026.10.26.762004",
       "first_seen": "2026-10-29",
-      "published": "2026-10-28",
+      "published": "2026-12-13",
       "reasons": [
         "protein language model",
         "kinase",

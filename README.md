@@ -7,13 +7,13 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-13** (`2026-12-13T13:35:46Z`)
+Updated: **2026-12-14** (`2026-12-14T14:28:11Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Protein language models reveal a conserved evolutionary mechanism of thermal adaptation in TIM-barrel glycoside hydrolases](https://www.nature.com/articles/s41598-026-83998-y)<br><sub>Thien-Hoang Ho, Ngoc-Hue Le Thi</sub> | Sci Rep<br>2026-12-12 | Structure generation, Protein language models, Enzymes and function, Experimental validation |
+| 1 | [A Traceable Workflow Using a Protein Language Model for Prospective Antimicrobial Peptide Optimization and Mechanistic Characterization](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03318/5493360/A-Traceable-Workflow-Using-a-Protein-Language)<br><sub>Lemin Yin, Linger Qian, Shengbiao Hu</sub> | Journal of Chemical Information and Modeling<br>2026-12-14 | Protein language models, Binders and therapeutics, Enzymes and function, Experimental validation |
 
 ### Paper Directory / 文献目录
 
@@ -21,7 +21,7 @@ Updated: **2026-12-13** (`2026-12-13T13:35:46Z`)
 |---|---:|
 | [Structure Generation / 结构生成](#paper-category-structure-generation) | 114 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 49 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 132 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 133 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 84 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 22 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 8 |
@@ -201,8 +201,9 @@ Updated: **2026-12-13** (`2026-12-13T13:35:46Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (132)
+#### Protein Language Models / 蛋白质语言模型 (133)
 
+- [A Traceable Workflow Using a Protein Language Model for Prospective Antimicrobial Peptide Optimization and Mechanistic Characterization](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03318/5493360/A-Traceable-Workflow-Using-a-Protein-Language) (Journal of Chemical Information and Modeling, 2026-12-14; first seen 2026-12-14; Protein language models, Binders and therapeutics, Enzymes and function, Experimental validation)
 - [Protein language models and early sampling reveal lineage-specific gene families in mayfly gill regeneration](https://doi.org/10.64898/2026.12.09.772648) (bioRxiv, 2026-12-11; first seen 2026-12-12; Protein language models)
 - [Mechanistic Interpretability of Antibody Language Models Using SAEs](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag923/9221689) (Bioinformatics, 2026-12-11; first seen 2026-12-11; Protein language models, Binders and therapeutics)
 - [RPcontact: improving RNA-protein contact prediction using language models](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag935/9217412) (Bioinformatics, 2026-12-10; first seen 2026-12-11; Protein language models)
@@ -248,7 +249,7 @@ Updated: **2026-12-13** (`2026-12-13T13:35:46Z`)
 - [Does a map-level insulation constraint improve sequence-based prediction of 3D genome folding? A Stage 1 Registered Report with a reverse-complement-equivariant state-space model (HiFold-Mamba)](https://doi.org/10.64898/2026.10.24.761502) (bioRxiv, 2026-10-30; first seen 2026-10-31; Protein language models)
 - [A Two-Stage ESM-Based Machine Learning Pipeline for Robust Hierarchically Evaluated Enzyme Function Prediction.](https://pubmed.ncbi.nlm.nih.gov/42959430/) (PubMed, 2026 01 01; first seen 2026-10-31; Protein language models, Enzymes and function)
 - [A multi-task learning framework with a frozen protein language model for unified prediction of food-derived peptide functions](https://linkinghub.elsevier.com/retrieve/pii/S2212429226021723) (Food Bioscience, 2026-10; first seen 2026-10-30; Protein language models, Binders and therapeutics)
-- [High-throughput mapping of kinase-substrate interactions with protein language models and phospho-PCA](https://doi.org/10.64898/2026.10.26.762004) (bioRxiv, 2026-10-28; first seen 2026-10-29; Protein language models, Binders and therapeutics, Enzymes and function, Experimental validation)
+- [High-throughput mapping of kinase-substrate interactions with protein language models and phospho-PCA](https://doi.org/10.64898/2026.10.26.762004) (bioRxiv, 2026-12-13; first seen 2026-10-29; Protein language models, Binders and therapeutics, Enzymes and function, Experimental validation)
 - [Benchmarking and Experimental Validation of Machine Learning Strategies for Enzyme Engineering.](https://pubmed.ncbi.nlm.nih.gov/43001940/) (PubMed, 2026 Nov 09; first seen 2026-10-29; Protein language models, Binders and therapeutics, Enzymes and function, Experimental validation)
 - [CBAT-Net: a unified CNN–BiLSTM–MultiHead transformer architecture for joint Q3/Q8 protein secondary structure prediction](https://www.nature.com/articles/s41598-026-77507-4) (Sci Rep, 2026-10-27; first seen 2026-10-28; Protein language models)
 - [Species phylogenetics using intraprotein residue dependence inferred with protein foundation models](https://doi.org/10.64898/2026.05.26.727927) (bioRxiv, 2026-10-27; first seen 2026-10-28; Protein language models)
@@ -519,7 +520,7 @@ Updated: **2026-12-13** (`2026-12-13T13:35:46Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-13](outputs/daily/2026-12-13.md)
+- [Daily report for 2026-12-14](outputs/daily/2026-12-14.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->
