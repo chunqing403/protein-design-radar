@@ -72,6 +72,12 @@
       "title": "Emergent Biological Capabilities in a Foundation Model for Molecular Interactions",
       "url": "http://arxiv.org/abs/2611.14504v1"
     },
+    "arxiv:2612.22708v1": {
+      "first_seen": "2026-12-15",
+      "source": "arXiv",
+      "title": "Inverse Folding with Assignment Flow Matching",
+      "url": "http://arxiv.org/abs/2612.22708v1"
+    },
     "cell:s0092-8674(26)00651-3": {
       "first_seen": "2026-07-06",
       "source": "Cell",
@@ -455,6 +461,12 @@
       "source": "Computational Biology and Chemistry",
       "title": "Evaluation of protein sequence retrieval via protein language model embeddings and FAISS",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1476927126005384"
+    },
+    "doi:10.1016/j.compbiomed.2026.112139": {
+      "first_seen": "2026-12-15",
+      "source": "Computers in Biology and Medicine",
+      "title": "Retraction notice to \"PFmulDL: a novel strategy enabling multi-class and multi-label protein function annotation by integrating diverse deep learning methods\" [Computers in Biology and Medicine 145 (2022) 105465]",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0010482526007146"
     },
     "doi:10.1016/j.curpro.2026.100150": {
       "first_seen": "2026-09-12",
@@ -1079,6 +1091,12 @@
       "source": "ACS Catalysis",
       "title": "Machine Learning Empowers Enzyme Discovery, Structure Prediction, Engineering, and Design",
       "url": "https://pubs.acs.org/accacs/article/doi/10.1021/acscatal.6c07060/5446335/Machine-Learning-Empowers-Enzyme-Discovery"
+    },
+    "doi:10.1021/acsnano.6c14783": {
+      "first_seen": "2026-12-15",
+      "source": "PubMed",
+      "title": "Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187596/"
     },
     "doi:10.1021/acssynbio.6c00199": {
       "first_seen": "2026-07-18",
@@ -1871,6 +1889,12 @@
       "source": "bioRxiv",
       "title": "A protein language model links the E. coli pangenome functional landscape geometry to host proteostasis",
       "url": "https://doi.org/10.64898/2026.01.15.699719"
+    },
+    "doi:10.64898/2026.03.02.709004": {
+      "first_seen": "2026-12-15",
+      "source": "bioRxiv",
+      "title": "Structural Plausibility Without Binding Specificity: Limits of AI-Based Antibody-Antigen Structure Prediction Confidence Scores",
+      "url": "https://doi.org/10.64898/2026.03.02.709004"
     },
     "doi:10.64898/2026.03.02.709055": {
       "first_seen": "2026-09-19",
@@ -2867,6 +2891,24 @@
       "source": "bioRxiv",
       "title": "Steering protein language models at single-residue resolution accelerates low-N protein engineering",
       "url": "https://doi.org/10.64898/2026.12.11.773280"
+    },
+    "doi:10.64898/2026.12.11.773404": {
+      "first_seen": "2026-12-15",
+      "source": "bioRxiv",
+      "title": "Interpretable determinants of protein thermostability in protein design and foundation models",
+      "url": "https://doi.org/10.64898/2026.12.11.773404"
+    },
+    "doi:10.64898/2026.12.11.773458": {
+      "first_seen": "2026-12-15",
+      "source": "bioRxiv",
+      "title": "LRTox: A Label-Relation-Aware Transformer for Interpretable Multi-Label Protein Toxicity Prediction",
+      "url": "https://doi.org/10.64898/2026.12.11.773458"
+    },
+    "doi:10.64898/2026.12.12.773618": {
+      "first_seen": "2026-12-15",
+      "source": "bioRxiv",
+      "title": "Surface-Aware Deep Learning of Hydration Thermodynamics Across Antibody Conformations",
+      "url": "https://doi.org/10.64898/2026.12.12.773618"
     }
   }
 }
