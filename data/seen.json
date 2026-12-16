@@ -318,6 +318,12 @@
       "title": "Protein language model aided library generation for discovery of affinity peptides targeting the respiratory syncytial virus F protein",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1369703X26003748"
     },
+    "doi:10.1016/j.biochi.2026.12.011": {
+      "first_seen": "2026-12-16",
+      "source": "PubMed",
+      "title": "Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192834/"
+    },
     "doi:10.1016/j.bioorg.2026.110799": {
       "first_seen": "2026-11-20",
       "source": "Bioorganic Chemistry",
@@ -1572,6 +1578,12 @@
       "title": "DeepGVS: a bimodal deep learning framework integrating coding-sequence and protein-structural representations for virulence factor prediction",
       "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag698/8826177"
     },
+    "doi:10.1093/bioinformatics/btag703": {
+      "first_seen": "2026-12-16",
+      "source": "Bioinformatics",
+      "title": "On the Compressibility of Domain-Specific AlphaFold Models: A Case Study in MHC-Peptide Structure Prediction",
+      "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag703/9244768"
+    },
     "doi:10.1093/bioinformatics/btag710": {
       "first_seen": "2026-09-29",
       "source": "Bioinformatics",
@@ -2364,6 +2376,12 @@
       "title": "What does domain-specific pretraining buy? A 170,000-parameter plant peptide language model against the ESM-2 scaling curve",
       "url": "https://doi.org/10.64898/2026.10.19.760098"
     },
+    "doi:10.64898/2026.10.19.760131": {
+      "first_seen": "2026-12-16",
+      "source": "bioRxiv",
+      "title": "Machine Learning-Guided Screening and Molecular Modeling for the Identification of Potential PRMT5 Inhibitors in Cancer",
+      "url": "https://doi.org/10.64898/2026.10.19.760131"
+    },
     "doi:10.64898/2026.10.20.760553": {
       "first_seen": "2026-10-26",
       "source": "bioRxiv",
@@ -2909,6 +2927,24 @@
       "source": "bioRxiv",
       "title": "Surface-Aware Deep Learning of Hydration Thermodynamics Across Antibody Conformations",
       "url": "https://doi.org/10.64898/2026.12.12.773618"
+    },
+    "doi:10.64898/2026.12.14.773747": {
+      "first_seen": "2026-12-16",
+      "source": "bioRxiv",
+      "title": "Calibrated Drug - Target Interaction Prediction via Frozen Chemical and Protein Foundation Models",
+      "url": "https://doi.org/10.64898/2026.12.14.773747"
+    },
+    "doi:10.64898/2026.12.14.773857": {
+      "first_seen": "2026-12-16",
+      "source": "bioRxiv",
+      "title": "Protein language models do not share a universal latent space geometry",
+      "url": "https://doi.org/10.64898/2026.12.14.773857"
+    },
+    "doi:10.64898/2026.12.14.773951": {
+      "first_seen": "2026-12-16",
+      "source": "bioRxiv",
+      "title": "De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation",
+      "url": "https://doi.org/10.64898/2026.12.14.773951"
     }
   }
 }

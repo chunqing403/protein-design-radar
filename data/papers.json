@@ -1401,6 +1401,34 @@
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1369703X26003748"
     },
+    "doi:10.1016/j.biochi.2026.12.011": {
+      "abstract": "Protein solubility is a key characteristic essential to recombinant protein production, structure elucidation, and therapeutic and industrial biotechnology applications. Solubility-related factors include protein sequence, folding energetics, conformational dynamics, aggregation mechanisms, and cellular environments. This primer focuses on the development of protein solubility engineering techniques, ranging from empirical optimization of expression and formulation conditions to rational redesign, directed evolution, computational prediction, protein engineering with the help of Artificial Intelligence (AI), and de novo protein design. The key strategies covered are solvent engineering, fusion-assisted expression, molecular chaperone systems, sequence optimization, structural modification, molecular dynamics simulations, machine learning prediction, and generative protein design. Environmental and formulation strategies enhance protein-solvent interactions and stability, while genetic and structural engineering enable permanent optimization of the protein sequence to achieve higher levels of protein folding and soluble expression. Combining protein design algorithms with synthetic biology, robotics, and an automated design-build-test-learn (DBTL) cycle is creating a new era of autonomous protein design. Synergistic integration of protein language models, molecular simulations, synthetic biology, and automation will be necessary to enable future protein design of highly soluble, stable, functional, manufacturable proteins beyond natural evolutionary capabilities.",
+      "authors": [
+        "Shad M",
+        "Din SU",
+        "Usman M"
+      ],
+      "doi": "10.1016/j.biochi.2026.12.011",
+      "first_seen": "2026-12-16",
+      "published": "2026 Dec 15",
+      "reasons": [
+        "protein design",
+        "de novo protein",
+        "protein engineering",
+        "protein language model",
+        "directed evolution",
+        "AI-driven"
+      ],
+      "source": "PubMed",
+      "source_id": "43192834",
+      "title": "Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design.",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics",
+        "Experimental validation"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192834/"
+    },
     "doi:10.1016/j.bioorg.2026.110799": {
       "abstract": "",
       "authors": [
@@ -6928,6 +6956,40 @@
       ],
       "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag698/8826177"
     },
+    "doi:10.1093/bioinformatics/btag703": {
+      "abstract": "Abstract Motivation Large protein structure prediction models such as AlphaFold 2 rely on extensive parameterization and Multiple Sequence Alignment (MSA) data, resulting in substantial computational costs. However, for structurally hyper-conserved protein families such as Major Histocompatibility Complex (MHC) proteins, much of this complexity may be unnecessary. We investigate whether domain-specific models can be substantially compressed while retaining high prediction accuracy. Results We introduce MHC-Fine Light, a compressed and lightweight model derived from MHC-Fine. By progressively noising MSA inputs, reducing MSA activations, and introducing skip connections, we developed a model that is fully independent of MSA data while maintaining strong predictive performance. Further reduction of the number of Evoformer blocks produced substantial computational gains. MHC-Fine Light reduces inference time by 50%, achieves a median peptide C α RMSD of 1.136 Å, and produces 79.49% of predictions with an RMSD below 2 Å. These results demonstrate that heavily compressed, domain-specific models can preserve high structural accuracy while substantially reducing computational requirements. Availability and implementation Code and model weights are available via Zenodo ( https://doi.org/10.5281/zenodo.19688392 ) and the repository on Bitbucket ( https://bitbucket.org/abc-group/mhc-fine/src/compressed/ ). Supplementary information Supplementary materials are available at Bioinformatics online.",
+      "authors": [
+        "Dmytro Kalitin",
+        "Fatemeh Aslan Beigi",
+        "Ernest Glukhov",
+        "Yimin Zhu",
+        "Darya Stepanenko",
+        "Veranika Averkava",
+        "George Jones",
+        "Carlos Simmerling",
+        "Sandor Vajda",
+        "Dzmitry Padhorny",
+        "Dima Kozakov"
+      ],
+      "doi": "10.1093/bioinformatics/btag703",
+      "first_seen": "2026-12-16",
+      "published": "2026-12-15",
+      "reasons": [
+        "structure prediction",
+        "AlphaFold",
+        "protein",
+        "peptide",
+        "sequence",
+        "structure"
+      ],
+      "source": "Bioinformatics",
+      "source_id": "10.1093/bioinformatics/btag703",
+      "title": "On the Compressibility of Domain-Specific AlphaFold Models: A Case Study in MHC-Peptide Structure Prediction",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag703/9244768"
+    },
     "doi:10.1093/bioinformatics/btag710": {
       "abstract": "Abstract Motivation The identification of compound–protein interactions (CPIs) is crucial in the early stages of drug discovery. However, machine-learning (ML)-based methods based on one- and two-dimensional representations cannot capture important geometric information on the binding sites of CPIs, which limits their predictive accuracy. Results We propose DESTIN (dual structure-guided estimation of substance–target interaction networks), an ML framework for CPI prediction on a genome-wide scale from the three-dimensional (3D) structures of compounds and proteins. We constructed compound feature vectors that spatially reflect stable 3D conformations from a quantum–chemical perspective by fine-tuning a 3D structure-based foundation model. Furthermore, we constructed protein feature vectors leveraging sequence-based structure representations and protein language models, even for proteins that do not have 3D structures determined experimentally. CPI prediction was performed using an integrative ML model on 3D structure-aware feature vectors for compounds and proteins. The effectiveness of the proposed model was validated via rigorous benchmark tests on practical scenarios. DESTIN exhibited good predictive performance, even for structurally complex and pharmacologically important membrane proteins. These results show that DESTIN is promising for various pharmaceutical applications. Availability All source code and data supporting this study are publicly available on GitHub and archived on Zenodo (https://doi.org/10.5281/zenodo.21759701). Supplementary information Supplementary data are available at Bioinformatics online.",
       "authors": [
@@ -10872,6 +10934,31 @@
       ],
       "url": "https://doi.org/10.64898/2026.10.19.760098"
     },
+    "doi:10.64898/2026.10.19.760131": {
+      "abstract": "Protein arginine methyltransferase 5 (PRMT5) is a promising anticancer target, yet existing inhibitors shown limited clinical efficacy. Here, we paired multi-omics pan-cancer profiling with a machine learning virtual screening pipeline. Bioinformatics analyses with TIMER3, GEPIA2, UALCAN/CPTAC, the Human Protein Atlas, cBioPortal, STRING and Enrichr revealed widespread of PRMT5 mRNA expression, protein abundance, survival, genetic alteration, immune infiltration and co-expression networks with tumor-specific prognostic impact in GBM, LGG and KIRC. A deep neural network screened about 1.5 million PubChem compounds and deep neural network reached a ROC-AUC = 0.9857 and prioritized three candidates, CID 44345182, CID 2794188 and CID 44345334. Subsequent molecular docking against PRMT5 (PDB ID: 4X61), ADMET filtering and toxicity prediction, and 100 ns molecular dynamics (MD) simulations identified CID 44345182 as the potential hit, similar the docking scores of -9.8 compared with -9.2 kcal/mol for the reference ligand in binding affinity and trajectory stability. These findings clarify the context-dependent roles of PRMT5 and further experiment validations are needed to establish CID 44345182 as a promising candidate.",
+      "authors": [
+        "Hossan, M. S.",
+        "Rafi, A. A.",
+        "Hagidok, D. D.",
+        "Kumer, A.",
+        "Al-Amin, R. A."
+      ],
+      "doi": "10.64898/2026.10.19.760131",
+      "first_seen": "2026-12-16",
+      "published": "2026-12-16",
+      "reasons": [
+        "stability",
+        "protein",
+        "binding"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.10.19.760131",
+      "title": "Machine Learning-Guided Screening and Molecular Modeling for the Identification of Potential PRMT5 Inhibitors in Cancer",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.10.19.760131"
+    },
     "doi:10.64898/2026.10.20.760553": {
       "abstract": "An important underlying requirement for deep learning models is the availability of large datasets, however, in sciences such as chemistry and biology, generating experimental data of sufficient size represents a significant bottleneck. In this work, we probed the extent and nature of limited input data, characterize how several protein language models (pLMs) learned on suboptimal datasets, and investigated augmentation approaches to improve predictive model performance. We found that narrowing the distribution of protein-protein complexes in a limited dataset permits an order-of-magnitude decrease in training dataset size, if a model is only expected to generalize to in-distribution data. Similar results were found in active learning (AL), where both in- and out-of-distribution Matthews Correlation Coefficient (MCC) showed a small but consistent increase upon augmentation of the training set with complexes produced by ESM-3, a generative pLM.",
       "authors": [
@@ -13421,6 +13508,102 @@
         "Binders and therapeutics"
       ],
       "url": "https://doi.org/10.64898/2026.12.12.773618"
+    },
+    "doi:10.64898/2026.12.14.773747": {
+      "abstract": "Computational prediction of drug - target interactions is now routine in early discovery, but the scores these models produce are reported as rankings rather than as probabilities, and their reliability as probabilities is almost never measured. This matters because a screening decision commits reagents and assay time against a predicted confidence, not against a rank. Here we propose AEGIS-DTI, which pairs two frozen foundation encoders, ChemBERTa for the drug SMILES string and ESM-2 for the protein sequence, with a supervised fusion head and a probability calibrator selected on validation data alone. On the BioSNAP benchmark it reaches a test AUROC of 0.924 under random pairing and retains 0.882 and 0.856 when no test drug, or no test protein, appears in the training set. The uncalibrated fusion backbone exceeds both baselines across all three protocols. Confidence degrades far faster than accuracy as the task becomes prospective: AUROC falls by 7.3% between the easiest and the hardest protocol while expected calibration error rises by 62%. Validation-only calibration removes 82%, 55% and 43% of that error while changing AUROC by less than 0.002. An explicit token-to-residue late-interaction variant, tested under the identical protocol, was outperformed by pooled fusion on every split.",
+      "authors": [
+        "Getahun, A. J.",
+        "Amangeldy, B.",
+        "Baigarayeva, Z.",
+        "Tasmurzayev, N.",
+        "Boltaboyeva, A.",
+        "Chang, E.",
+        "Maeda-Nishino, N.",
+        "Seepold, R.",
+        "Imanbek, B."
+      ],
+      "doi": "10.64898/2026.12.14.773747",
+      "first_seen": "2026-12-16",
+      "published": "2026-12-15",
+      "reasons": [
+        "ESM",
+        "foundation model",
+        "protein",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.14.773747",
+      "title": "Calibrated Drug - Target Interaction Prediction via Frozen Chemical and Protein Foundation Models",
+      "topics": [
+        "Structure generation",
+        "Sequence design",
+        "Protein language models",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.14.773747"
+    },
+    "doi:10.64898/2026.12.14.773857": {
+      "abstract": "Protein language models (PLMs) embed proteins as points in high-dimensional latent spaces that serve as input to many protein prediction tasks. However, whether PLMs trained on sequence, structure or both converge on a common representation of proteins is unknown. Here, we compare eleven latent spaces from five PLM families across six hominoid proteomes. Contrary to what is reported for large language models, we find that PLMs do not converge as model size increases: each pLM family organises proteins in its own geometry, sharing little beyond a global direction that separates structured from disordered proteins. Local neighbourhoods appear to converge, but this agreement reflects sequence homology: once detectable homologs are masked, neighbourhoods are as family-specific as the global geometry. PLMs therefore agree mainly on two signals: whether a protein is structured, and which proteins are its homologs. We exploit the agreement between the PLMs as a confidence signal when embeddings are used downstream, as in annotation transfer. Where pairwise sequence search finds no homologs, removing low-agreement transfers and combining PLMs both improve annotation transfer over the best single PLM. Our results suggest that the choice of PLM affects downstream predictions, and that combining PLMs extends annotation transfer into the remote-homology regime.",
+      "authors": [
+        "Xenos, A.",
+        "Stolz, B.",
+        "Borgwardt, K."
+      ],
+      "doi": "10.64898/2026.12.14.773857",
+      "first_seen": "2026-12-16",
+      "published": "2026-12-16",
+      "reasons": [
+        "protein language model",
+        "protein",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.14.773857",
+      "title": "Protein language models do not share a universal latent space geometry",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.14.773857"
+    },
+    "doi:10.64898/2026.12.14.773951": {
+      "abstract": "De novo protein design enables programmable molecular recognition, yet intrinsically disordered proteins (IDPs) remain challenging targets because they lack well-defined structural interfaces. -synuclein (Syn), a protein involved in synaptic vesicle regulation, undergoes pathological aggregation into amyloid fibrils associated with Parkinson's disease and related synucleinopathies. Selective stabilization of local conformational states offers a potential strategy for modulating amyloid assembly. Here, we use {beta}-strand augmentation as a design principle and the Syn segment encompassing the AS69-bound {beta}-hairpin core as a biologically informed template to generate miniproteins that inhibit fibril formation. Combining generative protein design with rapid cell-free expression and biolayer interferometry (BLI), we identified BB-6, a single-domain miniprotein with a dissociation constant (KD) of 60.1 nM for full-length Syn, from an initial panel of 24 designs. Flow-induced dispersion analysis (FIDA) independently supported recognition of full-length monomeric Syn in solution, yielding an apparent KD of 31 nM. Subsequent phage-display screening of 1,000 computationally designed miniproteins expanded the sequence and predicted scaffold diversity of the binder panel. Selected fragment crystallizable (Fc) fusions exhibited apparent single-digit nanomolar binding affinities. BB-6 and HS-31 retained nanomolar binding to the familial Parkinson's disease-associated A53T and E46K variants. Chemical protein footprinting and residue-resolved nuclear magnetic resonance (NMR) measurements supported recognition of the intended Syn region, while circular dichroism (CD) revealed binding-associated gains in ordered secondary structure. BB-6 exhibited low nonspecific binding in a baculovirus-particle enzyme-linked immunosorbent assay (BVP ELISA) in both His-tagged and Fc-fused formats. HS-31 displayed an apparent melting temperature of 76 {degrees}C, and BB-6 remained incompletely unfolded at 90 {degrees}C. Both miniproteins inhibited spontaneous aggregation at substoichiometric concentrations, reduced elongation-dominated seeded growth by more than 90% at equimolar concentrations relative to Syn monomer. Together, these findings demonstrate that biologically informed conformational templates, generative protein design and experimental optimization enable the engineering of high-affinity, thermally robust miniproteins that modulate the assembly of IDPs, providing a framework for targeting pathological protein aggregation.",
+      "authors": [
+        "Bachas, S.",
+        "Tran, V. Q.",
+        "Werner, S.",
+        "Collins, K. M.",
+        "Kunka, A.",
+        "Sangkhapreecha, P.",
+        "Calman, I.",
+        "lawton, a.",
+        "Nelliat, A.",
+        "Benjamin, D.",
+        "Lakomek, N.",
+        "Buell, A. K.",
+        "Hoyer, W.",
+        "Shaykhalishahi, H."
+      ],
+      "doi": "10.64898/2026.12.14.773951",
+      "first_seen": "2026-12-16",
+      "published": "2026-12-16",
+      "reasons": [
+        "protein design",
+        "de novo protein",
+        "de novo design",
+        "miniprotein",
+        "protein",
+        "enzyme"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.14.773951",
+      "title": "De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation",
+      "topics": [
+        "Binders and therapeutics",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.14.773951"
     }
   }
 }

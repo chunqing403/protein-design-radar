@@ -1,81 +1,73 @@
-# Protein Design Paper Radar - 2026-12-15
+# Protein Design Paper Radar - 2026-12-16
 
-Generated on 2026-12-15T19:39:32Z.
+Generated on 2026-12-16T11:50:58Z.
 
-Found 7 recommended papers.
+Found 6 recommended papers.
 
 ## Highlights
 
-### 1. Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.
+### 1. Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design.
 
 - **Status:** NEW | **Source:** PubMed | **Date:** 2026 Dec 15
-- **Authors:** Weiß M, Heit AL, Milles LF et al.
-- **Topics:** Structure generation
-- **Why it matched:** protein design, de novo design, folding, stability, protein, sequence
-- **Link:** https://pubmed.ncbi.nlm.nih.gov/43187596/
-- **DOI:** 10.1021/acsnano.6c14783
+- **Authors:** Shad M, Din SU, Usman M
+- **Topics:** Protein language models, Binders and therapeutics, Experimental validation
+- **Why it matched:** protein design, de novo protein, protein engineering, protein language model, directed evolution, AI-driven
+- **Link:** https://pubmed.ncbi.nlm.nih.gov/43192834/
+- **DOI:** 10.1016/j.biochi.2026.12.011
 
-Protein design has made it possible to generate stable structures with high accuracy, but the principles that determine how designed proteins fold and respond to force remain less understood. Repeat proteins provide a powerful test case because their stability is distributed across modular structural units and nearest-neighbor interfaces rather than...
+Protein solubility is a key characteristic essential to recombinant protein production, structure elucidation, and therapeutic and industrial biotechnology applications. Solubility-related factors include protein sequence, folding energetics, conformational dynamics, aggregation mechanisms, and cellular environments. This primer focuses on the development...
 
-### 2. Inverse Folding with Assignment Flow Matching
+### 2. De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation
 
-- **Status:** NEW | **Source:** arXiv | **Date:** 2026-12-14
-- **Authors:** François Rozet, David Narganes-Carlon, Flaviu Cipcigan
-- **Topics:** Structure generation, Sequence design, Enzymes and function
-- **Why it matched:** inverse folding, flow matching, folding, protein, sequence
-- **Link:** http://arxiv.org/abs/2612.22708v1
+- **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-12-16
+- **Authors:** Bachas, S., Tran, V. Q., Werner, S. et al.
+- **Topics:** Binders and therapeutics, Enzymes and function, Experimental validation
+- **Why it matched:** protein design, de novo protein, de novo design, miniprotein, protein, enzyme
+- **Link:** https://doi.org/10.64898/2026.12.14.773951
+- **DOI:** 10.64898/2026.12.14.773951
 
-Inverse folding is the task of designing protein sequences compatible with a given backbone and molecular environment. Leading approaches choose residues autoregressively, in a number of steps that grows with sequence length. In this work, we introduce InverseFlow, a message-passing neural network that updates all residues in parallel through continuous...
+De novo protein design enables programmable molecular recognition, yet intrinsically disordered proteins (IDPs) remain challenging targets because they lack well-defined structural interfaces. -synuclein (Syn), a protein involved in synaptic vesicle regulation, undergoes pathological aggregation into amyloid fibrils associated with Parkinson's disease and...
 
-### 3. Interpretable determinants of protein thermostability in protein design and foundation models
+### 3. On the Compressibility of Domain-Specific AlphaFold Models: A Case Study in MHC-Peptide Structure Prediction
 
-- **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-12-14
-- **Authors:** Hameedi, M. A., Martinez, Z. A., Schaus, L. et al.
-- **Topics:** Protein language models
-- **Why it matched:** protein design, foundation model, protein, sequence
-- **Link:** https://doi.org/10.64898/2026.12.11.773404
-- **DOI:** 10.64898/2026.12.11.773404
+- **Status:** NEW | **Source:** Bioinformatics | **Date:** 2026-12-15
+- **Authors:** Dmytro Kalitin, Fatemeh Aslan Beigi, Ernest Glukhov et al.
+- **Topics:** Binders and therapeutics
+- **Why it matched:** structure prediction, AlphaFold, protein, peptide, sequence, structure
+- **Link:** https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag703/9244768
+- **DOI:** 10.1093/bioinformatics/btag703
 
-Protein thermostability is determined by favourable and unfavourable structural and sequence interactions. Protein machine-learning models have demonstrably learned these thermostabilizing interactions, as they can generate stable proteins. Such interactions may be superimposed with other, unrelated protein concepts within the latent representations of...
+Abstract Motivation Large protein structure prediction models such as AlphaFold 2 rely on extensive parameterization and Multiple Sequence Alignment (MSA) data, resulting in substantial computational costs. However, for structurally hyper-conserved protein families such as Major Histocompatibility Complex (MHC) proteins, much of this complexity may be...
 
-### 4. Surface-Aware Deep Learning of Hydration Thermodynamics Across Antibody Conformations
+### 4. Calibrated Drug - Target Interaction Prediction via Frozen Chemical and Protein Foundation Models
 
 - **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-12-15
-- **Authors:** Kim, N., Sastry, S., Kim, S. et al.
-- **Topics:** Binders and therapeutics
-- **Why it matched:** deep learning, protein, antibody, structure
-- **Link:** https://doi.org/10.64898/2026.12.12.773618
-- **DOI:** 10.64898/2026.12.12.773618
+- **Authors:** Getahun, A. J., Amangeldy, B., Baigarayeva, Z. et al.
+- **Topics:** Structure generation, Sequence design, Protein language models, Experimental validation
+- **Why it matched:** ESM, foundation model, protein, sequence
+- **Link:** https://doi.org/10.64898/2026.12.14.773747
+- **DOI:** 10.64898/2026.12.14.773747
 
-Solvent structure and thermodynamics fundamentally shape protein recognition, yet characterizing these properties across conformational ensembles remains computationally expensive. Grid Inhomogeneous Solvation Theory (GIST) computes voxel-wise solvation thermodynamics from explicit-solvent molecular dynamics, but its cost prevents high-throughput use across...
+Computational prediction of drug - target interactions is now routine in early discovery, but the scores these models produce are reported as rankings rather than as probabilities, and their reliability as probabilities is almost never measured. This matters because a screening decision commits reagents and assay time against a predicted confidence, not...
 
-### 5. Structural Plausibility Without Binding Specificity: Limits of AI-Based Antibody-Antigen Structure Prediction Confidence Scores
+### 5. Protein language models do not share a universal latent space geometry
 
-- **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-12-15
-- **Authors:** Smorodina, E., Ali, M., Kropivsek Brumat, K. et al.
-- **Topics:** Binders and therapeutics
-- **Why it matched:** structure prediction, antibody, binding, structure
-- **Link:** https://doi.org/10.64898/2026.03.02.709004
-- **DOI:** 10.64898/2026.03.02.709004
-
-AI-based structure prediction could accelerate antibody discovery, but only if models distinguish cognate interactions from structurally plausible mismatches. Here we establish a model- and antibody-format-agnostic framework for benchmarking cognate antibody-antigen identification and apply it to AlphaFold3 (AF3), Boltz-2 and Chai-1. The framework...
-
-### 6. LRTox: A Label-Relation-Aware Transformer for Interpretable Multi-Label Protein Toxicity Prediction
-
-- **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-12-14
-- **Authors:** Wang, Z., Zhang, H., Zhao, Z. et al.
+- **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-12-16
+- **Authors:** Xenos, A., Stolz, B., Borgwardt, K.
 - **Topics:** Protein language models
-- **Why it matched:** transformer, protein, sequence
-- **Link:** https://doi.org/10.64898/2026.12.11.773458
-- **DOI:** 10.64898/2026.12.11.773458
+- **Why it matched:** protein language model, protein, sequence, structure
+- **Link:** https://doi.org/10.64898/2026.12.14.773857
+- **DOI:** 10.64898/2026.12.14.773857
 
-Motivation: Accurate protein toxicity prediction supports biosafety assessment and bioactive-molecule screening. However, most existing predictors formulate the task as binary or mutually exclusive single-label classification, failing to characterize multi-functional toxins under long-tailed label distributions and inter-label dependencies. Results: We...
+Protein language models (PLMs) embed proteins as points in high-dimensional latent spaces that serve as input to many protein prediction tasks. However, whether PLMs trained on sequence, structure or both converge on a common representation of proteins is unknown. Here, we compare eleven latent spaces from five PLM families across six hominoid proteomes....
 
-### 7. Retraction notice to "PFmulDL: a novel strategy enabling multi-class and multi-label protein function annotation by integrating diverse deep learning methods" [Computers in Biology and Medicine 145 (2022) 105465]
+### 6. Machine Learning-Guided Screening and Molecular Modeling for the Identification of Potential PRMT5 Inhibitors in Cancer
 
-- **Status:** NEW | **Source:** Computers in Biology and Medicine | **Date:** 2026-12
-- **Authors:** Weiqi Xia, Lingyan Zheng, Jiebin Fang et al.
-- **Topics:** Enzymes and function
-- **Why it matched:** deep learning, protein
-- **Link:** https://linkinghub.elsevier.com/retrieve/pii/S0010482526007146
-- **DOI:** 10.1016/j.compbiomed.2026.112139
+- **Status:** NEW | **Source:** bioRxiv | **Date:** 2026-12-16
+- **Authors:** Hossan, M. S., Rafi, A. A., Hagidok, D. D. et al.
+- **Topics:** Binders and therapeutics
+- **Why it matched:** stability, protein, binding
+- **Link:** https://doi.org/10.64898/2026.10.19.760131
+- **DOI:** 10.64898/2026.10.19.760131
+
+Protein arginine methyltransferase 5 (PRMT5) is a promising anticancer target, yet existing inhibitors shown limited clinical efficacy. Here, we paired multi-omics pan-cancer profiling with a machine learning virtual screening pipeline. Bioinformatics analyses with TIMER3, GEPIA2, UALCAN/CPTAC, the Human Protein Atlas, cBioPortal, STRING and Enrichr...

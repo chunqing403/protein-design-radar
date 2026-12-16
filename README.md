@@ -7,28 +7,27 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-15** (`2026-12-15T19:39:32Z`)
+Updated: **2026-12-16** (`2026-12-16T11:50:58Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Surface-Aware Deep Learning of Hydration Thermodynamics Across Antibody Conformations](https://doi.org/10.64898/2026.12.12.773618)<br><sub>Kim, N., Sastry, S., Kim, S. et al.</sub> | bioRxiv<br>2026-12-15 | Binders and therapeutics |
-| 2 | [Structural Plausibility Without Binding Specificity: Limits of AI-Based Antibody-Antigen Structure Prediction Confidence Scores](https://doi.org/10.64898/2026.03.02.709004)<br><sub>Smorodina, E., Ali, M., Kropivsek Brumat, K. et al.</sub> | bioRxiv<br>2026-12-15 | Binders and therapeutics |
-| 3 | [Inverse Folding with Assignment Flow Matching](http://arxiv.org/abs/2612.22708v1)<br><sub>François Rozet, David Narganes-Carlon, Flaviu Cipcigan</sub> | arXiv<br>2026-12-14 | Structure generation, Sequence design, Enzymes and function |
-| 4 | [Interpretable determinants of protein thermostability in protein design and foundation models](https://doi.org/10.64898/2026.12.11.773404)<br><sub>Hameedi, M. A., Martinez, Z. A., Schaus, L. et al.</sub> | bioRxiv<br>2026-12-14 | Protein language models |
-| 5 | [LRTox: A Label-Relation-Aware Transformer for Interpretable Multi-Label Protein Toxicity Prediction](https://doi.org/10.64898/2026.12.11.773458)<br><sub>Wang, Z., Zhang, H., Zhao, Z. et al.</sub> | bioRxiv<br>2026-12-14 | Protein language models |
-| 6 | [Retraction notice to "PFmulDL: a novel strategy enabling multi-class and multi-label protein function annotation by integrating diverse deep learning methods" [Computers in Biology and Medicine 145 (2022) 105465]](https://linkinghub.elsevier.com/retrieve/pii/S0010482526007146)<br><sub>Weiqi Xia, Lingyan Zheng, Jiebin Fang et al.</sub> | Computers in Biology and Medicine<br>2026-12 | Enzymes and function |
-| 7 | [Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.](https://pubmed.ncbi.nlm.nih.gov/43187596/)<br><sub>Weiß M, Heit AL, Milles LF et al.</sub> | PubMed<br>2026 Dec 15 | Structure generation |
+| 1 | [De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation](https://doi.org/10.64898/2026.12.14.773951)<br><sub>Bachas, S., Tran, V. Q., Werner, S. et al.</sub> | bioRxiv<br>2026-12-16 | Binders and therapeutics, Enzymes and function, Experimental validation |
+| 2 | [Protein language models do not share a universal latent space geometry](https://doi.org/10.64898/2026.12.14.773857)<br><sub>Xenos, A., Stolz, B., Borgwardt, K.</sub> | bioRxiv<br>2026-12-16 | Protein language models |
+| 3 | [Machine Learning-Guided Screening and Molecular Modeling for the Identification of Potential PRMT5 Inhibitors in Cancer](https://doi.org/10.64898/2026.10.19.760131)<br><sub>Hossan, M. S., Rafi, A. A., Hagidok, D. D. et al.</sub> | bioRxiv<br>2026-12-16 | Binders and therapeutics |
+| 4 | [Calibrated Drug - Target Interaction Prediction via Frozen Chemical and Protein Foundation Models](https://doi.org/10.64898/2026.12.14.773747)<br><sub>Getahun, A. J., Amangeldy, B., Baigarayeva, Z. et al.</sub> | bioRxiv<br>2026-12-15 | Structure generation, Sequence design, Protein language models, Experimental validation |
+| 5 | [On the Compressibility of Domain-Specific AlphaFold Models: A Case Study in MHC-Peptide Structure Prediction](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag703/9244768)<br><sub>Dmytro Kalitin, Fatemeh Aslan Beigi, Ernest Glukhov et al.</sub> | Bioinformatics<br>2026-12-15 | Binders and therapeutics |
+| 6 | [Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design.](https://pubmed.ncbi.nlm.nih.gov/43192834/)<br><sub>Shad M, Din SU, Usman M</sub> | PubMed<br>2026 Dec 15 | Protein language models, Binders and therapeutics, Experimental validation |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 116 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 117 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 49 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 135 |
-| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 86 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 137 |
+| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 89 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 23 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 8 |
 | [General / 综合](#paper-category-general) | 51 |
@@ -36,8 +35,9 @@ Updated: **2026-12-15** (`2026-12-15T19:39:32Z`)
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (116)
+#### Structure Generation / 结构生成 (117)
 
+- [Calibrated Drug - Target Interaction Prediction via Frozen Chemical and Protein Foundation Models](https://doi.org/10.64898/2026.12.14.773747) (bioRxiv, 2026-12-15; first seen 2026-12-16; Structure generation, Sequence design, Protein language models, Experimental validation)
 - [Inverse Folding with Assignment Flow Matching](http://arxiv.org/abs/2612.22708v1) (arXiv, 2026-12-14; first seen 2026-12-15; Structure generation, Sequence design, Enzymes and function)
 - [Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.](https://pubmed.ncbi.nlm.nih.gov/43187596/) (PubMed, 2026 Dec 15; first seen 2026-12-15; Structure generation)
 - [Protein language models reveal a conserved evolutionary mechanism of thermal adaptation in TIM-barrel glycoside hydrolases](https://www.nature.com/articles/s41598-026-83998-y) (Sci Rep, 2026-12-12; first seen 2026-12-13; Structure generation, Protein language models, Enzymes and function, Experimental validation)
@@ -209,8 +209,10 @@ Updated: **2026-12-15** (`2026-12-15T19:39:32Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (135)
+#### Protein Language Models / 蛋白质语言模型 (137)
 
+- [Protein language models do not share a universal latent space geometry](https://doi.org/10.64898/2026.12.14.773857) (bioRxiv, 2026-12-16; first seen 2026-12-16; Protein language models)
+- [Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design.](https://pubmed.ncbi.nlm.nih.gov/43192834/) (PubMed, 2026 Dec 15; first seen 2026-12-16; Protein language models, Binders and therapeutics, Experimental validation)
 - [Interpretable determinants of protein thermostability in protein design and foundation models](https://doi.org/10.64898/2026.12.11.773404) (bioRxiv, 2026-12-14; first seen 2026-12-15; Protein language models)
 - [LRTox: A Label-Relation-Aware Transformer for Interpretable Multi-Label Protein Toxicity Prediction](https://doi.org/10.64898/2026.12.11.773458) (bioRxiv, 2026-12-14; first seen 2026-12-15; Protein language models)
 - [A Traceable Workflow Using a Protein Language Model for Prospective Antimicrobial Peptide Optimization and Mechanistic Characterization.](https://pubmed.ncbi.nlm.nih.gov/43182778/) (PubMed, 2026 Dec 14; first seen 2026-12-14; Protein language models, Binders and therapeutics, Enzymes and function, Experimental validation)
@@ -348,10 +350,13 @@ Updated: **2026-12-15** (`2026-12-15T19:39:32Z`)
 - [Evaluating Protein Language Model Embeddings for Viral Clade Assignment.](https://pubmed.ncbi.nlm.nih.gov/42011844/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Protein language models)
 
 <a id="paper-category-binders-and-therapeutics"></a>
-#### Binders & Therapeutics / 结合蛋白与治疗 (86)
+#### Binders & Therapeutics / 结合蛋白与治疗 (89)
 
-- [Surface-Aware Deep Learning of Hydration Thermodynamics Across Antibody Conformations](https://doi.org/10.64898/2026.12.12.773618) (bioRxiv, 2026-12-15; first seen 2026-12-15; Binders and therapeutics)
+- [De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation](https://doi.org/10.64898/2026.12.14.773951) (bioRxiv, 2026-12-16; first seen 2026-12-16; Binders and therapeutics, Enzymes and function, Experimental validation)
+- [Machine Learning-Guided Screening and Molecular Modeling for the Identification of Potential PRMT5 Inhibitors in Cancer](https://doi.org/10.64898/2026.10.19.760131) (bioRxiv, 2026-12-16; first seen 2026-12-16; Binders and therapeutics)
+- [On the Compressibility of Domain-Specific AlphaFold Models: A Case Study in MHC-Peptide Structure Prediction](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag703/9244768) (Bioinformatics, 2026-12-15; first seen 2026-12-16; Binders and therapeutics)
 - [Structural Plausibility Without Binding Specificity: Limits of AI-Based Antibody-Antigen Structure Prediction Confidence Scores](https://doi.org/10.64898/2026.03.02.709004) (bioRxiv, 2026-12-15; first seen 2026-12-15; Binders and therapeutics)
+- [Surface-Aware Deep Learning of Hydration Thermodynamics Across Antibody Conformations](https://doi.org/10.64898/2026.12.12.773618) (bioRxiv, 2026-12-15; first seen 2026-12-15; Binders and therapeutics)
 - [Sequence-Clustered Active Learning Accelerates AlphaFold-Based Mapping of Peptide-Binding Epitopes](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03275/5483925/Sequence-Clustered-Active-Learning-Accelerates) (Journal of Chemical Information and Modeling, 2026-12-09; first seen 2026-12-10; Binders and therapeutics)
 - [RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag922/9201794) (Bioinformatics, 2026-12-08; first seen 2026-12-09; Binders and therapeutics, Enzymes and function, Experimental validation)
 - [De novo design of protein binders against scorpion toxins with Claude](https://doi.org/10.64898/2026.11.29.770019) (bioRxiv, 2026-12-08; first seen 2026-12-09; Binders and therapeutics, Experimental validation)
@@ -533,7 +538,7 @@ Updated: **2026-12-15** (`2026-12-15T19:39:32Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-15](outputs/daily/2026-12-15.md)
+- [Daily report for 2026-12-16](outputs/daily/2026-12-16.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->
