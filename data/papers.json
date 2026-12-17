@@ -4703,6 +4703,37 @@
       ],
       "url": "https://pubs.acs.org/jctcce/article/doi/10.1021/acs.jctc.6c01861/5474389/EnsemblePAE-A-PAE-Guided-Structure-Based-Model-for"
     },
+    "doi:10.1021/acs.jctc.6c01926": {
+      "abstract": "Abstract Binding kinetics are crucial for antibody function, shaping pharmacokinetics and in vivo efficacy beyond what equilibrium affinity captures. We present “Metadynamics-Anchored Hybrid Learning for Engineering off-Rates (MAHLER)″, a fully open-source machine learning/physics hybrid method that predicts relative antibody-antigen residence times at scale. Incorporating inverse-folding models into molecular dynamics simulations, MAHLER shows first-in-class screening-grade accuracy in calculating relative antibody-antigen dissociation kinetics across a family of point mutants. After initial antigen-specific setup, each prediction takes only 4 min on a single NVIDIA A100 GPU, compared to days even with already enhanced molecular dynamics simulations. This provides practical kinetics-aware complement to current computational design approaches that focus primarily on binding affinity for antibody-antigen complexes.",
+      "authors": [
+        "Da Teng",
+        "Mary Pitman",
+        "Punit K. Jha",
+        "Amogh Sood",
+        "Dominic Rufa",
+        "Kevin Ryczko",
+        "Andrea Bortolato",
+        "Pratyush Tiwary"
+      ],
+      "doi": "10.1021/acs.jctc.6c01926",
+      "first_seen": "2026-12-17",
+      "published": "2026-12-16",
+      "reasons": [
+        "inverse folding",
+        "folding",
+        "antibody",
+        "binding"
+      ],
+      "source": "Journal of Chemical Theory and Computation",
+      "source_id": "10.1021/acs.jctc.6c01926",
+      "title": "MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody–Antigen Kinetics",
+      "topics": [
+        "Sequence design",
+        "Binders and therapeutics",
+        "Enzymes and function"
+      ],
+      "url": "https://pubs.acs.org/jctcce/article/doi/10.1021/acs.jctc.6c01926/5495652/MAHLER-Integrating-Metadynamics-and-Inverse"
+    },
     "doi:10.1021/acs.jproteome.6c00302": {
       "abstract": "Large-scale proteomics relies heavily on target-decoy competition for false discovery rate estimation in peptide identification, and the performance of this strategy depends strongly on the design of the decoy database. Classical generators such as reversal and shuffling remain widely used. Here, we introduce the first protein language model-based (PLM) decoy generation for peptide identification and benchmark it against classical strategies. We evaluate these approaches using three complementary quality-control layers: sequence-based separability, search-engine-agnostic spectral-space diagnostics, and end-to-end mass spectrometry benchmarks, including pipelines with rescoring. Across these analyses, PLM-based decoys are harder for sequence-only neural networks to distinguish than most classical generators, suggesting fewer obvious sequence-level artifacts. However, this signal is only weakly informative for search performance. Spectral diagnostics further show that short peptides occupy a particularly crowded target-decoy space and are therefore especially prone to local collisions across all generators. In full search pipelines, reverse decoys remain a strong baseline, and current PLM-based generators do not yet provide a clear overall advantage. We therefore view PLM-based decoys not as universal replacements for reverse decoys but as tunable tools for benchmarking, diagnostics, stress testing, and future adaptive decoy optimization, with increasing value as search models become more expressive.",
       "authors": [
@@ -6258,6 +6289,35 @@
         "Binders and therapeutics"
       ],
       "url": "https://www.nature.com/articles/s42003-026-11388-1"
+    },
+    "doi:10.1038/s42256-026-01344-3": {
+      "abstract": "",
+      "authors": [
+        "Lingdong Shen",
+        "Linlin Chao",
+        "Tang Liu",
+        "Qi Liu",
+        "Guowei Zhou",
+        "Hao Wang",
+        "Xinyue Dong",
+        "Tianhong Li",
+        "Xiaoming Zhang",
+        "Jinren Ni"
+      ],
+      "doi": "10.1038/s42256-026-01344-3",
+      "first_seen": "2026-12-17",
+      "published": "2026-12-16",
+      "reasons": [
+        "protein language model",
+        "protein"
+      ],
+      "source": "Nat Mach Intell",
+      "source_id": "10.1038/s42256-026-01344-3",
+      "title": "From implicit learning to explicit structural constraints for efficient protein language modeling",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://www.nature.com/articles/s42256-026-01344-3"
     },
     "doi:10.1038/s43588-026-01010-z": {
       "abstract": "Protein language models, as well as models that incorporate structural information or homologous sequences, estimate the sequence likelihood p(sequence), which reflects the protein fitness landscape and is commonly used in mutation effect prediction and protein design. It is widely believed in deep learning field that larger models perform better across tasks. However, for fitness prediction, language model performance declines beyond a certain size, raising concerns about their scalability. Here we showed that model size, training dataset and stochastic elements can bias the predicted p(sequence) away from real fitness. Model performance on fitness prediction depends on how well p(sequence) matches evolutionary patterns in homologs, which is best achieved at a moderate p(sequence) level for most proteins. At extreme predicted wild-type sequence likelihoods, models predict uniformly low or high likelihoods for nearly all mutations, failing to reflect the real fitness landscape. Notably, larger models tend to predict proteins with higher p(sequence), which may exceed the moderate range and thus reduce performance. Our findings clarify the scaling behavior of protein models on fitness prediction and provide practical guidelines for their application and future development.",
@@ -13604,6 +13664,84 @@
         "Experimental validation"
       ],
       "url": "https://doi.org/10.64898/2026.12.14.773951"
+    },
+    "doi:10.64898/2026.12.14.774042": {
+      "abstract": "Large language model agents could extract cyclic peptide structures and their measured properties from documents. In journal articles, a rich but varied source, assigning a value to its complete structure often requires reading a drawing, a sequence and a substitution table together. Error feedback shows an evolving agent where an output is wrong, not how the source should have been read. We examined this limit on a 54-article CycPeptMPDB benchmark. Within four rounds on the evaluation set, error-driven self-evolution extracted 95% of permeability values and 99% of machine-readable structures correctly, but stalled at about half for structures interpreted from documents, and further workflow refinement did not move it. Expert-Guided Adaptive Context closes this gap: an expert's explanations of errors in seven articles are condensed into eight short procedural rules, and the agent gives each article only those that fit its evidence. Compared with workflow refinement using the same models, the expert-guided branch raised accuracy on these structures to 90%, including on articles the expert had not reviewed, and in a controlled re-run, a rule acted as a criterion for choosing among the model's candidates. On ten new articles, the final pipeline extracted 97% of structures correctly; it extended to solubility and, with two further rules, to stability data. Verifying the benchmark against its sources exposed errors in 119 CycPeptMPDB entries; most structure errors kept the molecular formula and recurred across series, like the misreadings the rules correct. Here, error feedback supported locating and transcribing data; expert guidance helped interpret structures.",
+      "authors": [
+        "Chen, Y.",
+        "Ding, X.",
+        "Ren, F.",
+        "Zhavoronkov, A.",
+        "Ding, X."
+      ],
+      "doi": "10.64898/2026.12.14.774042",
+      "first_seen": "2026-12-17",
+      "published": "2026-12-16",
+      "reasons": [
+        "stability",
+        "peptide",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.14.774042",
+      "title": "Large language model agents with adaptive expert context for extracting cyclic peptide structures and properties",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.14.774042"
+    },
+    "doi:10.64898/2026.12.15.774151": {
+      "abstract": "Protein language models represent a protein sequence as an ordered set of vectors, one per amino acid. To compare proteins, these sets are often aggregated into a single vector, which is easier to use but may discard useful information. We compare aggregation methods that progressively retain more information: a pooled vector, a few representative vectors, an unordered distribution of the embeddings, and the complete set compared by alignment (dynamic time warping, DTW). We evaluated these methods using the last layer of ESM-2, ProtT5 and ESM C 600M, which is the usual choice, and each of the other layers, on three datasets: the separation of universal single-copy genes from 23 bacterial genomes into families, homology search on SCOPe40, and the correlation with structural and sequence similarity on four proteomes. Using the last layer, only DTW comes close to structural tools: with ProtT5, it reaches a mean sensitivity of 0.48 on SCOPe40, where Foldseek obtains 0.50, while pooled vectors reach at most 0.23. An intermediate layer greatly improves every aggregation method: the sensitivity of average pooling is multiplied by 2.1 to 12.1. DTW remains the best method and reaches the level of Foldseek (0.53 with ProtT5). On the three datasets, changing the aggregation method or the layer improves the results and combining both improves them further. Changing the layer costs nothing, whereas DTW needs about 6 000 times more operations than pooling. The layer therefore matters as much as the aggregation method, and should be chosen and reported with the same care.",
+      "authors": [
+        "Breton, H.",
+        "Szafranski, M.",
+        "Gautreau, G.",
+        "Ambroise, C."
+      ],
+      "doi": "10.64898/2026.12.15.774151",
+      "first_seen": "2026-12-17",
+      "published": "2026-12-16",
+      "reasons": [
+        "protein language model",
+        "ESM",
+        "protein",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.15.774151",
+      "title": "Pooling and layer choice in protein language models: a case study on homology",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.15.774151"
+    },
+    "doi:10.64898/2026.12.15.774220": {
+      "abstract": "The success of Nuclear Magnetic Resonance (NMR) spectroscopy for studying molecular structure, dynamics and interactions hinges on the ability to resolve the signals of individual atoms. In Magic-Angle Spinning (MAS) protein NMR, 1H detection improves sensitivity over the traditional 13C detection, but the broad 1H linewidths represent a significant challenge for resolution. Very high MAS frequencies ([≥] 100 kHz) enhance resolution, but can only be performed with very small sample amounts, which leads to a large sensitivity penalty. In this work, we demonstrate that a Convolutional Neural Network (CNN) is able to generate high-resolution spectra, reminiscent of those acquired at very high MAS frequency, from spectra collected at two lower MAS frequencies, which can be achieved with larger sample amounts and, thus, high sensitivity. Experimentally determined MAS-dependencies of linewidths shed light on different contributions to linewidths, and serves as a basis for training the CNN. Applications to several protonated and deuterated proteins up to 39 kDa in monomer size show large gains in sensitivity and spectral resolution and delineate the applicability of the approach.",
+      "authors": [
+        "Napoli, F.",
+        "Eck, A.",
+        "Bojan Sellam, N.",
+        "Pintacuda, G.",
+        "Bronstein, A. M.",
+        "Tatman, B. P.",
+        "Schanda, P."
+      ],
+      "doi": "10.64898/2026.12.15.774220",
+      "first_seen": "2026-12-17",
+      "published": "2026-12-16",
+      "reasons": [
+        "deep learning",
+        "protein",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.15.774220",
+      "title": "Deep learning enables resolution-enhanced protein MAS NMR",
+      "topics": [
+        "General"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.15.774220"
     }
   }
 }

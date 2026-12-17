@@ -1068,6 +1068,12 @@
       "title": "EnsemblePAE: A PAE-Guided Structure-Based Model for Efficient Sampling of Protein Conformational Ensembles from AlphaFold Predictions",
       "url": "https://pubs.acs.org/jctcce/article/doi/10.1021/acs.jctc.6c01861/5474389/EnsemblePAE-A-PAE-Guided-Structure-Based-Model-for"
     },
+    "doi:10.1021/acs.jctc.6c01926": {
+      "first_seen": "2026-12-17",
+      "source": "Journal of Chemical Theory and Computation",
+      "title": "MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody–Antigen Kinetics",
+      "url": "https://pubs.acs.org/jctcce/article/doi/10.1021/acs.jctc.6c01926/5495652/MAHLER-Integrating-Metadynamics-and-Inverse"
+    },
     "doi:10.1021/acs.jproteome.6c00302": {
       "first_seen": "2026-09-05",
       "source": "PubMed",
@@ -1409,6 +1415,12 @@
       "source": "Commun Biol",
       "title": "Geometric and evolutionary deep learning prioritizes GPCR ligand interactions across the human metabolome",
       "url": "https://www.nature.com/articles/s42003-026-11388-1"
+    },
+    "doi:10.1038/s42256-026-01344-3": {
+      "first_seen": "2026-12-17",
+      "source": "Nat Mach Intell",
+      "title": "From implicit learning to explicit structural constraints for efficient protein language modeling",
+      "url": "https://www.nature.com/articles/s42256-026-01344-3"
     },
     "doi:10.1038/s43018-026-01194-3": {
       "first_seen": "2026-07-02",
@@ -2945,6 +2957,24 @@
       "source": "bioRxiv",
       "title": "De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation",
       "url": "https://doi.org/10.64898/2026.12.14.773951"
+    },
+    "doi:10.64898/2026.12.14.774042": {
+      "first_seen": "2026-12-17",
+      "source": "bioRxiv",
+      "title": "Large language model agents with adaptive expert context for extracting cyclic peptide structures and properties",
+      "url": "https://doi.org/10.64898/2026.12.14.774042"
+    },
+    "doi:10.64898/2026.12.15.774151": {
+      "first_seen": "2026-12-17",
+      "source": "bioRxiv",
+      "title": "Pooling and layer choice in protein language models: a case study on homology",
+      "url": "https://doi.org/10.64898/2026.12.15.774151"
+    },
+    "doi:10.64898/2026.12.15.774220": {
+      "first_seen": "2026-12-17",
+      "source": "bioRxiv",
+      "title": "Deep learning enables resolution-enhanced protein MAS NMR",
+      "url": "https://doi.org/10.64898/2026.12.15.774220"
     }
   }
 }
