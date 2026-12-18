@@ -1314,6 +1314,12 @@
       "title": "Aligning protein-generative models to experimental fitness with ProteinDPO.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42601461/"
     },
+    "doi:10.1038/s41592-026-03411-4": {
+      "first_seen": "2026-12-18",
+      "source": "Nat Methods",
+      "title": "An efficient, effective and interpretable protein language model using sparse experts",
+      "url": "https://www.nature.com/articles/s41592-026-03411-4"
+    },
     "doi:10.1038/s41594-026-01880-x": {
       "first_seen": "2026-09-23",
       "source": "Nat Struct Mol Biol",
@@ -1494,6 +1500,12 @@
       "title": "Programmed inhibition of an innate immune receptor via de novo designed transmembrane proteins",
       "url": "https://pnas.org/doi/10.1073/pnas.2536559123"
     },
+    "doi:10.1073/pnas.2625112123": {
+      "first_seen": "2026-12-18",
+      "source": "PubMed",
+      "title": "Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203699/"
+    },
     "doi:10.1080/07388551.2026.2680416": {
       "first_seen": "2026-07-02",
       "source": "PubMed",
@@ -1650,6 +1662,12 @@
       "title": "RPcontact: improving RNA-protein contact prediction using language models",
       "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag935/9217412"
     },
+    "doi:10.1093/bioinformatics/btag948": {
+      "first_seen": "2026-12-18",
+      "source": "Bioinformatics",
+      "title": "TEDlm: domain-centric protein language models for homology, contact, and function prediction",
+      "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag948/9258625"
+    },
     "doi:10.1093/gigascience/giag081": {
       "first_seen": "2026-07-22",
       "source": "PubMed",
@@ -1776,6 +1794,12 @@
       "title": "Accelerating antibiotic discovery from Earth's isolated habitats through protein language models and microfluidics",
       "url": "https://doi.org/10.1101/2025.11.13.688364"
     },
+    "doi:10.1101/2025.11.20.689577": {
+      "first_seen": "2026-12-18",
+      "source": "bioRxiv",
+      "title": "STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion",
+      "url": "https://doi.org/10.1101/2025.11.20.689577"
+    },
     "doi:10.1101/cshperspect.a041754": {
       "first_seen": "2026-07-02",
       "source": "PubMed",
@@ -1896,6 +1920,12 @@
       "title": "Protein sequence domain annotation using a language model.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43084639/"
     },
+    "doi:10.1371/journal.pone.0364263": {
+      "first_seen": "2026-12-18",
+      "source": "PubMed",
+      "title": "Beyond prediction: Toward explainable protein function annotation with ESM-2 and gradient-based saliency mapping.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204566/"
+    },
     "doi:10.34133/csbj.0220": {
       "first_seen": "2026-09-13",
       "source": "PubMed",
@@ -1985,6 +2015,12 @@
       "source": "bioRxiv",
       "title": "Vermeer: Autoregressive generative modeling of microscopy predicts protein localization",
       "url": "https://doi.org/10.64898/2026.06.01.729395"
+    },
+    "doi:10.64898/2026.06.10.731383": {
+      "first_seen": "2026-12-18",
+      "source": "bioRxiv",
+      "title": "MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics",
+      "url": "https://doi.org/10.64898/2026.06.10.731383"
     },
     "doi:10.64898/2026.06.22.733733": {
       "first_seen": "2026-07-09",
@@ -2975,6 +3011,36 @@
       "source": "bioRxiv",
       "title": "Deep learning enables resolution-enhanced protein MAS NMR",
       "url": "https://doi.org/10.64898/2026.12.15.774220"
+    },
+    "doi:10.64898/2026.12.15.774388": {
+      "first_seen": "2026-12-18",
+      "source": "bioRxiv",
+      "title": "Adapting protein language models to the candidate pool: Transductive learning for antibody developability under distribution shift",
+      "url": "https://doi.org/10.64898/2026.12.15.774388"
+    },
+    "doi:10.64898/2026.12.16.774483": {
+      "first_seen": "2026-12-18",
+      "source": "bioRxiv",
+      "title": "Protein language model enables metagenomic-scale reconstruction of viral structural evolution",
+      "url": "https://doi.org/10.64898/2026.12.16.774483"
+    },
+    "doi:10.64898/2026.12.16.774509": {
+      "first_seen": "2026-12-18",
+      "source": "bioRxiv",
+      "title": "Probata: benchmarking protein language models for protein retrieval using experimentally supported activities",
+      "url": "https://doi.org/10.64898/2026.12.16.774509"
+    },
+    "doi:10.64898/2026.12.16.774640": {
+      "first_seen": "2026-12-18",
+      "source": "bioRxiv",
+      "title": "AlphaFit: Memory-efficient AlphaFold 3 for long proteins and complexes on small GPUs",
+      "url": "https://doi.org/10.64898/2026.12.16.774640"
+    },
+    "doi:10.64898/2026.12.16.774716": {
+      "first_seen": "2026-12-18",
+      "source": "bioRxiv",
+      "title": "The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.",
+      "url": "https://doi.org/10.64898/2026.12.16.774716"
     }
   }
 }

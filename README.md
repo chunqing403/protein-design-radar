@@ -7,35 +7,45 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-17** (`2026-12-17T06:11:40Z`)
+Updated: **2026-12-18** (`2026-12-18T05:40:11Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Large language model agents with adaptive expert context for extracting cyclic peptide structures and properties](https://doi.org/10.64898/2026.12.14.774042)<br><sub>Chen, Y., Ding, X., Ren, F. et al.</sub> | bioRxiv<br>2026-12-16 | Binders and therapeutics |
-| 2 | [Pooling and layer choice in protein language models: a case study on homology](https://doi.org/10.64898/2026.12.15.774151)<br><sub>Breton, H., Szafranski, M., Gautreau, G. et al.</sub> | bioRxiv<br>2026-12-16 | Protein language models |
-| 3 | [Deep learning enables resolution-enhanced protein MAS NMR](https://doi.org/10.64898/2026.12.15.774220)<br><sub>Napoli, F., Eck, A., Bojan Sellam, N. et al.</sub> | bioRxiv<br>2026-12-16 | General |
-| 4 | [From implicit learning to explicit structural constraints for efficient protein language modeling](https://www.nature.com/articles/s42256-026-01344-3)<br><sub>Lingdong Shen, Linlin Chao, Tang Liu et al.</sub> | Nat Mach Intell<br>2026-12-16 | Protein language models |
-| 5 | [MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody–Antigen Kinetics](https://pubs.acs.org/jctcce/article/doi/10.1021/acs.jctc.6c01926/5495652/MAHLER-Integrating-Metadynamics-and-Inverse)<br><sub>Da Teng, Mary Pitman, Punit K. Jha et al.</sub> | Journal of Chemical Theory and Computation<br>2026-12-16 | Sequence design, Binders and therapeutics, Enzymes and function |
+| 1 | [MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics](https://doi.org/10.64898/2026.06.10.731383)<br><sub>Teng, D., Pitman, M., Jha, P. K. et al.</sub> | bioRxiv<br>2026-12-17 | Sequence design, Binders and therapeutics, Enzymes and function |
+| 2 | [STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion](https://doi.org/10.1101/2025.11.20.689577)<br><sub>Gabrielli, J., Esposito, M., Briliute, J. et al.</sub> | bioRxiv<br>2026-12-17 | Structure generation, Protein language models, Binders and therapeutics, Enzymes and function |
+| 3 | [Probata: benchmarking protein language models for protein retrieval using experimentally supported activities](https://doi.org/10.64898/2026.12.16.774509)<br><sub>Vaaben, T. H., Sommer, M. O. A.</sub> | bioRxiv<br>2026-12-17 | Protein language models, Enzymes and function, Experimental validation |
+| 4 | [AlphaFit: Memory-efficient AlphaFold 3 for long proteins and complexes on small GPUs](https://doi.org/10.64898/2026.12.16.774640)<br><sub>Hemmati, M., Zarringhalam, K.</sub> | bioRxiv<br>2026-12-17 | Structure generation |
+| 5 | [The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.](https://doi.org/10.64898/2026.12.16.774716)<br><sub>Wang, W., Cai, Y., Meng, J. et al.</sub> | bioRxiv<br>2026-12-17 | Sequence design, Binders and therapeutics, Experimental validation |
+| 6 | [Adapting protein language models to the candidate pool: Transductive learning for antibody developability under distribution shift](https://doi.org/10.64898/2026.12.15.774388)<br><sub>Masud, Z. I., Boroumand, M.</sub> | bioRxiv<br>2026-12-17 | Protein language models, Binders and therapeutics |
+| 7 | [Protein language model enables metagenomic-scale reconstruction of viral structural evolution](https://doi.org/10.64898/2026.12.16.774483)<br><sub>Kim, D., Weikert, F., Hulo, C. et al.</sub> | bioRxiv<br>2026-12-17 | Protein language models |
+| 8 | [An efficient, effective and interpretable protein language model using sparse experts](https://www.nature.com/articles/s41592-026-03411-4)<br><sub>Unknown authors</sub> | Nat Methods<br>2026-12-17 | Protein language models |
+| 9 | [TEDlm: domain-centric protein language models for homology, contact, and function prediction](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag948/9258625)<br><sub>Tiejun Wei, Shaun M Kandathil, Daniel W A Buchan et al.</sub> | Bioinformatics<br>2026-12-17 | Structure generation, Protein language models, Enzymes and function |
+| 10 | [Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design.](https://pubmed.ncbi.nlm.nih.gov/43203699/)<br><sub>Rousset Y, Kroll A, Lercher MJ</sub> | PubMed<br>2026 Dec 22 | Structure generation, Sequence design, Enzymes and function |
+| 11 | [Beyond prediction: Toward explainable protein function annotation with ESM-2 and gradient-based saliency mapping.](https://pubmed.ncbi.nlm.nih.gov/43204566/)<br><sub>Esfandabadi VM, Roknabadi SA, Koohi S</sub> | PubMed<br>2026 01 01 | Protein language models, Binders and therapeutics, Enzymes and function |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 117 |
-| [Sequence Design / 序列设计](#paper-category-sequence-design) | 50 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 139 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 121 |
+| [Sequence Design / 序列设计](#paper-category-sequence-design) | 52 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 143 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 90 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 23 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 8 |
-| [General / 综合](#paper-category-general) | 52 |
+| [General / 综合](#paper-category-general) | 53 |
 
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (117)
+#### Structure Generation / 结构生成 (121)
 
+- [STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion](https://doi.org/10.1101/2025.11.20.689577) (bioRxiv, 2026-12-17; first seen 2026-12-18; Structure generation, Protein language models, Binders and therapeutics, Enzymes and function)
+- [AlphaFit: Memory-efficient AlphaFold 3 for long proteins and complexes on small GPUs](https://doi.org/10.64898/2026.12.16.774640) (bioRxiv, 2026-12-17; first seen 2026-12-18; Structure generation)
+- [TEDlm: domain-centric protein language models for homology, contact, and function prediction](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag948/9258625) (Bioinformatics, 2026-12-17; first seen 2026-12-18; Structure generation, Protein language models, Enzymes and function)
+- [Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design.](https://pubmed.ncbi.nlm.nih.gov/43203699/) (PubMed, 2026 Dec 22; first seen 2026-12-18; Structure generation, Sequence design, Enzymes and function)
 - [Calibrated Drug - Target Interaction Prediction via Frozen Chemical and Protein Foundation Models](https://doi.org/10.64898/2026.12.14.773747) (bioRxiv, 2026-12-15; first seen 2026-12-16; Structure generation, Sequence design, Protein language models, Experimental validation)
 - [Inverse Folding with Assignment Flow Matching](http://arxiv.org/abs/2612.22708v1) (arXiv, 2026-12-14; first seen 2026-12-15; Structure generation, Sequence design, Enzymes and function)
 - [Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.](https://pubmed.ncbi.nlm.nih.gov/43187596/) (PubMed, 2026 Dec 15; first seen 2026-12-15; Structure generation)
@@ -155,8 +165,10 @@ Updated: **2026-12-17** (`2026-12-17T06:11:40Z`)
 - [CFlowAMP: Property controllable De Novo AMP design via integrating ESM-2 with conditional flow matching.](https://pubmed.ncbi.nlm.nih.gov/41941849/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Structure generation, Protein language models, Binders and therapeutics, Experimental validation)
 
 <a id="paper-category-sequence-design"></a>
-#### Sequence Design / 序列设计 (50)
+#### Sequence Design / 序列设计 (52)
 
+- [MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics](https://doi.org/10.64898/2026.06.10.731383) (bioRxiv, 2026-12-17; first seen 2026-12-18; Sequence design, Binders and therapeutics, Enzymes and function)
+- [The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.](https://doi.org/10.64898/2026.12.16.774716) (bioRxiv, 2026-12-17; first seen 2026-12-18; Sequence design, Binders and therapeutics, Experimental validation)
 - [MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody–Antigen Kinetics](https://pubs.acs.org/jctcce/article/doi/10.1021/acs.jctc.6c01926/5495652/MAHLER-Integrating-Metadynamics-and-Inverse) (Journal of Chemical Theory and Computation, 2026-12-16; first seen 2026-12-17; Sequence design, Binders and therapeutics, Enzymes and function)
 - [TargetTrace: An Interpretable Deep Learning Framework for Residue-Level Drug–Target Interaction and Potency Profiling](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03271/5483754/TargetTrace-An-Interpretable-Deep-Learning) (Journal of Chemical Information and Modeling, 2026-12-09; first seen 2026-12-09; Sequence design, Binders and therapeutics, Experimental validation)
 - [Graph-Residual: Controlled Relational Adaptation of Protein Language Model Embeddings with Heterogeneous Biological Context](https://doi.org/10.64898/2026.12.06.771805) (bioRxiv, 2026-12-09; first seen 2026-12-09; Sequence design, Protein language models, Enzymes and function)
@@ -209,12 +221,16 @@ Updated: **2026-12-17** (`2026-12-17T06:11:40Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (139)
+#### Protein Language Models / 蛋白质语言模型 (143)
 
-- [Pooling and layer choice in protein language models: a case study on homology](https://doi.org/10.64898/2026.12.15.774151) (bioRxiv, 2026-12-16; first seen 2026-12-17; Protein language models)
+- [Probata: benchmarking protein language models for protein retrieval using experimentally supported activities](https://doi.org/10.64898/2026.12.16.774509) (bioRxiv, 2026-12-17; first seen 2026-12-18; Protein language models, Enzymes and function, Experimental validation)
+- [Adapting protein language models to the candidate pool: Transductive learning for antibody developability under distribution shift](https://doi.org/10.64898/2026.12.15.774388) (bioRxiv, 2026-12-17; first seen 2026-12-18; Protein language models, Binders and therapeutics)
+- [Protein language model enables metagenomic-scale reconstruction of viral structural evolution](https://doi.org/10.64898/2026.12.16.774483) (bioRxiv, 2026-12-17; first seen 2026-12-18; Protein language models)
+- [An efficient, effective and interpretable protein language model using sparse experts](https://www.nature.com/articles/s41592-026-03411-4) (Nat Methods, 2026-12-17; first seen 2026-12-18; Protein language models)
+- [Beyond prediction: Toward explainable protein function annotation with ESM-2 and gradient-based saliency mapping.](https://pubmed.ncbi.nlm.nih.gov/43204566/) (PubMed, 2026 01 01; first seen 2026-12-18; Protein language models, Binders and therapeutics, Enzymes and function)
 - [From implicit learning to explicit structural constraints for efficient protein language modeling](https://www.nature.com/articles/s42256-026-01344-3) (Nat Mach Intell, 2026-12-16; first seen 2026-12-17; Protein language models)
+- [Pooling and layer choice in protein language models: a case study on homology](https://doi.org/10.64898/2026.12.15.774151) (bioRxiv, 2026-12-16; first seen 2026-12-17; Protein language models)
 - [Protein language models do not share a universal latent space geometry](https://doi.org/10.64898/2026.12.14.773857) (bioRxiv, 2026-12-16; first seen 2026-12-16; Protein language models)
-- [Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design.](https://pubmed.ncbi.nlm.nih.gov/43192834/) (PubMed, 2026 Dec 15; first seen 2026-12-16; Protein language models, Binders and therapeutics, Experimental validation)
 - [Interpretable determinants of protein thermostability in protein design and foundation models](https://doi.org/10.64898/2026.12.11.773404) (bioRxiv, 2026-12-14; first seen 2026-12-15; Protein language models)
 - [LRTox: A Label-Relation-Aware Transformer for Interpretable Multi-Label Protein Toxicity Prediction](https://doi.org/10.64898/2026.12.11.773458) (bioRxiv, 2026-12-14; first seen 2026-12-15; Protein language models)
 - [A Traceable Workflow Using a Protein Language Model for Prospective Antimicrobial Peptide Optimization and Mechanistic Characterization.](https://pubmed.ncbi.nlm.nih.gov/43182778/) (PubMed, 2026 Dec 14; first seen 2026-12-14; Protein language models, Binders and therapeutics, Enzymes and function, Experimental validation)
@@ -227,7 +243,7 @@ Updated: **2026-12-17** (`2026-12-17T06:11:40Z`)
 - [Stable-ESMC: A Lightweight Transformer Framework with Protein Language Model for Anticancer Peptide Prediction](https://linkinghub.elsevier.com/retrieve/pii/S1093326326004109) (Journal of Molecular Graphics and Modelling, 2026-12; first seen 2026-12-08; Protein language models, Binders and therapeutics)
 - [End-to-End Prediction of Subcutaneous Peptide Absorption Rates from Amino Acid Sequences Using Physics-Informed Machine Learning.](https://pubmed.ncbi.nlm.nih.gov/43124229/) (PubMed, 2026 Dec 07; first seen 2026-12-08; Protein language models, Binders and therapeutics)
 - [Unsupervised mapping of anti-arboviral peptide sequence space using protein language models](https://linkinghub.elsevier.com/retrieve/pii/S1687157X26002209) (Journal of Genetic Engineering and Biotechnology, 2027-03; first seen 2026-12-06; Protein language models, Binders and therapeutics)
-- [Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes](https://doi.org/10.64898/2026.12.01.769756) (bioRxiv, 2026-12-03; first seen 2026-12-05; Protein language models, Enzymes and function, Experimental validation)
+- [Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes](https://doi.org/10.64898/2026.12.01.769756) (bioRxiv, 2026-12-17; first seen 2026-12-05; Protein language models, Enzymes and function, Experimental validation)
 - [Protein disorder prediction in the post-AlphaFold and protein language models era](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002277) (Current Opinion in Structural Biology, 2027-02; first seen 2026-12-02; Protein language models)
 - [CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model](https://doi.org/10.64898/2026.11.29.769981) (bioRxiv, 2026-12-01; first seen 2026-12-01; Protein language models, Experimental validation)
 - [Combining language model embeddings and evolutionary rate covariation enhances functional inference of proteins](https://doi.org/10.64898/2026.11.30.769728) (bioRxiv, 2026-11-30; first seen 2026-12-01; Protein language models, Enzymes and function)
@@ -485,9 +501,10 @@ Updated: **2026-12-17** (`2026-12-17T06:11:40Z`)
 - [Transferable Implicit Solvent Machine Learning Potential for Drugs and Proteins Approaching Ab Initio Accuracy](http://arxiv.org/abs/2607.10887v1) (arXiv, 2026-07-12; first seen 2026-07-14; Experimental validation)
 
 <a id="paper-category-general"></a>
-#### General / 综合 (52)
+#### General / 综合 (53)
 
 - [Deep learning enables resolution-enhanced protein MAS NMR](https://doi.org/10.64898/2026.12.15.774220) (bioRxiv, 2026-12-16; first seen 2026-12-17; General)
+- [Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design](https://linkinghub.elsevier.com/retrieve/pii/S0300908426003536) (Biochimie, 2026-12; first seen 2026-12-16; General)
 - [328 Artificial intelligence-driven protein clock to estimate epidermal biological age - results from the inspire-T cohort](https://linkinghub.elsevier.com/retrieve/pii/S0022202X26042107) (Journal of Investigative Dermatology, 2026-12; first seen 2026-12-09; General)
 - [Benchmarking MSA pairing for protein–protein complex structure prediction reveals a depth-over-pairing principle for AlphaFold3](https://www.nature.com/articles/s41594-026-01951-z) (Nat Struct Mol Biol, 2026-12-07; first seen 2026-12-08; General)
 - [Author Correction: De novo designed protein guiding targeted protein degradation](https://www.nature.com/articles/s41467-026-79940-5) (Nat Commun, 2026-12-02; first seen 2026-12-02; General)
@@ -542,7 +559,7 @@ Updated: **2026-12-17** (`2026-12-17T06:11:40Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-17](outputs/daily/2026-12-17.md)
+- [Daily report for 2026-12-18](outputs/daily/2026-12-18.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

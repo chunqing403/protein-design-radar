@@ -1402,32 +1402,26 @@
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1369703X26003748"
     },
     "doi:10.1016/j.biochi.2026.12.011": {
-      "abstract": "Protein solubility is a key characteristic essential to recombinant protein production, structure elucidation, and therapeutic and industrial biotechnology applications. Solubility-related factors include protein sequence, folding energetics, conformational dynamics, aggregation mechanisms, and cellular environments. This primer focuses on the development of protein solubility engineering techniques, ranging from empirical optimization of expression and formulation conditions to rational redesign, directed evolution, computational prediction, protein engineering with the help of Artificial Intelligence (AI), and de novo protein design. The key strategies covered are solvent engineering, fusion-assisted expression, molecular chaperone systems, sequence optimization, structural modification, molecular dynamics simulations, machine learning prediction, and generative protein design. Environmental and formulation strategies enhance protein-solvent interactions and stability, while genetic and structural engineering enable permanent optimization of the protein sequence to achieve higher levels of protein folding and soluble expression. Combining protein design algorithms with synthetic biology, robotics, and an automated design-build-test-learn (DBTL) cycle is creating a new era of autonomous protein design. Synergistic integration of protein language models, molecular simulations, synthetic biology, and automation will be necessary to enable future protein design of highly soluble, stable, functional, manufacturable proteins beyond natural evolutionary capabilities.",
+      "abstract": "",
       "authors": [
-        "Shad M",
-        "Din SU",
-        "Usman M"
+        "Mohsin Shad",
+        "Salah ud Din",
+        "Muhammad Usman"
       ],
       "doi": "10.1016/j.biochi.2026.12.011",
       "first_seen": "2026-12-16",
-      "published": "2026 Dec 15",
+      "published": "2026-12",
       "reasons": [
-        "protein design",
-        "de novo protein",
-        "protein engineering",
-        "protein language model",
-        "directed evolution",
-        "AI-driven"
+        "AI-driven",
+        "protein"
       ],
-      "source": "PubMed",
-      "source_id": "43192834",
-      "title": "Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design.",
+      "source": "Biochimie",
+      "source_id": "10.1016/j.biochi.2026.12.011",
+      "title": "Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design",
       "topics": [
-        "Protein language models",
-        "Binders and therapeutics",
-        "Experimental validation"
+        "General"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192834/"
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0300908426003536"
     },
     "doi:10.1016/j.bioorg.2026.110799": {
       "abstract": "",
@@ -5842,6 +5836,24 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42601461/"
     },
+    "doi:10.1038/s41592-026-03411-4": {
+      "abstract": "",
+      "authors": [],
+      "doi": "10.1038/s41592-026-03411-4",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "reasons": [
+        "protein language model",
+        "protein"
+      ],
+      "source": "Nat Methods",
+      "source_id": "10.1038/s41592-026-03411-4",
+      "title": "An efficient, effective and interpretable protein language model using sparse experts",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://www.nature.com/articles/s41592-026-03411-4"
+    },
     "doi:10.1038/s41594-026-01880-x": {
       "abstract": "",
       "authors": [],
@@ -6607,6 +6619,34 @@
       ],
       "url": "https://pnas.org/doi/10.1073/pnas.2536559123"
     },
+    "doi:10.1073/pnas.2625112123": {
+      "abstract": "Machine learning is increasingly used to guide protein engineering by predicting how mutations affect desired properties. Recent models for predicting enzyme turnover numbers ([Formula: see text]) report high accuracy, suggesting that mutation effects can be inferred directly from protein sequence. However, these approaches are typically evaluated on heterogeneous datasets of enzyme variants, where closely related sequences and systematic reporting patterns may confound model performance. A central challenge is therefore to determine whether current models truly capture mutation-specific effects or instead exploit statistical regularities in the data. Here we show that much of the reported accuracy in mutant [Formula: see text] prediction arises from two pervasive biases: variants of the same enzyme occupy a narrow activity range, and mutations within a group often share a common direction of change. Simple baselines that exploit these biases match or exceed the performance of existing models, indicating that high apparent accuracy does not imply mechanistic understanding. To address this limitation, we introduce a bias-aware framework that reformulates prediction as a pairwise fold-change task and evaluates performance on unseen mutant-mutant pairs, thereby isolating mutation-specific signal. A proof-of-principle implementation explains approximately one-third of the variance under these conditions and outperforms existing models on leakage-controlled benchmarks. More broadly, this work establishes a general strategy for evaluating and modeling mutation effects in biochemical datasets, with implications for protein engineering and related fields.",
+      "authors": [
+        "Rousset Y",
+        "Kroll A",
+        "Lercher MJ"
+      ],
+      "doi": "10.1073/pnas.2625112123",
+      "first_seen": "2026-12-18",
+      "published": "2026 Dec 22",
+      "reasons": [
+        "protein design",
+        "protein engineering",
+        "protein",
+        "enzyme",
+        "mutation",
+        "sequence"
+      ],
+      "source": "PubMed",
+      "source_id": "43203699",
+      "title": "Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design.",
+      "topics": [
+        "Structure generation",
+        "Sequence design",
+        "Enzymes and function"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203699/"
+    },
     "doi:10.1080/07391102.2026.2741122": {
       "abstract": "Interleukin-2 (IL-2) is a pleiotropic cytokine central to T-cell activation, proliferation, and immunological tolerance, yet existing computational tools for predicting IL-2-inducing peptides suffer from near-zero sensitivity under realistic class-imbalanced conditions, rendering them impractical for positive-class discovery. Here we present DeepRAGIL-2, a sequence-based framework integrating ESM-2 protein language model embeddings, dual-window convolutional feature extraction, and retrieval-augmented embedding fusion (RAG) into a unified classification pipeline. Trained on 3,825 redundancy-filtered experimentally validated sequences from IEDB and evaluated on an independent test set under a 1:4 class imbalance, DeepRAGIL-2 achieves a sensitivity of 0.7501, specificity of 0.9708, MCC of 0.7605, and AUC of 0.8654, outperforming conventional machine learning classifiers and published IL-2 prediction tools on sensitivity and MCC. Across ten independent runs, performance was stable at MCC of 0.7555 ± 0.0173, confirming that the reported result is representative rather than an artefact of a single weight initialisation. Ablation experiments identify RAG integration as the single most consequential architectural component, with MCC rising from 0.3453 to 0.7605 upon its inclusion, demonstrating that retrieval of experimentally validated reference sequences at inference time substantially compensates for the limited positive-class training data available for this task. DeepRAGIL-2 represents the first IL-2 prediction framework with demonstrated sensitivity for positive-class recovery under realistic conditions, establishing a framework applicable in principle to cytokine-specific immunological sequence classification.",
       "authors": [
@@ -7311,6 +7351,33 @@
       ],
       "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag935/9217412"
     },
+    "doi:10.1093/bioinformatics/btag948": {
+      "abstract": "Abstract Motivation Protein domains are the structural and evolutionary units of the proteome, the level at which fold and molecular function are most naturally realised. Conventional protein language models pretrain on full-length sequences that interleave domains with non-domain regions such as linkers and disordered segments, potentially diluting the domain-level signals in the representations. Results We present TEDlm, pretrained on domain segments with a masked-language training objective, and TEDlm3D, which adds a Cα distance-guided contact loss obtained from the AlphaFold models. On CATH S40 remote-homology detection, a 650M parameter TEDlm model reaches AUROC1 0.28, exceeding the larger ESM2 3B model. For this same task, TEDlm3D 1.3B reaches 0.50 at the final layer and, after cross-validated layer selection, exceeds Foldseek (0.61 vs 0.52) using sequence alone. Intermediate-layer embeddings carry the richest structural signal across the zero-shot pLMs. Attention-map and categorical Jacobian probes confirm that contacts are encoded in the representations themselves. TEDlm also improves zero-shot molecular function prediction over ESM2. Together, these results establish domain-centric pretraining as a route to compact protein language models that capture fold and function. Availability and Implementation Python code for model inference and benchmarking is available at https://github.com/psipred/tedlm under the Apache-2.0 licence. The weights plus a versioned snapshot of the repository corresponding to this publication are at https://zenodo.org/records/20814105. Supplementary information Supplementary data are available at Bioinformatics online.",
+      "authors": [
+        "Tiejun Wei",
+        "Shaun M Kandathil",
+        "Daniel W A Buchan",
+        "David T Jones"
+      ],
+      "doi": "10.1093/bioinformatics/btag948",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "reasons": [
+        "protein language model",
+        "AlphaFold",
+        "protein",
+        "sequence"
+      ],
+      "source": "Bioinformatics",
+      "source_id": "10.1093/bioinformatics/btag948",
+      "title": "TEDlm: domain-centric protein language models for homology, contact, and function prediction",
+      "topics": [
+        "Structure generation",
+        "Protein language models",
+        "Enzymes and function"
+      ],
+      "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag948/9258625"
+    },
     "doi:10.1093/gigascience/giag081": {
       "abstract": "The transformer architecture in deep learning has revolutionized protein sequence analysis. Recent advancements in protein language models have paved the way for significant progress across various domains, including protein function and structure prediction, multiple sequence alignments and mutation effect prediction. A protein language model is commonly trained on individual proteins, ignoring the interdependencies between sequences within a genome. However, biological understanding reveals that protein-protein interactions span entire genomic regions, underscoring the limitations of focusing solely on individual proteins. To address these limitations, we propose a novel approach that extends the context size of transformer models across the entire viral genome. By training on large genomic fragments, our method captures putative long-range dependencies consistent with inter-protein relationships and encodes protein sequences with integrated information from distant proteins within the same genome, offering benefits across downstream tasks. Viruses, with their densely packed genomes, minimal intergenic regions, and protein annotation challenges, are ideal candidates for genome-wide learning. We introduce a long-context protein language model, trained on entire viral genomes, leveraging a biologically informed sparse attention mechanism in which inter-protein links are inferred computationally and used as sparsity priors. Our semi-supervised approach supports long sequences of up to 61,000 amino acids (aa). Our evaluations show improved prediction of masked amino acids and improved downstream discrimination relative to single-protein models and long-context baselines, with additional validation that our inferred links correlate with independently curated interaction resources.",
       "authors": [
@@ -7944,6 +8011,37 @@
       ],
       "url": "https://doi.org/10.1101/2025.11.13.688364"
     },
+    "doi:10.1101/2025.11.20.689577": {
+      "abstract": "While secretion plays a key role in the diverse applications of cell engineering, to date only a handful of mammalian signal peptides have been characterised in depth and systematic efforts to build novel variants remain sporadic. We present STAMPS (Signal peptide Transformer for Augmenting Mammalian Protein Secretion), a generative, autoregressive transformer fine-tuned on ~6,000 mammalian signal peptides to design de novo sequences that modulate and enhance secretion across proteins and hosts. We show that STAMPS can be used to identify candidate signal peptides that outperform the widely used IgG {kappa} light-chain leader (IgKL) when used to secrete EGFP in HEK293T and CHO cells, and hEPO in HEK293T cells. When incorporated in an industrial cell line development framework, STAMPS leads to the generation of signal peptides that yield ~2.3-fold gain in secretion of a VHH-Fc compared to the internal industrial benchmark in CHO G22 cells, with the same candidates ranking highly in both CHO and HEK293T hosts. Sequence-to-function analysis highlights a longer, strongly hydrophobic core and a tightly positioned cleavage site as drivers of this strong performance. Together, these results establish data-driven, generative design of mammalian signal peptides as a practical route to tune and improve secretion for bioproduction and cell engineering applications.",
+      "authors": [
+        "Gabrielli, J.",
+        "Esposito, M.",
+        "Briliute, J.",
+        "Burrell, M.",
+        "Thom, G.",
+        "Kontoravdi, C.",
+        "Ceroni, F."
+      ],
+      "doi": "10.1101/2025.11.20.689577",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "reasons": [
+        "transformer",
+        "protein",
+        "peptide",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.1101/2025.11.20.689577",
+      "title": "STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion",
+      "topics": [
+        "Structure generation",
+        "Protein language models",
+        "Binders and therapeutics",
+        "Enzymes and function"
+      ],
+      "url": "https://doi.org/10.1101/2025.11.20.689577"
+    },
     "doi:10.1107/s2059798326006054": {
       "abstract": "Proteins move and deform to ensure their biological functions. Despite significant progress in protein structure prediction, approximating conformational ensembles under physiological conditions remains a fundamental open problem. This paper presents a novel perspective on the problem by directly targeting continuous compact representations of protein motions inferred from sparse experimental observations. We develop a task-specific loss function enforcing data symmetries, including scaling and permutation operations. Our method PETIMOT (Protein sEquence and sTructure-based Inference of MOTions) leverages transfer learning from pre-trained protein language models through an SE(3)-equivariant graph neural network. When trained and evaluated on the Protein Data Bank, PETIMOT shows superior performance in time and accuracy, capturing protein dynamics, particularly large/slow conformational changes, compared with state-of-the-art diffusion and flow-matching approaches, as well as traditional physics-based models. Our code and protocols are available at https://github.com/PhyloSofS-Team/PETIMOT.",
       "authors": [
@@ -8494,6 +8592,34 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43084639/"
     },
+    "doi:10.1371/journal.pone.0364263": {
+      "abstract": "Predicting protein function from sequence is a central problem in computational biology. Although deep learning has advanced predictive accuracy, most models remain difficult to interpret, offering little insight into which residues drive a given functional prediction. We present a framework that jointly addresses performance and interpretability. First, protein sequences are encoded with embeddings from the ESM-2 protein language model and processed by a hybrid convolutional neural network (CNN) and multilayer perceptron (MLP) architecture with residual connections and gated units, predicting Gene Ontology (GO) terms as a multi-label classification task. Second, we introduce a gradient-based saliency mapping method that computes a global, function-specific importance vector from input gradients and projects it onto individual residues through cosine similarity with per-residue ESM-2 embeddings, yielding an interpretable and quantitatively assessable importance map. On the DeepGOPlus benchmark data, our model achieved a molecular-function Fmax of 0.485 ± 0.005 and an AUPR of 0.466 ± 0.007 (mean ± SD, five training seeds), compared with 0.464 ± 0.014 and 0.421 ± 0.013 for a one-hot-encoded CNN baseline, with the largest gain for proteins distant from the training set. We evaluated the maps for four GO terms against domain and site annotations and with masking tests. For all four terms, masking the highest-ranked residues lowered the predicted score more than masking random or lowest-ranked residues, showing that the maps reflect what the model uses. Their agreement with annotated domains depended on the term: it was clearest for protein kinase activity, and the model relied on these domains only for the two terms it predicts well. These results suggest that combining protein-language-model representations with a quantitatively validated saliency method can narrow the gap between predictive deep learning models and biologically interpretable tools for hypothesis generation, provided that faithfulness to the model and agreement with annotations are assessed separately.",
+      "authors": [
+        "Esfandabadi VM",
+        "Roknabadi SA",
+        "Koohi S"
+      ],
+      "doi": "10.1371/journal.pone.0364263",
+      "first_seen": "2026-12-18",
+      "published": "2026 01 01",
+      "reasons": [
+        "protein language model",
+        "deep learning",
+        "ESM",
+        "kinase",
+        "protein",
+        "sequence"
+      ],
+      "source": "PubMed",
+      "source_id": "43204566",
+      "title": "Beyond prediction: Toward explainable protein function annotation with ESM-2 and gradient-based saliency mapping.",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics",
+        "Enzymes and function"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204566/"
+    },
     "doi:10.34133/csbj.0220": {
       "abstract": "Human leukocyte antigen (HLA) molecules participate in cellular immune responses by binding to peptide fragments derived from antigens. Exploring this process is crucial to understanding the mechanisms and underlying factors that regulate the cellular immune system. Due to the extreme polymorphism of HLA, the peptides obtained from mass spectrometry of eluted ligand experiments typically correspond to multiple HLA alleles. They are thus poly-specific, providing various options for HLA assignments. This introduces notable challenges for accurate peptide-HLA assignment and interpretation. To address this limitation, we present BeitAI-pHLA, a deep learning framework for predicting peptide-HLA class I binding by integrating protein language model embeddings with an attention-based multi-instance learning mechanism. Our evaluations on benchmark and external datasets indicate that BeitAI-pHLA markedly outperforms other advanced prediction tools across multiple external validation datasets, achieving an area under the precision-recall curve of 0.967 on the multiallele dataset and maintaining robust performance under varying negative peptide proportions. Furthermore, BeitAI-pHLA demonstrates superior motif deconvolution capability, with higher motif similarity (13.6% increase in position-specific scoring matrix correlation coefficient), and achieves the best area under the precision-recall curve in immunogenic neoepitope prediction, offering improved prioritization of candidate peptides for immunogenicity evaluation. BeitAI-pHLA provides a highly accurate tool for binding prediction and deconvolution in multiallele immunopeptidomics data, offering considerable potential for biomedical research and clinical translation. The BeitAI-pHLA prediction tool is accessible at https://phla.kindstarbiotech.com/, and the source code is available at https://github.com/KindstarGlobalInstitute/BeitAI-pHLA.",
       "authors": [
@@ -8930,6 +9056,37 @@
         "Protein language models"
       ],
       "url": "https://doi.org/10.64898/2026.06.01.729395"
+    },
+    "doi:10.64898/2026.06.10.731383": {
+      "abstract": "Binding kinetics are crucial for antibody function, shaping pharmacokinetics and in vivo efficacy beyond what equilibrium affinity captures. We present \"Metadynamics-Anchored Hybrid Learning for Engineering off-Rates (MAHLER)\", a fully open-source machine learning/physics hybrid method that predicts relative antibody-antigen residence times at scale. Incorporating inverse-folding models into molecular dynamics simulations, MAHLER shows first-in-class screening-grade accuracy in calculating relative antibody-antigen dissociation kinetics across a family of point mutants. After initial antigen-specific setup, each prediction takes only 4 minutes on a single NVIDIA A100 GPU, compared to days even with already enhanced molecular dynamics simulations. This provides practical kinetics-aware complement to current computational design approaches that focus primarily on binding affinity for antibody-antigen complexes.",
+      "authors": [
+        "Teng, D.",
+        "Pitman, M.",
+        "Jha, P. K.",
+        "Sood, A.",
+        "Rufa, D.",
+        "Ryczko, K.",
+        "Bortolato, A.",
+        "Tiwary, P."
+      ],
+      "doi": "10.64898/2026.06.10.731383",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "reasons": [
+        "inverse folding",
+        "folding",
+        "antibody",
+        "binding"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.06.10.731383",
+      "title": "MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics",
+      "topics": [
+        "Sequence design",
+        "Binders and therapeutics",
+        "Enzymes and function"
+      ],
+      "url": "https://doi.org/10.64898/2026.06.10.731383"
     },
     "doi:10.64898/2026.06.22.733733": {
       "abstract": "While most existing methods are limited to predicting the tertiary structures of proteins containing only canonical residues, the PEPstrMOD server (developed in 2015) pioneered structure prediction for chemically modified and non-natural peptides. Despite its widespread use, the original framework was restricted to peptides of 7 to 25 residues and relied on older backbone-prediction algorithms. To address these limitations, we present PEPstrMOD2, which introduces three major advancements over its predecessor. First, it replaces the original in-house coordinate generation with state-of-the-art deep learning (DL) algorithms, leveraging AlphaFold2 and ESMFold for highly accurate initial structure prediction. Secondly, it greatly expands the accessible chemical space through incorporation of new, AMBER force-field compatible library of 257 post-translational modifications (PTMs), 428 non-canonical amino acids (NCAAs), and 243 terminal modifications. Lastly, through the application of native scalability of AlphaFold2 (AF2) and ESMFold (EF), PEPstrMOD2 eliminates the original restrictions of the length, enabling the structural modeling of longer, complex therapeutic peptides and small proteins. We evaluated the performance of PEPstrMOD2 against state-of-the-art methods across three distinct peptide datasets. For the AfCyc dataset consisting of 80 cyclic peptides, PEPstrMOD2 obtained a competitive average atom-level Root Mean Square Deviation (RMSD) of 2.05 [A], compared to 1.13 [A] by AlphaFold3 (AF3) and 1.82 [A] by AfCycDesign. Remarkably, for the modified peptide ModPep433 dataset, PEPstrMOD2 outperformed AF3, achieving the lower average RMSD score of 4.49 [A] against 4.67 [A] of AF3. Furthermore, in the case of the ModPep16 benchmark, PEPstrMOD2 achieved 2.50 [A] average RMSD value, which is two times more accurate than that of the original PEPstrMOD (5.84 [A]). In summary, PEPstrMOD2 provides a powerful, high-throughput, and highly accurate platform to facilitate peptide-based drug development and structural biology research. While the original PEPstrMOD was restricted to a web server interface, PEPstrMOD2 is available as both an intuitive webserver and a standalone command-line tool via GitHub, featuring Docker support for easy deployment and reproducible, large-scale modeling pipelines (https://webs.iiitd.edu.in/raghava/pepstrmod/). HighlightsO_LIPEPstrMOD2 predicts structures of chemically modified peptides using deep learning and molecular dynamics refinement. C_LIO_LISupports 928 chemical modifications through custom AMBER based force-field libraries including PTMs, NCAAs, terminal, D- as well as cyclic modifications. C_LIO_LIRemoves peptide length restrictions through AlphaFold2 and ESMFold integration. C_LIO_LIOutperforms PEPstrMOD and is competitive with AF3 on different benchmark datasets. C_LIO_LIAvailable as both a web server and a standalone platform via GitHub and Docker. C_LI",
@@ -13020,7 +13177,7 @@
       "url": "https://doi.org/10.64898/2026.11.30.769921"
     },
     "doi:10.64898/2026.12.01.769756": {
-      "abstract": "The discovery and engineering of polyethylene terephthalate (PET)-degrading enzymes are constrained by the limited diversity of experimentally characterized PET hydrolases and the vast protein sequence space available for exploration. Here, we present a family-specific protein language model (PLM) framework for generating novel PET hydrolase sequences. We curate a dataset of 47,387 putative PETase-family sequences through profile hidden Markov model searches against CureCraft Atlas v1 and use these sequences to fine-tune the 151-million-parameter ProGen2-small model. A multi-stage computational filtering strategy prioritizes generated candidates for experimental characterization. Experimental characterization identifies a sequence-distinct, computationally generated enzyme capable of hydrolyzing polymeric PET, with activity comparable to wild-type IsPETase under the tested conditions, although lower than that of established engineered PET hydrolases. These findings demonstrate the potential of family-specific generative modeling to produce functional PET-degrading enzymes beyond naturally occurring sequences. Our framework thus offers a complementary strategy for exploring PET hydrolase sequence diversity, with PETase B8 providing an experimentally validated starting point for further enzyme engineering and optimization.",
+      "abstract": "The discovery and engineering of polyethylene terephthalate (PET)-degrading enzymes are constrained by the limited diversity of experimentally characterized PET hydrolases and the vast protein sequence space available for exploration. Here, we present a family-specific protein language model (PLM) framework for generating novel PET hydrolase sequences. We curate a dataset of 47,387 putative PETase-family sequences through profile hidden Markov model searches against CureCraft Atlas v1 and use these sequences to fine-tune the 151-million-parameter ProGen2-small model. A multi-stage computational filtering strategy prioritizes generated candidates for experimental characterization. Experimental characterization identifies a sequence-distinct, computationally generated enzyme capable of hydrolyzing polymeric PET, with activity comparable to wild-type IsPETase under the tested conditions, although lower than that of established engineered PET hydrolases. These findings demonstrate the potential of family-specific generative modeling to produce functional PET-degrading enzymes beyond naturally occurring sequences. Our framework thus offers a complementary strategy for exploring PET hydrolase sequence diversity, with OpenPETase providing an experimentally validated starting point for further enzyme engineering and optimization. We make OpenPETase publicly available to promote its broad and responsible use in both academic research and commercial applications.",
       "authors": [
         "Kolcak, O. F.",
         "Ashley, B.",
@@ -13030,7 +13187,7 @@
       ],
       "doi": "10.64898/2026.12.01.769756",
       "first_seen": "2026-12-05",
-      "published": "2026-12-03",
+      "published": "2026-12-17",
       "reasons": [
         "protein language model",
         "generative model",
@@ -13742,6 +13899,135 @@
         "General"
       ],
       "url": "https://doi.org/10.64898/2026.12.15.774220"
+    },
+    "doi:10.64898/2026.12.15.774388": {
+      "abstract": "Early developability assessment of antibody candidates helps prevent downstream attrition in therapeutic discovery. At deployment, machine learning models face both sequence distribution shift and class-prior shift across screening campaigns, while labeled data remain scarce. Although unlabeled candidate pools are available at screening time, leveraging them to adapt PLM-based predictors under distribution shift remains underexplored. We present a standardized evaluation comparing zero-shot likelihoods, linear probes, learnable feature transformations (FT) on frozen embeddings, LoRA fine-tuning, and Gini-TIM, a transductive objective that leverages unlabeled candidate pools without test labels. Across two curated developability benchmarks (scFv expression and nanobody polyreactivity) spanning relatives-present IID, held-out-CDR, sequence-novelty, and prevalence-shift settings, FT provides substantial improvements in the label-scarce, relatives-present scFv setting, while Gini-TIM offers modest, setting-dependent additional gains. Under CDR holdout, no method uniformly dominates, and LoRA heads degrade at default decision rules despite preserving ranking signal. On large-scale nanobody datasets, Gini-TIM matches strong linear probes, improving performance primarily where probes are weak. Curated datasets, group-disjoint splits, and code are available at \\url{https://github.com/AstraZeneca/PLM-Developability}.",
+      "authors": [
+        "Masud, Z. I.",
+        "Boroumand, M."
+      ],
+      "doi": "10.64898/2026.12.15.774388",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "reasons": [
+        "protein language model",
+        "protein",
+        "antibody",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.15.774388",
+      "title": "Adapting protein language models to the candidate pool: Transductive learning for antibody developability under distribution shift",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.15.774388"
+    },
+    "doi:10.64898/2026.12.16.774483": {
+      "abstract": "Structural phylogenetics promises to resolve deeper evolutionary relationships across the vast, rapidly evolving virosphere, but viral proteins are underrepresented in existing sequence-to-structure inference models. We introduce ESM3Di, a framework for fine-tuning ESM protein language models on specialized datasets to predict Foldseek 3Di structural representations. Combined with a novel phylogenetic pipeline, ESM3Di enables more accurate end-to-end reconstruction of viral structural evolution at metagenomic scale. ESM3Di is freely available at https://github.com/dessimozlab/esm3di.",
+      "authors": [
+        "Kim, D.",
+        "Weikert, F.",
+        "Hulo, C.",
+        "Le Mercier, P.",
+        "Dessimoz, C.",
+        "Moi, D."
+      ],
+      "doi": "10.64898/2026.12.16.774483",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "reasons": [
+        "protein language model",
+        "ESM",
+        "protein",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.16.774483",
+      "title": "Protein language model enables metagenomic-scale reconstruction of viral structural evolution",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.16.774483"
+    },
+    "doi:10.64898/2026.12.16.774509": {
+      "abstract": "Identifying additional proteins with a known activity can reveal alternatives with higher catalytic efficiency, greater thermal stability or different substrate preferences. Protein language models (PLMs) learn representations of protein sequences that capture structural and functional information, offering a complementary approach to conventional sequence similarity searches. However, whether PLMs improve activity-directed protein retrieval over BLAST and how best to use their representations for this purpose remain unclear. Here, we introduce Probata, a curated benchmark linking 544 protein sequences to experimental evidence of activity across seven endpoints in four collections. We compared four PLM encoders and PLMSearch with BLAST by measuring recovery of held-out targets among the first 25 candidates ranked against a background of 96,244 proteins. Combining multiple reference matches improved both BLAST and PLM retrieval. Following whitening and reference-score aggregation, all four PLMs outperformed BLAST on average, with ESM-C achieving 71.7% mean normalized recovery@25 compared with 57.7% for BLAST. Whitening improved recovery in all four collections for ESM-C and ProstT5, the two encoders with the most anisotropic embeddings. The advantage of PLMs extended to searches with few known examples and searches lacking close sequence relatives. With only one characterized protein available as a reference, all four whitened PLMs recovered more targets on average than BLAST. When references were restricted to less than 30% global sequence identity, PLMs recovered approximately twice as many targets as BLAST across individual target searches. These findings highlight the potential of PLMs to identify proteins with a desired activity even when few characterized examples are available or known relatives are evolutionarily distant. Probata provides a resource for evaluating activity-directed protein retrieval and comparing how PLM representations are used across diverse activities.",
+      "authors": [
+        "Vaaben, T. H.",
+        "Sommer, M. O. A."
+      ],
+      "doi": "10.64898/2026.12.16.774509",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "reasons": [
+        "protein language model",
+        "ESM",
+        "stability",
+        "protein",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.16.774509",
+      "title": "Probata: benchmarking protein language models for protein retrieval using experimentally supported activities",
+      "topics": [
+        "Protein language models",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.16.774509"
+    },
+    "doi:10.64898/2026.12.16.774640": {
+      "abstract": "Motivation: AlphaFold 3 (AF3) predicts biomolecular structures with high accuracy, but its inference memory grows quadratically with input length, so long proteins and large complexes exceed the memory of most GPUs. CUDA unified memory can accommodate larger inputs, at a substantial cost in inference time. Results: We present AlphaFit, a drop-in framework for the official AF3 that runs inference as four separately compiled stages, using compiler estimates to fit each stage to the available GPU memory. AlphaFit increased the largest input from 1,152 to 2,944 tokens with an 8 GB memory budget, from 2,048 to 4,736 with 16 GB and from 3,072 to 7,424 on a 40 GB GPU. Above the original limits AlphaFit was faster than AF3 with unified memory, with median speed-ups of 1.6-5.3-fold per budget and 7-11-fold for the longest inputs that both completed. For models paired by seed and sample, AlphaFit and AF3 had median TM-scores of 0.993-0.999, higher than the corresponding medians between AF3 predictions from different seeds or samples (0.891-0.955). Within an 8 GB budget, AlphaFit folded inputs for which original AF3 needed a 40 GB GPU. Availability and implementation: AlphaFit is available at https://github.com/hemmati-mo/AlphaFit under CC BY-NC-SA 4.0. It contains no model parameters; AF3 weights are obtained from Google DeepMind.",
+      "authors": [
+        "Hemmati, M.",
+        "Zarringhalam, K."
+      ],
+      "doi": "10.64898/2026.12.16.774640",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "reasons": [
+        "AlphaFold"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.16.774640",
+      "title": "AlphaFit: Memory-efficient AlphaFold 3 for long proteins and complexes on small GPUs",
+      "topics": [
+        "Structure generation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.16.774640"
+    },
+    "doi:10.64898/2026.12.16.774716": {
+      "abstract": "Generative AI methods for protein design have the potential to revolutionize drug discovery. However, they still face limitations because they generate antibodies based on the structural plausibility of the complex, and this does not ensure a high binding affinity. Here we propose a filtering strategy for generative AI methods based on MM/PBSA binding energies computed on a large number of configurations generated by molecular dynamics trajectories. We apply this strategy to five generative methods (ProteinMPNN, AbMPNN, AntiBMPNN, AntiFold and RFantibody) used to redesign an existing, very potent antibody (MG1131) against the immune checkpoint TIGIT. ProteinMPNN gave the most favourable binding energies, on average comparable to the starting antibody, while AbMPNN, AntiBMPNN and AntiFold performed similarly and RFantibody showed a much broader distribution. The internal scores of the generative models do not predict the MM/PBSA binding energy among their top-ranked candidates, so physics-based filtering provides information that the models' own scores lack and can help prioritise candidates from large pools of generated sequences before experimental testing. Furthermore, our result suggest that inverse-folding methods may find sequences able to stabilize rare configurations with relatively lower binding energy, providing a concrete strategy to hunt for extremely potent antibodies.",
+      "authors": [
+        "Wang, W.",
+        "Cai, Y.",
+        "Meng, J.",
+        "Bastieri, D.",
+        "Rigden, D.",
+        "zonta, F."
+      ],
+      "doi": "10.64898/2026.12.16.774716",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "reasons": [
+        "protein design",
+        "inverse folding",
+        "antibody design",
+        "ProteinMPNN",
+        "generative model",
+        "folding"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.16.774716",
+      "title": "The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.",
+      "topics": [
+        "Sequence design",
+        "Binders and therapeutics",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.16.774716"
     }
   }
 }

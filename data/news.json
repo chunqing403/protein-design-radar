@@ -459,6 +459,15 @@
       "title": "Google DeepMind introduces AlphaFold Kinome to map cellular kinase signaling networks",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGdUVHdoRDJVVG83Yk1tc3VBMHh0OTF0TW9nVFdIVk0zLTMtUFI2VjQyTzhxdW9xUngzbXFDRkRPSk5QbWFKck1KQlpHV01VZlBIaktUY1FkU2xUclZtVEMtN3psdzRqQnZCVGFMOUNKMTdFank3NXlPQnBYUmdLcDJkTFJrTnJab25WT0tZSFVxcTVxV1hBVFlaTFlKbndEM0ZlTmtnY1hLdw?oc=5"
     },
+    "1888df65b1d3def5c4ab19c17ade60704b4e5bc5": {
+      "category": "产业动态",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-02",
+      "source": "AIM Media House",
+      "summary": "OpenAI’s Protein Designs Prove Its Lab Partner Wrong | Deployed AIM Media House",
+      "title": "OpenAI’s Protein Designs Prove Its Lab Partner Wrong | Deployed",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTjhPMTI4dlpnek5pd2xSUFhzVHVoQzIwMnNMQmktSWl6SVdEckZGTWxrNUVNeUFJVlJ5VGhpNXp1TEJZTmIwN3ZOVlRwU2haWGcwWkJfeFl0OGtQN25GVEVybEpQQXF4LUhONG5LNW1Kd3owdUdzTzNhQWpGTW5xY3VOc3psTEExZ21YTQ?oc=5"
+    },
     "19fde34f55faf622d343b18664bb9511e89c2c86": {
       "category": "综合资讯",
       "first_seen": "2026-11-25",
@@ -612,15 +621,6 @@
       "title": "GPT-6 Topped Rankings: The Groundbreaking AI Antibody Prediction Powerhouse – A Stunning Breakthrough Since AlphaFold",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5MUh3Skt4ekl6RnVKeUFhQ3VBdUVBVUVqamxfWXozRE82SkxpOFVSRktHaHo3M3BSMWZPVlJCMllDMXJ3Wm5oa05oWUNVODVTM25J?oc=5"
     },
-    "26778de70cdf7f3db1d7632d64297d8e0d0aecbc": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2024-11-11",
-      "source": "GitHub · google-deepmind/alphafold3",
-      "summary": "Initial release of AlphaFold 3. PiperOrigin-RevId: 695257954",
-      "title": "alphafold3 · AlphaFold v3.0.0",
-      "url": "https://github.com/google-deepmind/alphafold3/releases/tag/v3.0.0"
-    },
     "267d32c8103225899619f1eb2c34d1d2e707f3c7": {
       "category": "产业动态",
       "first_seen": "2026-12-11",
@@ -773,6 +773,15 @@
       "summary": "New Free Tool Opens AI Protein Modeling's Black Box Mirage News",
       "title": "New Free Tool Opens AI Protein Modeling's Black Box",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc2ZBRlBnTi13dGNwb29zM0p1dzFPQlJ5OGRmMHRzODdoa000al9Cb0Rkc2ViMzhQS0NIY2hJM21tSGhmVGhuRC1nSW1WUklqcFdZVzl2ZF9BLVpNWEltck8xVzQwMVUtNHlMRTRrQ25SQzNIbzU2Y2ZPUUpsaXdRTzhPN1pESmhmV0E?oc=5"
+    },
+    "33a1dc201ff4d735b0f0722756945f6f4622abe8": {
+      "category": "产业动态",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-02",
+      "source": "Nature",
+      "summary": "DeePEn: a depth sensitive benchmark for protein engineering Nature",
+      "title": "DeePEn: a depth sensitive benchmark for protein engineering",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OQWt2YkdEODQzaUt3X2tQSzBqRGJkY3BFd3dFdnlVR2Z0bC01Ti1TLWdSUXhtbjBKcUV1WG5VWmR2QVlwWW1keW54SzVWQndxZmVpY3VYRXlTb0REZXk4?oc=5"
     },
     "33c6ae1b71edbb208260734c4503a3b1fb2650de": {
       "category": "产业动态",
@@ -990,6 +999,15 @@
       "title": "New AlphaFold Database release adds viral protein complexes to support pandemic preparedness",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUEdsNm5xM21FX1MtM3hhU1RhZVp6TkVFT3dnMFlCU3A2WTZKSjBUX0d1STZoSHFmUDBRb2JLNVJsTDJtNzBOeHdvZ2FZTWI2Q2d0MlBqRGNfSndFTkhlTDBrR2dRWmhuaUVNY2JhRnBnNDlYdC05YnRqdGd1aFRaWUFHUQ?oc=5"
     },
+    "42cc0f0735dbaa09900e5802dc45dca2a8c3be87": {
+      "category": "产业动态",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "source": "Nature",
+      "summary": "An efficient, effective and interpretable protein language model using sparse experts Nature",
+      "title": "An efficient, effective and interpretable protein language model using sparse experts",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05Z3ZqZ25haVpWc3h0QW5SMVcySS1SaGZNWFBsdUMtREJIMEtuXzhDclZLYXlSM21PeGZNM0NVSnJ6RHVtSEtqRjNRLWJYWUJOVzRWSVp4SnllRk5Ia08w?oc=5"
+    },
     "446c431f29d47f88ab45cd222c1093871211a421": {
       "category": "产业动态",
       "first_seen": "2026-09-29",
@@ -1134,6 +1152,15 @@
       "title": "AlphaFold Kinome: 154M Kinase Calls, CC BY-NC Only",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50N1R2SWlJSVlENFFFaGU3c3dwOHJsX0ZCcVlXTkdWVGN6UnU2VlAwYjZKYVgyY0tDS1BXUmtWQ2FWRjNvWTBkZERQdlExaWRiLWg3djBESktIUGxzaXFPZ0haRkpPS3FT?oc=5"
     },
+    "4e40a379032681583772a2a646886f3aee35edb6": {
+      "category": "产业动态",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "source": "머니투데이",
+      "summary": "JW Pharmaceutical joins 23 billion won space-based AI drug discovery project 머니투데이",
+      "title": "JW Pharmaceutical joins 23 billion won space-based AI drug discovery project",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zLTBVc3d4YURmMXUxNTFoQXROSjZHaG1CMnJFcVJuXzdCUXVWTWxPMFktaFFSdGhFVzR0Q2JUdG1HdTlxR0tHZkVXZUdudFhZZ3lyTVM1TGhkeDJLUDdCSktXblJrc21wcDZYUFlR?oc=5"
+    },
     "4e7c6d0dd4cc0154ebbedfb22eeedfaf1bd8580b": {
       "category": "模型与工具",
       "first_seen": "2026-09-29",
@@ -1260,6 +1287,15 @@
       "title": "Anthropic and Danish Company behind Ozempic announce AI drug discovery collaboration",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVEdKN1ZpbG45QzY4ZjNhZm1mQW1iMHF4MVlqNDZiOU9TTWo5eFBmYzZtTERNSHVEZVBMcmZJMlJUQ1dvT2NJLThUYU5oQ1pyZE96dWtZdmFsZmN5YS12T1JaOUdVWWtvWGxwNnZWNDhJYXpoTWJGbnlDOFY1R2JhY21jTkFkTEQ2UzE3a3RnYUFrZWVLOVFsR213QllBZ2ZtYVY5UWZKSGktdzRDbS1RMg?oc=5"
     },
+    "5379243b1b02e53b152ef6e7bc5332eea60786d5": {
+      "category": "产业动态",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "source": "Seeking Alpha",
+      "summary": "AI drug discovery puts premium on proprietary data (XLV) Seeking Alpha",
+      "title": "AI drug discovery puts premium on proprietary data (XLV)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2JUNjhTdFNNWDdrazBOWTlWSXpFQ1AyVlRDLVE0SXZXZVAtUDktZjVSWFVnbG5nQXFWRHl2Q1ZwZkI4R1c4aHRpMl9VUTNTbDZRaUtoVk10dWdrTjVySldZS3c0NUxKcFNIMVdoTzlrTHhHQU8xbDFBU3kwVUctcmtUVXhrSURCemFfeGY5YmFQQQ?oc=5"
+    },
     "53e8093eb3d567d8e12f0c4f18c992a07ab89569": {
       "category": "产业动态",
       "first_seen": "2026-10-03",
@@ -1367,6 +1403,15 @@
       "summary": "What's changed 🚀 Key Highlights • Protenix-v2 Model Released: Introduced protenix-v2, an enhanced-capacity model (464M parameters). It delivers significant accuracy improvements in predicting challenging antibody-antigen complex structures…",
       "title": "Protenix · v2.0.0: Protenix-v2 Model Released",
       "url": "https://github.com/bytedance/Protenix/releases/tag/v2.0.0"
+    },
+    "61a466260cce23d980a480e89f320dd4821013b5": {
+      "category": "产业动态",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-15",
+      "source": "US News Money",
+      "summary": "8 AI Drug Discovery and Manufacturing Stocks to Buy US News Money",
+      "title": "8 AI Drug Discovery and Manufacturing Stocks to Buy",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3F0Ym9FN1RZS0lTMDFCWFg0SnI0ZjJkaVdLSXVpTjlPT0RVdGxVbzZiOTB2SFFveUdrMGFMZHdhQkFzbXY4ZG1BMmhkQVBoS0tfN2RUVGtnLUI1eE0zSVFLSXhuM3pQMzlSd2Zzay1QRUE5b1U0NUctcjAtRlNpUEFTRFJEZDg1eDFRMHJhRk5uLUhKWWNIdw?oc=5"
     },
     "61c417a92841c10a82c81427ddd5c346398c59bc": {
       "category": "产业动态",
@@ -2223,6 +2268,15 @@
       "title": "AI Reveals Thousands of Mitochondrial Protein Interactions",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd05XQUswOG9KWmZmT0F2MTFwQnl0VkN3RzBlQzJyQzNwOTNqU09kM0lJUFpGNnlWUkN6ellIREtzZU5aa2hPMW41V1R6a00tU3k5a1dlWE52cm5mWHBPV1h5M3lubmxQekc3UTFybzhpUWh1TkQzSV9PTFFuVjRYWkRna3Q1aFMzeG8tSnpyc2RrMmpGOFktQmlFT3pQUWFLT1dkWkdiZHgwNUhTOUtodV9lZHRWbHBF?oc=5"
     },
+    "a15e54fa266a5f22c411026ab662fdade7c16b40": {
+      "category": "产业动态",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "source": "Nature",
+      "summary": "Intelligent structure prediction and generative design toward the AlphaFold moment for metal–organic frameworks Nature",
+      "title": "Intelligent structure prediction and generative design toward the AlphaFold moment for metal–organic frameworks",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aY0hGOFVEdFJ0NVUyMDY5bm5wems0MElVNDgyREh3THgzbmdZMzRlS2JNSl9IeHBNWUYwTDR6WHNiY1hva1hQYUljLUZaR3BRWmp1clFnc1gzRkdUdi1N?oc=5"
+    },
     "a1c5df0dcebf3ca30951814281d48b528502f7b5": {
       "category": "产业动态",
       "first_seen": "2026-11-26",
@@ -2316,7 +2370,7 @@
     "a5b8eeaa0c33bf4afc4ed51c00d75136c98fe7de": {
       "category": "产业动态",
       "first_seen": "2026-12-06",
-      "published": "2026-12-05",
+      "published": "2026-12-09",
       "source": "GeekWire",
       "summary": "AI Tinkerers Seattle: AI for Science — Protein Design, Bioinformatics and Lab Automation GeekWire",
       "title": "AI Tinkerers Seattle: AI for Science — Protein Design, Bioinformatics and Lab Automation",
@@ -2781,15 +2835,6 @@
       "title": "GPT-6 Protein Design, 120 FPS Safari iOS Workarounds, and 30-Minute AWS Lambda Execution Reshape Modern Engineering and Security Boundaries + Video",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TU2Fhdk9sNUpraGhlYU1NRjIzQ2hFS0NpOGg1YkZPRzE2UEFYZE9oRmEwTGlucDFadGNn?oc=5"
     },
-    "c7d66f0d47327f2f219d973a607dba391646cedd": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2024-12-05",
-      "source": "GitHub · chaidiscovery/chai-lab",
-      "summary": "What's Changed Major changes Support for specifying covalent bonds and glycans by @wukevin in #205 Improve colabfold MSAs to include unpaired MSA hits by @wukevin in #213 Minor changes Don't warn on missing MSAs for non-protein entities. b…",
-      "title": "chai-lab · v0.5.0: Covalent bonds, glycans, and improved MSA pairing",
-      "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.5.0"
-    },
     "c7da114b02b47def452b2e3d777915d946e0c1ae": {
       "category": "产业动态",
       "first_seen": "2026-12-05",
@@ -3077,6 +3122,15 @@
       "summary": "NVIDIA Debuts Open Protein Design Model RFD4-Proteina with UW Medicine Unite.AI",
       "title": "NVIDIA Debuts Open Protein Design Model RFD4-Proteina with UW Medicine",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSEpBM2lhOHExMW1GaXBmaVNyaVphTkhGZkQ2dU1zekNncWpRQ1BlN2VFUE1yVHhkZFVEM0lPVWVsandxUDdTUXZ1RGdyN2lvMmJ4VnlyTGJYeFl6UUNOblEwVnRPWmRBdm1hOE1kNC00cVg2b2VHQ3NGRzBRSG9kM0l2aWRmNG5SMUx4YUNpLTc2aTRtbHg4?oc=5"
+    },
+    "da8fcf03896429ba6861de4c739ca483098c4d96": {
+      "category": "产业动态",
+      "first_seen": "2026-12-18",
+      "published": "2026-12-17",
+      "source": "Brownstone Research",
+      "summary": "AlphaFold Kinome: Mapping the Cell’s Internal Wiring Brownstone Research",
+      "title": "AlphaFold Kinome: Mapping the Cell’s Internal Wiring",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ2hzR3VGVWRURkhRQlF6TFI5MVZvRElWN0hsWlU2NDlqNmh2WUVZenpsNU9xODgzVEdNZm9wcEQ0a0R1eXZ5dFc3dWt0UFlaRWx3OWY5Vy1za0haT2cyNlEwN1lTSDBLZTR4dksyUFh6QWRUNlZSRGlZaWlVWnNYS1VFYkh3bW1FVVdDYTBVTDNrci1OM0E5NUloWHJMVXFVekE?oc=5"
     },
     "db9bc563752748d140232e83ed4c88b93c11fd1f": {
       "category": "产业动态",
@@ -3545,16 +3599,7 @@
       "summary": "Huawei Says It Will Not Make Drugs, Aims to Be the Computing Base for AI Drug Discovery Pandaily",
       "title": "Huawei Says It Will Not Make Drugs, Aims to Be the Computing Base for AI Drug Discovery",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXdsUE9IOUVHR3pxWm50WFBub2tTTGlSd2pjTjRUUVdCVjNuUHNiX2ZVamlOUUl0WTNIajNxLUJXXzluY3lZekxMbHpWaG1aRzRkSk54c3BaQnU3cEREa0JuYmI2Z2hBNGJkcEFQREMxRk1SYXVaVjJxdm8wTjZDaWhIcnlLd3U1RU5WMThKZzFtZ3Z5YjBTRWhaQzNqQWdSZjUyZFJZNEttYmNzLUpqOTJkWnk3SlE?oc=5"
-    },
-    "ff4c39df99a706655716c2d6c2636a5057f0b4d5": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2024-12-20",
-      "source": "GitHub · chaidiscovery/chai-lab",
-      "summary": "What's Changed Minor fixes to glycan parsing by @wukevin in #219 Additional fixes for glycans by @wukevin in #221 (tag and release were updated because previous did not deploy correctly to pypi) Full Changelog : v0.5.0...v0.5.1",
-      "title": "chai-lab · v0.5.1: fixes for glycan parsing",
-      "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.5.1"
     }
   },
-  "updated_at": "2026-12-17T06:11:42+00:00"
+  "updated_at": "2026-12-18T05:40:15+00:00"
 }
