@@ -336,7 +336,7 @@
     "134b953cbb8cd44443b650de2c55a1392f6750a7": {
       "category": "产业动态",
       "first_seen": "2026-12-04",
-      "published": "2026-12-02",
+      "published": "2026-12-01",
       "source": "CTOL Digital Solutions",
       "summary": "Google and Eli Lilly Advance AI Drug Discovery in a Tightening Pharmaceutical Market CTOL Digital Solutions",
       "title": "Google and Eli Lilly Advance AI Drug Discovery in a Tightening Pharmaceutical Market",
@@ -684,15 +684,6 @@
       "title": "OpenAI's GPT-6.2 hits 10.9% wet-lab rate on new minibinders",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVENCMmlDZkRHYjhYQlFTTkpIcjVxQ1VfMFBQOFUyZjlIUlc4THNnQ29CcHlKODFHcndvRUNHeDFYZktyWV91ZjFCLVlvQlIzcTl3T3ZKdk5MUWttVzJaX3hfeWx1WUJxNzdUQnNwZHYyVFpQTkFCQ3BqME5LaGR1NzZnb2E4ZzcxdVE?oc=5"
     },
-    "2bb69707455a7c09ce24d479354ff9c73f8e0fa1": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2024-12-24",
-      "source": "GitHub · chaidiscovery/chai-lab",
-      "summary": "This release accumulates improvements over the past two weeks: Better CIFs and better output names, bugfix for multiple ligands, lower memory consumption by default, arbitrary number of diffusion samples; What's Changed CLI command to merg…",
-      "title": "chai-lab · v0.5.2: multiple small improvements",
-      "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.5.2"
-    },
     "2c8d1148295d1e61b61f29b6f7c70006a0476a91": {
       "category": "产业动态",
       "first_seen": "2026-11-23",
@@ -720,6 +711,15 @@
       "title": "Twist Bioscience CEO sees potential for another year of triple-digit AI drug discovery order growth",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMVYtYlJqbnl3OU9EUV9jYllUSEVFc19FUHVkTXR1WHhGT19kbGVJQVY2RFE5aTNyREVndWRNbzZJcnpiYnlvUzljRnZSTi01VEEyWUx1aVFzM1cyejNKWWdqcHNaVEZZelgtYmxndU5ESWUyYlVYTEFrVHpyTlVPZVZnTWZ5eXlJenJMSW5mRG5xV2NLWHRYSlZmWUJQcmRVUHFodlBsVlYyOHRpV05fcTB2M0pKT2dDRkRHekhUNTFBQTk5bHNuLUdn?oc=5"
     },
+    "2f7324483b1acf0ddfb653787ee6733911869785": {
+      "category": "产业动态",
+      "first_seen": "2026-12-19",
+      "published": "2026-12-16",
+      "source": "Science and Culture Today",
+      "summary": "For Studying Proteins, AlphaFold Is a Great Technology but with Limits Science and Culture Today",
+      "title": "For Studying Proteins, AlphaFold Is a Great Technology but with Limits",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWjZhdEpTQzdvY3F2WmU1MmxoWmlYUFk1YjBvSExUTzRKQ0RfOEtncUlJNmpMX0xQS1FzclB2eXMwRFdqeVpMeWZYOGNjWVF3SVJqWnFyWTh3LVctU2oxbUNaaUZsOUJhWVNQdnAwcnpTSExLd3A1VFgwOUdhMUprUEhDT1ZMdzktdFFLSDBwcFFDcGFyb1NuMkoyTlhUcXBFX0M3ZndUempnUjJm?oc=5"
+    },
     "2febf580702ec37e7ceaba2b5964cf3ae01afc41": {
       "category": "产业动态",
       "first_seen": "2026-12-11",
@@ -738,15 +738,6 @@
       "title": "The protein design boom is moving beyond pharma. Quercus raised $5M with the conviction that weeds are next",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVTlsR3Vva1hVd05rNW5zeWJpc25uSUpiU2pZZmJOVENIZ2hNdzBwMy1IODRQOWl4QTd3Uk1yX1N4b1FlS2ZfZFZVdmdaOGpRckxJcVU5QW5od2tKMlFYOGgxSHlZVl9XN2x5aW9tM3MxVjRUN1AtdnRvbjBJNjQ4bHBZUlFVZmZHTDRnVGdwZE9HdHVnOVdBSkw0czBnUl9zTmJLaXVuLTZjLWRjY2NkVWpreDEwaFZmU2NhTW53WGdwZkkzdGhDYnZueTlZbGYxN0ZxSQ?oc=5"
     },
-    "307b6f726346dee2f70c3cec833032f97e6c52fc": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2025-03-18",
-      "source": "GitHub · chaidiscovery/chai-lab",
-      "summary": "What's Changed reflect python >= 3.10 in readme by @arogozhnikov in #316 Misc. improvements to templates by @wukevin in #315 Remove incorrect check on template bounds by @wukevin in #323 Use centralized downloading logic for RCSB by @wukev…",
-      "title": "chai-lab · v0.6.1",
-      "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.6.1"
-    },
     "31055dcaae74b555ed769cc9124250691fe57486": {
       "category": "产业动态",
       "first_seen": "2026-10-18",
@@ -764,6 +755,15 @@
       "summary": "Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets Astrobiology Web",
       "title": "Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSWxZUGxoMHhreXRoU3JEUTg2azVTRy0zdkY4eXh1TkxVMDcwSkFDamVvQ21zZ2tNaXltWXhTQnd1MVRHSTlYSGJ5akdmN0tfYlNkTlRFc1NGb0VOVE5BenFfT0J4Y0xmem4yUzBIREQwdmg2N2FRMll2c2FLZnJmVkJZR0Q5YWNMN1g1Uk9pRVlISXB4WTRLT1RQUTlHLTdEZzBHbU01UWR0YVFqQVIyWnJUNXBKS3RjSW14SHlNcjlhRzdsdjUxUGNiNHBRYXo0UU9kYnQ0V3dPZzh6UXMyV1BLdlFrQzhuRnlrR1JleXo?oc=5"
+    },
+    "31c77b39dbc7c4356002cbd328880b100e4b6b6e": {
+      "category": "产业动态",
+      "first_seen": "2026-12-19",
+      "published": "2026-12-18",
+      "source": "TradingView",
+      "summary": "Biowings Therapeutics Raises Over RMB 100 Million in Seed Financing to Develop Better Medicines Through AI Protein Engineering TradingView",
+      "title": "Biowings Therapeutics Raises Over RMB 100 Million in Seed Financing to Develop Better Medicines Through AI Protein Engineering",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOQjVET2l6bmhwQ0x2c3JKcjNJV1JlY0I3aXJkd2FZUF9GdE83Y0I2SFRvd2c1bS02Wm9YcWxpQ0FnemNBdTFHOHY3c1N0YUJkSWV6cXJXdC14OTR6TExDOW9YZkZpNzZHY2VGS0JDSDVMOXh1OG9ERl91bUFrSmw0M2dkVFFmSUxvZk9EaDZUNUVvQUV5UW82ZmozR0FkUHN1TGVVSlU3LXVGemMybnJRMUtBMnExWmRUc3Y3U3RxVUtRRFRzU1VhUHFCXzR0M0V1RkNfS2c2RnFJRldWREVxNkJoM3kyaTFZaXdKLXlYM2ltQl9HcDRHQXBVT2tXM1FSc3dUVFR3TWw1RU1SM3c0bFdLSGtXRWJIUkx1cmFkYW81QQ?oc=5"
     },
     "322f3c7282c4a5b8e758a81475169d13157769c2": {
       "category": "产业动态",
@@ -1161,15 +1161,6 @@
       "title": "JW Pharmaceutical joins 23 billion won space-based AI drug discovery project",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zLTBVc3d4YURmMXUxNTFoQXROSjZHaG1CMnJFcVJuXzdCUXVWTWxPMFktaFFSdGhFVzR0Q2JUdG1HdTlxR0tHZkVXZUdudFhZZ3lyTVM1TGhkeDJLUDdCSktXblJrc21wcDZYUFlR?oc=5"
     },
-    "4e7c6d0dd4cc0154ebbedfb22eeedfaf1bd8580b": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2025-06-07",
-      "source": "GitHub · jwohlwend/boltz",
-      "summary": "No content.",
-      "title": "boltz · Boltz v2.0.3: Patch CCD affinity",
-      "url": "https://github.com/jwohlwend/boltz/releases/tag/v2.0.3"
-    },
     "4e99ba2a0e1cc781a5fd117c3fd2f867f8052213": {
       "category": "产业动态",
       "first_seen": "2026-10-09",
@@ -1340,15 +1331,6 @@
       "summary": "How does AlphaFold help scientists study protein structures? Britannica",
       "title": "How does AlphaFold help scientists study protein structures?",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeG9zMFhld2pLa20wT3phQnRQWk9NdGw1S3FWRFVDdEJKN0dFd2laUVVWa1NxQzBfLUR1SzFibnpUYmFzVlZWM3pqR1lUOUlMcklTNThzOHJJaWhmMFBPSTl1c0Z5dloyelVlSjhtU09vLWxrSnA3SEUzSXRfUGhQMjdBSjRiRGNNcXgyVi1KQV9rVkFNRjdrLXF2UHNfdw?oc=5"
-    },
-    "5a0be3192114064825f95b3a2091c9b6c4c76042": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2025-02-18",
-      "source": "GitHub · chaidiscovery/chai-lab",
-      "summary": "What's Changed Major changes Template support by @wukevin in #300 Support for subsampling different MSAs at each recycle and running multiple trunks by @wukevin in #302 #305 #306 Minor changes Update README.md, mention L40s (48 GB is enoug…",
-      "title": "chai-lab · v0.6.0",
-      "url": "https://github.com/chaidiscovery/chai-lab/releases/tag/v0.6.0"
     },
     "5a8efc9491f71284ad029c6d8440c2e06c9d8c2c": {
       "category": "产业动态",
@@ -1800,6 +1782,24 @@
       "title": "ChatGPT and Claude design functional proteins, challenging DeepMind’s AlphaFold",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wUURUOGZIeDhPMlRtOVFLanBhREt3dVVNN0F6b3R3SVMtcktVcVlReVpXaTFIR2swaTJnb296VFg0aVZlUDU0RHYybVptMlZjUUtpUQ?oc=5"
     },
+    "83d5bf36c0f35851c04932f34b9ad9a9269faca8": {
+      "category": "产业动态",
+      "first_seen": "2026-12-19",
+      "published": "2026-12-15",
+      "source": "R&D World",
+      "summary": "Google DeepMind releases 154.7 million AlphaFold Kinome predictions R&D World",
+      "title": "Google DeepMind releases 154.7 million AlphaFold Kinome predictions",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1g0bHJKU0x5NlZhOUc4ODdMR1FBWXJPRDNPZWY0ckFSY01iNkJONGkxU2lkaE1PTUpZTTF4d052YTRKeDZBOEVCZnBCNndxUURoMEdId2VXYUFLNGs3X1hIWHVpWW83ZVNGR3cxZ3YzaDUtR041RU4ydEZuUlgwZDE2STVTRHlvc2c?oc=5"
+    },
+    "857567a661bb52ff1c66f3e725e5c0df0c803bc0": {
+      "category": "产业动态",
+      "first_seen": "2026-12-19",
+      "published": "2026-12-10",
+      "source": "NeoTeo",
+      "summary": "AlphaFold Kinome kinase predictions, explained NeoTeo",
+      "title": "AlphaFold Kinome kinase predictions, explained",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHA3T3FUdFYxSVJkV3FyNUlka1ZJWngwSzctRXVES2FZRHpLMkp2bVJhaTJ2RmxNV1pEbnh0SG1pRkc1RE1UWUJLMTlsaXVVZDRfSDZTaXgwR3BkNDVvdFVoVlVFSGFLVFZvamllWjN2RGZ3SVBFeVlvWU4zTERVQW54eTI?oc=5"
+    },
     "860db636fb2e50304ce8b0a7b4a227ce512390a7": {
       "category": "产业动态",
       "first_seen": "2026-09-29",
@@ -2196,15 +2196,6 @@
       "title": "Pooled AlphaFold3 screening maps a bacterium’s protein interactions 100 times faster",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZXdNeDVwb1RUcWxOeXdtUVczNHJFWHkwdmhDeUZWTjBVUG9GcmFrT0xKSFY0MDNvb0M3MFRHTE1IVlRrOG16cUhlanlUSHJGR2VpaG1NcGYwSEhGRXpqVzRCeHByUjVXbFZkc3I0Q0R6ankwVkFWai03ZkU5elh4ckxNZXdlSVJwajUyblNNa1BlVlJOOUtCZlhLcXNVWGdfcHVGVXlYWHVmV2dF?oc=5"
     },
-    "9beba5e95f5b43455a8f83ca7ef669960c9686ac": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2025-01-23",
-      "source": "GitHub · google-deepmind/alphafold3",
-      "summary": "Version 3.0.1 provides new features, improves performance, improves documentation, and fixes bugs. We thank everyone who reported issues, proposed new features, and submitted PRs! Change log Below is a selection of new features, performanc…",
-      "title": "alphafold3 · AlphaFold v3.0.1",
-      "url": "https://github.com/google-deepmind/alphafold3/releases/tag/v3.0.1"
-    },
     "9da7bcace8b665d5adb727243cee8e356b10ef66": {
       "category": "产业动态",
       "first_seen": "2026-11-01",
@@ -2529,6 +2520,15 @@
       "title": "GPT-6 Models Exhibit Protein Design Capabilities Using Reasoning and Code",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mYk1xSnVTNFNwN0Z4VkliUUU5dldFYTFxMFlsb2VCUjZCbWVwcGJoQk42VkNsUDMwYWk4MEdMRkJFSy1icFZQNEEzaDlSNjJqaE1sS2dueGVHNWpBaTBuVU8xejVOUWFLUnZjRnB2RQ?oc=5"
     },
+    "b1d6ee39ef968424988b091d46a5cb50fd7199bc": {
+      "category": "产业动态",
+      "first_seen": "2026-12-19",
+      "published": "2026-11-19",
+      "source": "AI Weekly",
+      "summary": "Boltz Raises $110M Series A Led by Bessemer for Drug-Design AI AI Weekly",
+      "title": "Boltz Raises $110M Series A Led by Bessemer for Drug-Design AI",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQjl5Q0Z4Qzc0WGxDQVg3Mnl4emozYi1kUDZ3Z0pmaldKWjAyU1MxdDk1UXNOSC1icGdpSTU0QU5WMU0xNkhCdGtyaXBGb0tUdEpkOUFwLVQ3a0xGbnRYWVRsQWc3VnJWWW5mOTJPSFZ2NURVdDJKOEptcHlnUnRfWm5iVUZkWDJrN0FHSGk3V2VVUQ?oc=5"
+    },
     "b2551dca4dedad3a1c936e9037df04fb72ae178c": {
       "category": "产业动态",
       "first_seen": "2026-10-07",
@@ -2573,6 +2573,15 @@
       "summary": "Mechanistic Interpretability Shows How AlphaFold 3 Extracts Protein Structural Hypotheses Bioengineer.org",
       "title": "Mechanistic Interpretability Shows How AlphaFold 3 Extracts Protein Structural Hypotheses",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUjlDSlBsemdzMjJnSEpCSF9ITTZxUklfMGFiSFhZX3JtVU4yWHozZ0picHhpdVNjRWZ4UkFxU1IwcE8wYV9VanpPRHQ0SXZnVWVPeWtBZm9RdmZKbU1jbmhzek9OSzVFY0pNRnNTc3ZoNXI1c2VNUjlIVllNVkhpbzV6anlvbzhzN1hVcEVyT1hrWm5ldFNQZVpmRUFGSl9uVTNCczlRakp5MGdiSUNZMTJMTFk?oc=5"
+    },
+    "b6454dfa83057109495f4580daa3e6c7fed3d583": {
+      "category": "产业动态",
+      "first_seen": "2026-12-19",
+      "published": "2026-12-18",
+      "source": "The City University of New York",
+      "summary": "Can the AlphaFold AI Program Do for Chemistry What It Did for Biology? The City University of New York",
+      "title": "Can the AlphaFold AI Program Do for Chemistry What It Did for Biology?",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHI5TU1GTlIxQnNOTmtMaVFzNjktU0d3SVBRWF9mNFZJVHhIRS12bzVjaWxMZGRsdTQwMXJGUVZEZl8yYWxiejE0UWFpV0JXdnNnR2MwZ3REOVF0b1h4d1NyX3RNcGhIU0xhSEp2YlRRU0dwbXU5ZEplVndURGFDZF9heEpEUGlwZjJMWGc5aUo4ZUw3WnRrUk5KT1lXMGR5VXpxMFpuZjlMODdEc2puMlhrY0piaG5nbWM0?oc=5"
     },
     "b6a54f40b847a0df7d6d04ad49945246b84db38b": {
       "category": "产业动态",
@@ -2753,15 +2762,6 @@
       "summary": "Scientists discover protein knot once thought impossible – thanks to AI Science in Poland",
       "title": "Scientists discover protein knot once thought impossible – thanks to AI",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMW5qMUVTV1pzX1ZoTkFURUttWnBrQXlnQURzRlFHdXliXzdOMmFIZ3hSMkI0N0d4UzFMWGo2Y2VnWDdSZlhCdnhZakp2aGduNnYyQmJmOExVUnNSUllRMVI2T3hnQWxoeVdlMjZ1Zm1sckFENGVpbHNxd051U2VQelNFeXh3V3EtdFZmTUJ4ak5KYi1oakxZMGNYNVdiTTV0ekt5cldRb1JsQjU5Z25HWUVxZlI5QXRWMXNrNmFiOA?oc=5"
-    },
-    "c235d2227136e7c3e91310d38e9d162abc35c40f": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2025-06-11",
-      "source": "GitHub · jwohlwend/boltz",
-      "summary": "New Features This release introduces two novel kernels from NVIDIA for the triangular attention and triangular multiplication layers, achieve 2x speedup and large memory savings! Changes The kernels are on by default for CUDA users with Am…",
-      "title": "boltz · Boltz v2.1.1: New CUDA kernels from NVIDIA",
-      "url": "https://github.com/jwohlwend/boltz/releases/tag/v2.1.1"
     },
     "c2405bedaeaa3bc154ad2edc793a18c5fd8d7fcb": {
       "category": "产业动态",
@@ -2961,15 +2961,6 @@
       "title": "Isomorphic raises record $5B series C to scale AI drug discovery",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTS1CZWI3akFvQUF5d0IzeDh6akxxOXJsSWliMXQ0aTdlazh5bXFIV1pFQ2RhR3RfaFYydTFRaUNHeGVVRDVIckVSV00zQnkyMXF0dGtpeGdDV2FXazgzOHlWRlROTThKUUZzSmNqRDhTX2g0bU1tamY4UldOT0lqcVZucDBiWGNFOWlJSFNiR2gzcFVwY3pmalRPbExZN1JlZ0ZodzZjZw?oc=5"
     },
-    "d00ed97cd99c261ec4ef681f38b5fa958add3df1": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2025-06-11",
-      "source": "GitHub · jwohlwend/boltz",
-      "summary": "No content.",
-      "title": "boltz · Boltz v2.1.0",
-      "url": "https://github.com/jwohlwend/boltz/releases/tag/v2.1.0"
-    },
     "d02b5f6427b604a50a60be046929c2706ed878d2": {
       "category": "产业动态",
       "first_seen": "2026-12-05",
@@ -3086,6 +3077,15 @@
       "summary": "Nvidia Enters Healthcare AI Partnerships; Unveils Open Protein Design Model Yahoo Finance",
       "title": "Nvidia Enters Healthcare AI Partnerships; Unveils Open Protein Design Model",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakFXcG1SMHhnWWRoWXdVTDBYLVdkTW5jd3Y1MWJKakpnamdTSG4xUjdCN0JLbDhDanZXZzFUQ1RHaUJyV3cyUnlkZ3BqOHVXWHRtZC1ReTBWQXAwenpiSWYtYk9RRDZrWHlLcnRtVzE2Wl85UmpndVYxVGpkVGM1N3Fxb0dWR0V4ZHZGMGU1ODZfdXRWR21INk4wYno2Z3RyWVg0ZGEzVQ?oc=5"
+    },
+    "d74ef3d3a29336768c8264a25192e0360e1c5de7": {
+      "category": "产业动态",
+      "first_seen": "2026-12-19",
+      "published": "2026-12-18",
+      "source": "Fierce Biotech",
+      "summary": "Agents abound: Anthropic conjectures and Lilly partners in AI drug discovery Fierce Biotech",
+      "title": "Agents abound: Anthropic conjectures and Lilly partners in AI drug discovery",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjVyQ0NBSEcxZ1NLRno1THRZNlNFdEFLVU1WTUNPblVVYVN0d3RzeWhlVmRYX2FSUDJ5cHNwSkZfeVJwMU1IaHI3LWNGVHJQYzVjWERHN3hYVFN3VmtuNW9kUW1MS1FYVUw4WURMYnotczFsWmx0LTJ0UXQ2bmNpUHpONGlqUzhEYnVfOTdkbV9oMGdvNUgwVndKV1Nwc2pud0E?oc=5"
     },
     "d7c575fdbe5fb05309a0021f35735d04d2b4a153": {
       "category": "产业动态",
@@ -3601,5 +3601,5 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXdsUE9IOUVHR3pxWm50WFBub2tTTGlSd2pjTjRUUVdCVjNuUHNiX2ZVamlOUUl0WTNIajNxLUJXXzluY3lZekxMbHpWaG1aRzRkSk54c3BaQnU3cEREa0JuYmI2Z2hBNGJkcEFQREMxRk1SYXVaVjJxdm8wTjZDaWhIcnlLd3U1RU5WMThKZzFtZ3Z5YjBTRWhaQzNqQWdSZjUyZFJZNEttYmNzLUpqOTJkWnk3SlE?oc=5"
     }
   },
-  "updated_at": "2026-12-18T05:40:15+00:00"
+  "updated_at": "2026-12-19T05:27:09+00:00"
 }

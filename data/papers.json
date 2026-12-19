@@ -2616,6 +2616,34 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42785405/"
     },
+    "doi:10.1016/j.ijbiomac.2026.155687": {
+      "abstract": "The identification of DNA-binding proteins (DBPs) is essential for elucidating the structure-function relationships of biological macromolecules and understanding gene regulation. Experimental identification approaches are often labor-intensive and costly, whereas existing computational methods continue to face practical limitations. Multiple sequence alignment (MSA)-based approaches require time-consuming homology searches, structure-dependent methods rely on the availability and reliability of protein structures and conventional sequence-based predictors frequently suffer from limited representation capacity. To address these limitations, we propose a multi-view protein language model-based predictor for DNA-binding proteins (MVP-DBP), an alignment-free framework for efficient DBP identification during inference. MVP-DBP integrates complementary residue-level representations from ESM-2, ProtBert and ProtT5 via a learnable fusion module, utilizing a Transformer encoder to capture global sequence dependencies. On the homology-reduced independent test set, MVP-DBP reaches an MCC of 0.6894 and delivers competitive performance across most metrics without explicit evolutionary profile generation. In addition, quantitative attention analysis and structural mapping indicate that high-attention regions show modest alignment with known DNA-binding features.",
+      "authors": [
+        "Guo W",
+        "Zhang L",
+        "Liu T"
+      ],
+      "doi": "10.1016/j.ijbiomac.2026.155687",
+      "first_seen": "2026-12-19",
+      "published": "2026 Dec 18",
+      "reasons": [
+        "protein language model",
+        "ESM",
+        "transformer",
+        "protein",
+        "binding",
+        "sequence"
+      ],
+      "source": "PubMed",
+      "source_id": "43211950",
+      "title": "MVP-DBP: Integrating multi-view protein language models for DNA-binding protein identification.",
+      "topics": [
+        "Protein language models",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211950/"
+    },
     "doi:10.1016/j.isci.2026.117255": {
       "abstract": "",
       "authors": [
@@ -4369,6 +4397,32 @@
       ],
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02852/5467789/FusioBERT-A-Task-Adapted-Peptide-Language-Modeling"
     },
+    "doi:10.1021/acs.jcim.6c03034": {
+      "abstract": "Abstract Cryo-electron microscopy (cryo-EM) has become a central tool for structure-based drug discovery, yet ligand-binding sites often remain substantially less well resolved than the surrounding protein, limiting reliable atomic interpretation. Although deep-learning methods have substantially improved overall cryo-EM map quality, their predominantly protein-focused training limits their ability to recover ligand density. Here we present CryoLigATE, a deep learning framework specifically designed to enhance densities associated with protein-bound ligands in cryo-EM maps. We curate a chemically and structurally diverse data set of more than 6000 protein–ligand complexes from the EMDB and PDB, encompassing drug-like molecules, lipids, steroids, carbohydrates, and other ligand classes, and trained a hybrid convolutional-transformer network to enhance local density around binding pockets. During inference, CryoLigATE automatically extracts the target region from a preliminary atomic model, requiring no manual map preparation and completing localized refinement in seconds on a desktop GPU. Evaluation on an independent test set of 649 complexes demonstrates substantial improvements in ligand resolvability, particularly for maps with poorly resolved binding sites, while preserving high-quality experimental densities. The enhanced maps recover chemically meaningful features, including ligand functional groups and topological continuity, enabling more confident atomic modeling. Because the network can also produce ligand-like density from learned priors where the experimental signal is weak or absent, we provide an omit control that identifies the density supported by the data and recommend that CryoLigATE maps be interpreted together with the original map rather than as independent evidence for a ligand. By learning the structural diversity of ligand features, CryoLigATE addresses a longstanding limitation of cryo-EM map enhancement and provides a useful framework for improving structural interpretation and structure-guided drug discovery.",
+      "authors": [
+        "Nandan Haloi",
+        "Rebecca J. Howard",
+        "Erik Lindahl"
+      ],
+      "doi": "10.1021/acs.jcim.6c03034",
+      "first_seen": "2026-12-19",
+      "published": "2026-12-18",
+      "reasons": [
+        "deep learning",
+        "transformer",
+        "protein",
+        "binding",
+        "structure"
+      ],
+      "source": "Journal of Chemical Information and Modeling",
+      "source_id": "10.1021/acs.jcim.6c03034",
+      "title": "CryoLigATE: Enhancing the Resolvability of Cryo-EM Maps in Protein–Ligand Complexes Using Deep Learning",
+      "topics": [
+        "Protein language models",
+        "Experimental validation"
+      ],
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03034/5496511/CryoLigATE-Enhancing-the-Resolvability-of-Cryo-EM"
+    },
     "doi:10.1021/acs.jcim.6c03090": {
       "abstract": "Abstract Single-pass (bitopic) transmembrane (TM) proteins are highly abundant and functionally diverse, yet their structures remain poorly characterized. Experimental structures of full-length bitopic proteins and their functional complexes are scarce. Although thousands of predicted protein structures from hundreds of proteomes are available, accurately identifying bitopic proteins and determining their orientations within a lipid bilayer remain challenging. Here we developed AlphaPPM, a new pipeline and web server that identifies bitopic proteins from AlphaFold (AF) models and positions them in membranes. Built on the established Positioning of Proteins in Membranes (PPM) and Folding of Membrane-Associated Peptides (FMAP) approaches, AlphaPPM automatically removes low-confidence unstructured regions and signal sequences, separates structural domains, and then reassembles and orients extracellular, intracellular, and TM domains relative to membrane boundaries. We applied and validated the method across complete sets of bitopic proteins from 18 organisms. The results are available through MembranomeX, a dedicated web resource comprising an online database and four web servers. Supplemented by manual curation and cross-validation, the database contains membrane-oriented AF models of 16,697 bitopic proteins organized into 15 functional classes, 664 superfamilies, and 2497 families and data on 7966 protein complexes. Notably, the workflow identified 1225 bitopic proteins absent from established databases. MembranomeX integrates tools for structural modeling, data retrieval, model verification, and 3D visualization, providing a comprehensive platform for evolutionary, structural, and functional analyses of bitopic proteins.",
       "authors": [
@@ -5841,18 +5895,18 @@
       "authors": [],
       "doi": "10.1038/s41592-026-03411-4",
       "first_seen": "2026-12-18",
-      "published": "2026-12-17",
+      "published": "2026 Dec 17",
       "reasons": [
         "protein language model",
         "protein"
       ],
-      "source": "Nat Methods",
-      "source_id": "10.1038/s41592-026-03411-4",
-      "title": "An efficient, effective and interpretable protein language model using sparse experts",
+      "source": "PubMed",
+      "source_id": "43206570",
+      "title": "An efficient, effective and interpretable protein language model using sparse experts.",
       "topics": [
         "Protein language models"
       ],
-      "url": "https://www.nature.com/articles/s41592-026-03411-4"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206570/"
     },
     "doi:10.1038/s41594-026-01880-x": {
       "abstract": "",
@@ -13617,6 +13671,31 @@
       ],
       "url": "https://doi.org/10.64898/2026.12.09.772648"
     },
+    "doi:10.64898/2026.12.11.772873": {
+      "abstract": "Recent advances in protein language models (pLMs) have led to a wide range of methods for predicting protein thermal stability, often reporting remarkably high performance. In this work, we introduce TmBench, a new benchmark dataset designed to rigorously assess the prediction and generalization capabilities of such pLM-based models. TmBench integrates heterogeneous data sources, ranging from proteome-wide thermal proteome profiling to low-throughput differential scanning calorimetry, enabling evaluation across diverse experimental settings. We showed that many state-of-the-art methods, as well as in-house fine-tuned pLM-based models, perform substantially worse under more stringent evaluation protocols. In particular, their performance drops markedly when evaluated on a per-organism basis, highlighting a tendency to predict the organism's growth temperature rather than the protein's melting temperature, two biophysical quantities that are only imperfectly correlated. Stress tests based on synthetic data transformations further confirm these findings. Moreover, when evaluated on external datasets containing previously unseen data, performance declines even further, indicating that common cross-validation strategies are insufficient to mitigate such biases. Our results reveal fundamental limitations in current evaluation practices and emphasize the need for more robust benchmarks. TmBench provides a valuable resource for developing next-generation models capable of disentangling organism- and protein-level signals and accurately capturing the determinants of protein thermal stability, ultimately supporting protein engineering efforts aimed at improving protein thermal resistance.",
+      "authors": [
+        "Coolen, G.",
+        "Rooman, M.",
+        "Pucci, F."
+      ],
+      "doi": "10.64898/2026.12.11.772873",
+      "first_seen": "2026-12-19",
+      "published": "2026-12-18",
+      "reasons": [
+        "protein engineering",
+        "protein language model",
+        "stability",
+        "protein"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.11.772873",
+      "title": "TmBench: Assessing protein language models for predicting protein thermal stability",
+      "topics": [
+        "Protein language models",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.11.772873"
+    },
     "doi:10.64898/2026.12.11.773280": {
       "abstract": "The central challenge in protein engineering is navigating the immense space of possible amino acid sequences to identify rare, function-improving variants. While deep learning has accelerated this search, adapting foundation models to predict beneficial mutations for specific engineering campaigns remains difficult, as models tend to either overfit to existing data or average out site-specific information when regressing against mean-pooled sequence representations. Here, we avoid both failure modes via a novel, regularized dynamic-margin ranking objective that is particularly effective under data-sparse conditions. Our method, named SMITEpro, achieves up to 4.6-fold top-1% enrichment across 106 deep mutational scanning assays, outperforming the prior state-of-the-art sequence-level regression model, EVOLVEpro (3.2-fold). Ensembling SMITEpro with EVOLVEpro further improves discovery of top mutants with a 5.5-fold enrichment. In a prospective experimental campaign, we use this method to engineer a natural catalyst, HpaB, for increased L-DOPA production, evaluating 119 novel amino acid substitutions across six progressively mutated backgrounds. Experimental validation shows a 23.5% hit rate, where several novel mutations match or exceed previously measured variants, ultimately achieving a 42.5-fold improvement over wild-type. A post-hoc analysis suggests that experimental failure is often due to loss of thermodynamic stability, which, when considered, elevated the hit rate to 40.0%. In summary, we believe that the combination of SMITEpro, EVOLVEpro, and stability filtering sets a new standard for protein engineering under data-sparse conditions.",
       "authors": [
@@ -13977,6 +14056,33 @@
         "Experimental validation"
       ],
       "url": "https://doi.org/10.64898/2026.12.16.774509"
+    },
+    "doi:10.64898/2026.12.16.774607": {
+      "abstract": "Natural and engineered peptide-binding proteins typically recognize their ligands through solvent-exposed interfaces. Here, we computationally designed soluble {beta}-barrels that encapsulate -helical, extended and {beta}-hairpin peptide motifs within their structural core. Crystallographic characterization confirmed the designed architectures. Upon removal of the internal peptide motifs, the resulting apo barrels retained substantial secondary structure and specifically recognized their cognate peptides in trans. Detailed biophysical characterization revealed that peptide recognition by a conformationally heterogeneous apo barrel proceeds through the formation of a peptide-bound intermediate, followed by hour-scale conformational maturation into a highly stable complex. Encapsulation-mediated recognition was further exploited to drive transcriptional activation in mammalian cells and engineer a tripartite assembly system enabling concentration-dependent proximity induction through short peptide tags. Together, these findings establish peptide encapsulation as a designable mode of molecular recognition and demonstrate how coupling ligand binding to conformational ordering can enable programmable protein interactions.",
+      "authors": [
+        "Pyatova, E.",
+        "Abriata, L.",
+        "Buckley, S.",
+        "Lau, K.",
+        "Correia, B."
+      ],
+      "doi": "10.64898/2026.12.16.774607",
+      "first_seen": "2026-12-19",
+      "published": "2026-12-18",
+      "reasons": [
+        "de novo design",
+        "protein",
+        "peptide",
+        "binding",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.16.774607",
+      "title": "Unveiling molecular recognition mechanisms in de novo designed beta-barrels",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.16.774607"
     },
     "doi:10.64898/2026.12.16.774640": {
       "abstract": "Motivation: AlphaFold 3 (AF3) predicts biomolecular structures with high accuracy, but its inference memory grows quadratically with input length, so long proteins and large complexes exceed the memory of most GPUs. CUDA unified memory can accommodate larger inputs, at a substantial cost in inference time. Results: We present AlphaFit, a drop-in framework for the official AF3 that runs inference as four separately compiled stages, using compiler estimates to fit each stage to the available GPU memory. AlphaFit increased the largest input from 1,152 to 2,944 tokens with an 8 GB memory budget, from 2,048 to 4,736 with 16 GB and from 3,072 to 7,424 on a 40 GB GPU. Above the original limits AlphaFit was faster than AF3 with unified memory, with median speed-ups of 1.6-5.3-fold per budget and 7-11-fold for the longest inputs that both completed. For models paired by seed and sample, AlphaFit and AF3 had median TM-scores of 0.993-0.999, higher than the corresponding medians between AF3 predictions from different seeds or samples (0.891-0.955). Within an 8 GB budget, AlphaFit folded inputs for which original AF3 needed a 40 GB GPU. Availability and implementation: AlphaFit is available at https://github.com/hemmati-mo/AlphaFit under CC BY-NC-SA 4.0. It contains no model parameters; AF3 weights are obtained from Google DeepMind.",

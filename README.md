@@ -7,23 +7,16 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-18** (`2026-12-18T05:40:11Z`)
+Updated: **2026-12-19** (`2026-12-19T05:27:07Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics](https://doi.org/10.64898/2026.06.10.731383)<br><sub>Teng, D., Pitman, M., Jha, P. K. et al.</sub> | bioRxiv<br>2026-12-17 | Sequence design, Binders and therapeutics, Enzymes and function |
-| 2 | [STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion](https://doi.org/10.1101/2025.11.20.689577)<br><sub>Gabrielli, J., Esposito, M., Briliute, J. et al.</sub> | bioRxiv<br>2026-12-17 | Structure generation, Protein language models, Binders and therapeutics, Enzymes and function |
-| 3 | [Probata: benchmarking protein language models for protein retrieval using experimentally supported activities](https://doi.org/10.64898/2026.12.16.774509)<br><sub>Vaaben, T. H., Sommer, M. O. A.</sub> | bioRxiv<br>2026-12-17 | Protein language models, Enzymes and function, Experimental validation |
-| 4 | [AlphaFit: Memory-efficient AlphaFold 3 for long proteins and complexes on small GPUs](https://doi.org/10.64898/2026.12.16.774640)<br><sub>Hemmati, M., Zarringhalam, K.</sub> | bioRxiv<br>2026-12-17 | Structure generation |
-| 5 | [The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.](https://doi.org/10.64898/2026.12.16.774716)<br><sub>Wang, W., Cai, Y., Meng, J. et al.</sub> | bioRxiv<br>2026-12-17 | Sequence design, Binders and therapeutics, Experimental validation |
-| 6 | [Adapting protein language models to the candidate pool: Transductive learning for antibody developability under distribution shift](https://doi.org/10.64898/2026.12.15.774388)<br><sub>Masud, Z. I., Boroumand, M.</sub> | bioRxiv<br>2026-12-17 | Protein language models, Binders and therapeutics |
-| 7 | [Protein language model enables metagenomic-scale reconstruction of viral structural evolution](https://doi.org/10.64898/2026.12.16.774483)<br><sub>Kim, D., Weikert, F., Hulo, C. et al.</sub> | bioRxiv<br>2026-12-17 | Protein language models |
-| 8 | [An efficient, effective and interpretable protein language model using sparse experts](https://www.nature.com/articles/s41592-026-03411-4)<br><sub>Unknown authors</sub> | Nat Methods<br>2026-12-17 | Protein language models |
-| 9 | [TEDlm: domain-centric protein language models for homology, contact, and function prediction](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag948/9258625)<br><sub>Tiejun Wei, Shaun M Kandathil, Daniel W A Buchan et al.</sub> | Bioinformatics<br>2026-12-17 | Structure generation, Protein language models, Enzymes and function |
-| 10 | [Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design.](https://pubmed.ncbi.nlm.nih.gov/43203699/)<br><sub>Rousset Y, Kroll A, Lercher MJ</sub> | PubMed<br>2026 Dec 22 | Structure generation, Sequence design, Enzymes and function |
-| 11 | [Beyond prediction: Toward explainable protein function annotation with ESM-2 and gradient-based saliency mapping.](https://pubmed.ncbi.nlm.nih.gov/43204566/)<br><sub>Esfandabadi VM, Roknabadi SA, Koohi S</sub> | PubMed<br>2026 01 01 | Protein language models, Binders and therapeutics, Enzymes and function |
+| 1 | [Unveiling molecular recognition mechanisms in de novo designed beta-barrels](https://doi.org/10.64898/2026.12.16.774607)<br><sub>Pyatova, E., Abriata, L., Buckley, S. et al.</sub> | bioRxiv<br>2026-12-18 | Binders and therapeutics |
+| 2 | [TmBench: Assessing protein language models for predicting protein thermal stability](https://doi.org/10.64898/2026.12.11.772873)<br><sub>Coolen, G., Rooman, M., Pucci, F.</sub> | bioRxiv<br>2026-12-18 | Protein language models, Experimental validation |
+| 3 | [CryoLigATE: Enhancing the Resolvability of Cryo-EM Maps in Protein–Ligand Complexes Using Deep Learning](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03034/5496511/CryoLigATE-Enhancing-the-Resolvability-of-Cryo-EM)<br><sub>Nandan Haloi, Rebecca J. Howard, Erik Lindahl</sub> | Journal of Chemical Information and Modeling<br>2026-12-18 | Protein language models, Experimental validation |
+| 4 | [MVP-DBP: Integrating multi-view protein language models for DNA-binding protein identification.](https://pubmed.ncbi.nlm.nih.gov/43211950/)<br><sub>Guo W, Zhang L, Liu T</sub> | PubMed<br>2026 Dec 18 | Protein language models, Enzymes and function, Experimental validation |
 
 ### Paper Directory / 文献目录
 
@@ -31,8 +24,8 @@ Updated: **2026-12-18** (`2026-12-18T05:40:11Z`)
 |---|---:|
 | [Structure Generation / 结构生成](#paper-category-structure-generation) | 121 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 52 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 143 |
-| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 90 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 146 |
+| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 91 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 23 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 8 |
 | [General / 综合](#paper-category-general) | 53 |
@@ -42,9 +35,9 @@ Updated: **2026-12-18** (`2026-12-18T05:40:11Z`)
 <a id="paper-category-structure-generation"></a>
 #### Structure Generation / 结构生成 (121)
 
+- [TEDlm: domain-centric protein language models for homology, contact, and function prediction](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag948/9258625) (Bioinformatics, 2026-12-17; first seen 2026-12-18; Structure generation, Protein language models, Enzymes and function)
 - [STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion](https://doi.org/10.1101/2025.11.20.689577) (bioRxiv, 2026-12-17; first seen 2026-12-18; Structure generation, Protein language models, Binders and therapeutics, Enzymes and function)
 - [AlphaFit: Memory-efficient AlphaFold 3 for long proteins and complexes on small GPUs](https://doi.org/10.64898/2026.12.16.774640) (bioRxiv, 2026-12-17; first seen 2026-12-18; Structure generation)
-- [TEDlm: domain-centric protein language models for homology, contact, and function prediction](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag948/9258625) (Bioinformatics, 2026-12-17; first seen 2026-12-18; Structure generation, Protein language models, Enzymes and function)
 - [Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design.](https://pubmed.ncbi.nlm.nih.gov/43203699/) (PubMed, 2026 Dec 22; first seen 2026-12-18; Structure generation, Sequence design, Enzymes and function)
 - [Calibrated Drug - Target Interaction Prediction via Frozen Chemical and Protein Foundation Models](https://doi.org/10.64898/2026.12.14.773747) (bioRxiv, 2026-12-15; first seen 2026-12-16; Structure generation, Sequence design, Protein language models, Experimental validation)
 - [Inverse Folding with Assignment Flow Matching](http://arxiv.org/abs/2612.22708v1) (arXiv, 2026-12-14; first seen 2026-12-15; Structure generation, Sequence design, Enzymes and function)
@@ -221,12 +214,15 @@ Updated: **2026-12-18** (`2026-12-18T05:40:11Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (143)
+#### Protein Language Models / 蛋白质语言模型 (146)
 
-- [Probata: benchmarking protein language models for protein retrieval using experimentally supported activities](https://doi.org/10.64898/2026.12.16.774509) (bioRxiv, 2026-12-17; first seen 2026-12-18; Protein language models, Enzymes and function, Experimental validation)
+- [TmBench: Assessing protein language models for predicting protein thermal stability](https://doi.org/10.64898/2026.12.11.772873) (bioRxiv, 2026-12-18; first seen 2026-12-19; Protein language models, Experimental validation)
+- [CryoLigATE: Enhancing the Resolvability of Cryo-EM Maps in Protein–Ligand Complexes Using Deep Learning](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03034/5496511/CryoLigATE-Enhancing-the-Resolvability-of-Cryo-EM) (Journal of Chemical Information and Modeling, 2026-12-18; first seen 2026-12-19; Protein language models, Experimental validation)
+- [MVP-DBP: Integrating multi-view protein language models for DNA-binding protein identification.](https://pubmed.ncbi.nlm.nih.gov/43211950/) (PubMed, 2026 Dec 18; first seen 2026-12-19; Protein language models, Enzymes and function, Experimental validation)
 - [Adapting protein language models to the candidate pool: Transductive learning for antibody developability under distribution shift](https://doi.org/10.64898/2026.12.15.774388) (bioRxiv, 2026-12-17; first seen 2026-12-18; Protein language models, Binders and therapeutics)
 - [Protein language model enables metagenomic-scale reconstruction of viral structural evolution](https://doi.org/10.64898/2026.12.16.774483) (bioRxiv, 2026-12-17; first seen 2026-12-18; Protein language models)
-- [An efficient, effective and interpretable protein language model using sparse experts](https://www.nature.com/articles/s41592-026-03411-4) (Nat Methods, 2026-12-17; first seen 2026-12-18; Protein language models)
+- [Probata: benchmarking protein language models for protein retrieval using experimentally supported activities](https://doi.org/10.64898/2026.12.16.774509) (bioRxiv, 2026-12-17; first seen 2026-12-18; Protein language models, Enzymes and function, Experimental validation)
+- [An efficient, effective and interpretable protein language model using sparse experts.](https://pubmed.ncbi.nlm.nih.gov/43206570/) (PubMed, 2026 Dec 17; first seen 2026-12-18; Protein language models)
 - [Beyond prediction: Toward explainable protein function annotation with ESM-2 and gradient-based saliency mapping.](https://pubmed.ncbi.nlm.nih.gov/43204566/) (PubMed, 2026 01 01; first seen 2026-12-18; Protein language models, Binders and therapeutics, Enzymes and function)
 - [From implicit learning to explicit structural constraints for efficient protein language modeling](https://www.nature.com/articles/s42256-026-01344-3) (Nat Mach Intell, 2026-12-16; first seen 2026-12-17; Protein language models)
 - [Pooling and layer choice in protein language models: a case study on homology](https://doi.org/10.64898/2026.12.15.774151) (bioRxiv, 2026-12-16; first seen 2026-12-17; Protein language models)
@@ -368,8 +364,9 @@ Updated: **2026-12-18** (`2026-12-18T05:40:11Z`)
 - [Evaluating Protein Language Model Embeddings for Viral Clade Assignment.](https://pubmed.ncbi.nlm.nih.gov/42011844/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Protein language models)
 
 <a id="paper-category-binders-and-therapeutics"></a>
-#### Binders & Therapeutics / 结合蛋白与治疗 (90)
+#### Binders & Therapeutics / 结合蛋白与治疗 (91)
 
+- [Unveiling molecular recognition mechanisms in de novo designed beta-barrels](https://doi.org/10.64898/2026.12.16.774607) (bioRxiv, 2026-12-18; first seen 2026-12-19; Binders and therapeutics)
 - [Large language model agents with adaptive expert context for extracting cyclic peptide structures and properties](https://doi.org/10.64898/2026.12.14.774042) (bioRxiv, 2026-12-16; first seen 2026-12-17; Binders and therapeutics)
 - [Machine Learning-Guided Screening and Molecular Modeling for the Identification of Potential PRMT5 Inhibitors in Cancer](https://doi.org/10.64898/2026.10.19.760131) (bioRxiv, 2026-12-16; first seen 2026-12-16; Binders and therapeutics)
 - [De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation](https://doi.org/10.64898/2026.12.14.773951) (bioRxiv, 2026-12-16; first seen 2026-12-16; Binders and therapeutics, Enzymes and function, Experimental validation)
@@ -559,7 +556,7 @@ Updated: **2026-12-18** (`2026-12-18T05:40:11Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-18](outputs/daily/2026-12-18.md)
+- [Daily report for 2026-12-19](outputs/daily/2026-12-19.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

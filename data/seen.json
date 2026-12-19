@@ -606,6 +606,12 @@
       "title": "ProMaya: A hierarchical universal deep learning framework for accurate and interpretable protein-protein interaction identification.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42785405/"
     },
+    "doi:10.1016/j.ijbiomac.2026.155687": {
+      "first_seen": "2026-12-19",
+      "source": "PubMed",
+      "title": "MVP-DBP: Integrating multi-view protein language models for DNA-binding protein identification.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211950/"
+    },
     "doi:10.1016/j.isci.2026.117255": {
       "first_seen": "2026-10-13",
       "source": "iScience",
@@ -995,6 +1001,12 @@
       "source": "Journal of Chemical Information and Modeling",
       "title": "FusioBERT: A Task-Adapted Peptide Language Modeling Framework for Anti- Fusarium Peptide Discovery",
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02852/5467789/FusioBERT-A-Task-Adapted-Peptide-Language-Modeling"
+    },
+    "doi:10.1021/acs.jcim.6c03034": {
+      "first_seen": "2026-12-19",
+      "source": "Journal of Chemical Information and Modeling",
+      "title": "CryoLigATE: Enhancing the Resolvability of Cryo-EM Maps in Protein–Ligand Complexes Using Deep Learning",
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03034/5496511/CryoLigATE-Enhancing-the-Resolvability-of-Cryo-EM"
     },
     "doi:10.1021/acs.jcim.6c03090": {
       "first_seen": "2026-11-11",
@@ -2952,6 +2964,12 @@
       "title": "Protein language models and early sampling reveal lineage-specific gene families in mayfly gill regeneration",
       "url": "https://doi.org/10.64898/2026.12.09.772648"
     },
+    "doi:10.64898/2026.12.11.772873": {
+      "first_seen": "2026-12-19",
+      "source": "bioRxiv",
+      "title": "TmBench: Assessing protein language models for predicting protein thermal stability",
+      "url": "https://doi.org/10.64898/2026.12.11.772873"
+    },
     "doi:10.64898/2026.12.11.773280": {
       "first_seen": "2026-12-12",
       "source": "bioRxiv",
@@ -3029,6 +3047,12 @@
       "source": "bioRxiv",
       "title": "Probata: benchmarking protein language models for protein retrieval using experimentally supported activities",
       "url": "https://doi.org/10.64898/2026.12.16.774509"
+    },
+    "doi:10.64898/2026.12.16.774607": {
+      "first_seen": "2026-12-19",
+      "source": "bioRxiv",
+      "title": "Unveiling molecular recognition mechanisms in de novo designed beta-barrels",
+      "url": "https://doi.org/10.64898/2026.12.16.774607"
     },
     "doi:10.64898/2026.12.16.774640": {
       "first_seen": "2026-12-18",
