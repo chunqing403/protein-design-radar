@@ -3507,6 +3507,28 @@
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002277"
     },
+    "doi:10.1016/j.sbi.2026.103453": {
+      "abstract": "",
+      "authors": [
+        "Yudong Yan",
+        "Zilin Song",
+        "Jing Huang"
+      ],
+      "doi": "10.1016/j.sbi.2026.103453",
+      "first_seen": "2026-12-20",
+      "published": "2027-02",
+      "reasons": [
+        "artificial intelligence",
+        "protein"
+      ],
+      "source": "Current Opinion in Structural Biology",
+      "source_id": "10.1016/j.sbi.2026.103453",
+      "title": "Artificial intelligence for protein conformational modeling: States, ensembles, and dynamics",
+      "topics": [
+        "General"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002356"
+    },
     "doi:10.1016/j.str.2026.10.012": {
       "abstract": "",
       "authors": [
@@ -14116,7 +14138,7 @@
       ],
       "doi": "10.64898/2026.12.16.774716",
       "first_seen": "2026-12-18",
-      "published": "2026-12-17",
+      "published": "2026-12-18",
       "reasons": [
         "protein design",
         "inverse folding",

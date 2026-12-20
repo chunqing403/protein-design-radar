@@ -7,16 +7,13 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-19** (`2026-12-19T05:27:07Z`)
+Updated: **2026-12-20** (`2026-12-20T05:16:58Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Unveiling molecular recognition mechanisms in de novo designed beta-barrels](https://doi.org/10.64898/2026.12.16.774607)<br><sub>Pyatova, E., Abriata, L., Buckley, S. et al.</sub> | bioRxiv<br>2026-12-18 | Binders and therapeutics |
-| 2 | [TmBench: Assessing protein language models for predicting protein thermal stability](https://doi.org/10.64898/2026.12.11.772873)<br><sub>Coolen, G., Rooman, M., Pucci, F.</sub> | bioRxiv<br>2026-12-18 | Protein language models, Experimental validation |
-| 3 | [CryoLigATE: Enhancing the Resolvability of Cryo-EM Maps in Protein–Ligand Complexes Using Deep Learning](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03034/5496511/CryoLigATE-Enhancing-the-Resolvability-of-Cryo-EM)<br><sub>Nandan Haloi, Rebecca J. Howard, Erik Lindahl</sub> | Journal of Chemical Information and Modeling<br>2026-12-18 | Protein language models, Experimental validation |
-| 4 | [MVP-DBP: Integrating multi-view protein language models for DNA-binding protein identification.](https://pubmed.ncbi.nlm.nih.gov/43211950/)<br><sub>Guo W, Zhang L, Liu T</sub> | PubMed<br>2026 Dec 18 | Protein language models, Enzymes and function, Experimental validation |
+| 1 | [Artificial intelligence for protein conformational modeling: States, ensembles, and dynamics](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002356)<br><sub>Yudong Yan, Zilin Song, Jing Huang</sub> | Current Opinion in Structural Biology<br>2027-02 | General |
 
 ### Paper Directory / 文献目录
 
@@ -28,7 +25,7 @@ Updated: **2026-12-19** (`2026-12-19T05:27:07Z`)
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 91 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 23 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 8 |
-| [General / 综合](#paper-category-general) | 53 |
+| [General / 综合](#paper-category-general) | 54 |
 
 ### Categorized Paper Library / 分类文献库
 
@@ -160,8 +157,8 @@ Updated: **2026-12-19** (`2026-12-19T05:27:07Z`)
 <a id="paper-category-sequence-design"></a>
 #### Sequence Design / 序列设计 (52)
 
+- [The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.](https://doi.org/10.64898/2026.12.16.774716) (bioRxiv, 2026-12-18; first seen 2026-12-18; Sequence design, Binders and therapeutics, Experimental validation)
 - [MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics](https://doi.org/10.64898/2026.06.10.731383) (bioRxiv, 2026-12-17; first seen 2026-12-18; Sequence design, Binders and therapeutics, Enzymes and function)
-- [The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.](https://doi.org/10.64898/2026.12.16.774716) (bioRxiv, 2026-12-17; first seen 2026-12-18; Sequence design, Binders and therapeutics, Experimental validation)
 - [MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody–Antigen Kinetics](https://pubs.acs.org/jctcce/article/doi/10.1021/acs.jctc.6c01926/5495652/MAHLER-Integrating-Metadynamics-and-Inverse) (Journal of Chemical Theory and Computation, 2026-12-16; first seen 2026-12-17; Sequence design, Binders and therapeutics, Enzymes and function)
 - [TargetTrace: An Interpretable Deep Learning Framework for Residue-Level Drug–Target Interaction and Potency Profiling](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03271/5483754/TargetTrace-An-Interpretable-Deep-Learning) (Journal of Chemical Information and Modeling, 2026-12-09; first seen 2026-12-09; Sequence design, Binders and therapeutics, Experimental validation)
 - [Graph-Residual: Controlled Relational Adaptation of Protein Language Model Embeddings with Heterogeneous Biological Context](https://doi.org/10.64898/2026.12.06.771805) (bioRxiv, 2026-12-09; first seen 2026-12-09; Sequence design, Protein language models, Enzymes and function)
@@ -216,8 +213,8 @@ Updated: **2026-12-19** (`2026-12-19T05:27:07Z`)
 <a id="paper-category-protein-language-models"></a>
 #### Protein Language Models / 蛋白质语言模型 (146)
 
-- [TmBench: Assessing protein language models for predicting protein thermal stability](https://doi.org/10.64898/2026.12.11.772873) (bioRxiv, 2026-12-18; first seen 2026-12-19; Protein language models, Experimental validation)
 - [CryoLigATE: Enhancing the Resolvability of Cryo-EM Maps in Protein–Ligand Complexes Using Deep Learning](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03034/5496511/CryoLigATE-Enhancing-the-Resolvability-of-Cryo-EM) (Journal of Chemical Information and Modeling, 2026-12-18; first seen 2026-12-19; Protein language models, Experimental validation)
+- [TmBench: Assessing protein language models for predicting protein thermal stability](https://doi.org/10.64898/2026.12.11.772873) (bioRxiv, 2026-12-18; first seen 2026-12-19; Protein language models, Experimental validation)
 - [MVP-DBP: Integrating multi-view protein language models for DNA-binding protein identification.](https://pubmed.ncbi.nlm.nih.gov/43211950/) (PubMed, 2026 Dec 18; first seen 2026-12-19; Protein language models, Enzymes and function, Experimental validation)
 - [Adapting protein language models to the candidate pool: Transductive learning for antibody developability under distribution shift](https://doi.org/10.64898/2026.12.15.774388) (bioRxiv, 2026-12-17; first seen 2026-12-18; Protein language models, Binders and therapeutics)
 - [Protein language model enables metagenomic-scale reconstruction of viral structural evolution](https://doi.org/10.64898/2026.12.16.774483) (bioRxiv, 2026-12-17; first seen 2026-12-18; Protein language models)
@@ -498,8 +495,9 @@ Updated: **2026-12-19** (`2026-12-19T05:27:07Z`)
 - [Transferable Implicit Solvent Machine Learning Potential for Drugs and Proteins Approaching Ab Initio Accuracy](http://arxiv.org/abs/2607.10887v1) (arXiv, 2026-07-12; first seen 2026-07-14; Experimental validation)
 
 <a id="paper-category-general"></a>
-#### General / 综合 (53)
+#### General / 综合 (54)
 
+- [Artificial intelligence for protein conformational modeling: States, ensembles, and dynamics](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002356) (Current Opinion in Structural Biology, 2027-02; first seen 2026-12-20; General)
 - [Deep learning enables resolution-enhanced protein MAS NMR](https://doi.org/10.64898/2026.12.15.774220) (bioRxiv, 2026-12-16; first seen 2026-12-17; General)
 - [Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design](https://linkinghub.elsevier.com/retrieve/pii/S0300908426003536) (Biochimie, 2026-12; first seen 2026-12-16; General)
 - [328 Artificial intelligence-driven protein clock to estimate epidermal biological age - results from the inspire-T cohort](https://linkinghub.elsevier.com/retrieve/pii/S0022202X26042107) (Journal of Investigative Dermatology, 2026-12; first seen 2026-12-09; General)
@@ -556,7 +554,7 @@ Updated: **2026-12-19** (`2026-12-19T05:27:07Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-19](outputs/daily/2026-12-19.md)
+- [Daily report for 2026-12-20](outputs/daily/2026-12-20.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

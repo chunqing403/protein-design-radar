@@ -117,15 +117,6 @@
       "title": "bionemo-framework · v2.7.1: Updated Version",
       "url": "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/releases/tag/v2.7.1"
     },
-    "072a13b24fd799251713b54eb72c95d5de127a9e": {
-      "category": "研究机构",
-      "first_seen": "2026-09-29",
-      "published": "2025-07-17",
-      "source": "Institute for Protein Design",
-      "summary": "Custom proteins made with AI bind disordered proteins and peptides with atomic precision. The post Hitting ‘undruggable’ disease targets first appeared on Institute for Protein Design .",
-      "title": "Hitting ‘undruggable’ disease targets",
-      "url": "https://www.ipd.uw.edu/2025/07/hitting-undruggable-disease-targets/"
-    },
     "075b138312ef67aa8683b70b72eb47b4c3703e73": {
       "category": "产业动态",
       "first_seen": "2026-12-11",
@@ -918,15 +909,6 @@
       "title": "He Won the Nobel Prize for Protein Design. Now He Uses AI to Create Molecules Not Found in Nature",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHZvcU1fUjVJdzRHN1VjYmpMSkUzWTR6eklGTU9LZVNJSlo2VjhLY2NLUUFVRzM4QUl0cmdsM0I4R3p6Z2lsWm91MGVfejZmWXVTZW03djRkYmloaDdhSG5CeU82bFV3aE9VLUhqczZjdWFxYVN3VzdSTzRDYjlIRmNkc21jY1dpSldhXzdQYVRTbDREX2gtblNYc1lfX2w3QTljbw?oc=5"
     },
-    "3fbceed81ec9f0274ae01fd65ae371ae3ccc4d7a": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2025-07-15",
-      "source": "GitHub · jwohlwend/boltz",
-      "summary": "Highlight Fixes for contact and pocket conditioning which was not fully functional for Boltz2 New potentials Kernels are now optional to avoid installation issues on non-linux platforms New security features for use of the MSA server (than…",
-      "title": "boltz · Boltz v2.2.0: Contact conditioning fixes, new potentials",
-      "url": "https://github.com/jwohlwend/boltz/releases/tag/v2.2.0"
-    },
     "3fe409d4741303a5ecd5cc2fb8197d449b526e4a": {
       "category": "产业动态",
       "first_seen": "2026-12-07",
@@ -1655,6 +1637,15 @@
       "summary": "JW Pharmaceutical Taps Space Microgravity Protein Structure Data for AI Drug Discovery BigGo Finance",
       "title": "JW Pharmaceutical Taps Space Microgravity Protein Structure Data for AI Drug Discovery",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KQ1FDRVF0NlFGazduV0RjQjJEbDhzcEY1WWhNdGNWNFhJN2ppbDBSSGxvRW14cTFENjNuZjlOZDgwdXBUU01vYjJuY3AxRGhoR25CTkFoSFRjMGNjazJ6NFFoYVByZGJTLXJUOFhEWDNnMUNEQkE?oc=5"
+    },
+    "78b5062e7f804a9a03500524a20c4fce1c34c5e3": {
+      "category": "产业动态",
+      "first_seen": "2026-12-20",
+      "published": "2026-12-02",
+      "source": "Digg",
+      "summary": "Profluent pitches an “autopilot for protein design” that learns from the lab Digg",
+      "title": "Profluent pitches an “autopilot for protein design” that learns from the lab",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE96OWxxNTZVOWxaUTluNXpFb2lTYzZDRU9reXlIV0xIOTZETG9STU9TaXFIOVEzdVBPc1VrX0dvaG9WUQ?oc=5"
     },
     "78badf20ec0090a7a8a39ecddd4b52a8bfd9a42c": {
       "category": "产业动态",
@@ -2591,6 +2582,15 @@
       "summary": "Replicating the \"Semiconductor Moment\": An AI Drug Discovery Version of the \"Bottleneck Trade\" Is Taking Shape—Who Will Be the Next \"Shovel Seller\"? 富途牛牛",
       "title": "Replicating the \"Semiconductor Moment\": An AI Drug Discovery Version of the \"Bottleneck Trade\" Is Taking Shape—Who Will Be the Next \"Shovel Seller\"?",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQkhRMzZ3bjJ6c2ozeTRod3FaUHlYazdZYk9vUElmZjdUdi1Fcll5VGdZU3ZnTFNfczhFZFllRXQtR0R6VXk3ZWhrbWFOMkdYUTJaOWJnRURxNXVWNHhRcjR6dWhVclRyNC1VOVBlRGh1SUdOcjN6UDJ5aWEzLWhiMnpVZkNIZXJNQWxobWxRbmpyTUdMU0lIN3ZYeVY5c1hDYjNXSlZmRVM2bzhNdVBIXw?oc=5"
+    },
+    "b6b4e7b11f09a0a5572d39fb2795bd0bbdc013cd": {
+      "category": "产业动态",
+      "first_seen": "2026-12-20",
+      "published": "2026-12-19",
+      "source": "Pulse 2.0",
+      "summary": "Biowings Therapeutics Raises Over RMB 100 Million (About $14.5 Million) Seed Round For AI Protein Engineering Pulse 2.0",
+      "title": "Biowings Therapeutics Raises Over RMB 100 Million (About $14.5 Million) Seed Round For AI Protein Engineering",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWHlZQVZKcDJpQVdBMFY4TngtbXhFQllFcUZuX0dFdmxwMjRGams5U09vS3lqaG5uOHdlR2V3dC1jbHlNSzBoV1o5cTVqWjBVZHYzamMwcktTR2hKRVNxX0Rvdll3T043ZjZnX0JBRUo5LWJwTV9Hb2tfM19aRldQLWZkNFdVUUV0MTd0UFNFcXdOVlZLenlFUHR3cE5sYzRrR1dfX3BsQ2FEVjVOR2FxOEhXVVNRS0RfNVpUdXNqTkRKWG9V?oc=5"
     },
     "b6c767c6bf54ef21b18fac31b20d3d3049fb1097": {
       "category": "产业动态",
@@ -3601,5 +3601,5 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXdsUE9IOUVHR3pxWm50WFBub2tTTGlSd2pjTjRUUVdCVjNuUHNiX2ZVamlOUUl0WTNIajNxLUJXXzluY3lZekxMbHpWaG1aRzRkSk54c3BaQnU3cEREa0JuYmI2Z2hBNGJkcEFQREMxRk1SYXVaVjJxdm8wTjZDaWhIcnlLd3U1RU5WMThKZzFtZ3Z5YjBTRWhaQzNqQWdSZjUyZFJZNEttYmNzLUpqOTJkWnk3SlE?oc=5"
     }
   },
-  "updated_at": "2026-12-19T05:27:09+00:00"
+  "updated_at": "2026-12-20T05:17:01+00:00"
 }

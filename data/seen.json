@@ -810,6 +810,12 @@
       "title": "Protein disorder prediction in the post-AlphaFold and protein language models era",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002277"
     },
+    "doi:10.1016/j.sbi.2026.103453": {
+      "first_seen": "2026-12-20",
+      "source": "Current Opinion in Structural Biology",
+      "title": "Artificial intelligence for protein conformational modeling: States, ensembles, and dynamics",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002356"
+    },
     "doi:10.1016/j.str.2026.10.012": {
       "first_seen": "2026-11-19",
       "source": "Structure",
