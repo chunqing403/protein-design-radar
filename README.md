@@ -7,22 +7,24 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-20** (`2026-12-20T05:16:58Z`)
+Updated: **2026-12-21** (`2026-12-21T05:52:17Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Artificial intelligence for protein conformational modeling: States, ensembles, and dynamics](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002356)<br><sub>Yudong Yan, Zilin Song, Jing Huang</sub> | Current Opinion in Structural Biology<br>2027-02 | General |
+| 1 | [De novo designed protein induces p53-mediated anticancer activity](https://doi.org/10.64898/2026.12.18.775093)<br><sub>Stevens, A., Neo, Q. Y., Vosselman, T. et al.</sub> | bioRxiv<br>2026-12-20 | Sequence design, Binders and therapeutics, Experimental validation |
+| 2 | [De novo designed protein binders for programmable control of biomolecular condensates](https://doi.org/10.64898/2026.12.18.775121)<br><sub>Vu, D.-D., Amhaz, S., Lavagna, E. et al.</sub> | bioRxiv<br>2026-12-19 | Binders and therapeutics |
+| 3 | [De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses](https://doi.org/10.64898/2026.12.17.774659)<br><sub>Sasidharan, S., Sokhanran, P., Hsueh, S. C. C. et al.</sub> | bioRxiv<br>2026-12-19 | Sequence design, Binders and therapeutics |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
 | [Structure Generation / 结构生成](#paper-category-structure-generation) | 121 |
-| [Sequence Design / 序列设计](#paper-category-sequence-design) | 52 |
+| [Sequence Design / 序列设计](#paper-category-sequence-design) | 54 |
 | [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 146 |
-| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 91 |
+| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 92 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 23 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 8 |
 | [General / 综合](#paper-category-general) | 54 |
@@ -155,8 +157,10 @@ Updated: **2026-12-20** (`2026-12-20T05:16:58Z`)
 - [CFlowAMP: Property controllable De Novo AMP design via integrating ESM-2 with conditional flow matching.](https://pubmed.ncbi.nlm.nih.gov/41941849/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Structure generation, Protein language models, Binders and therapeutics, Experimental validation)
 
 <a id="paper-category-sequence-design"></a>
-#### Sequence Design / 序列设计 (52)
+#### Sequence Design / 序列设计 (54)
 
+- [De novo designed protein induces p53-mediated anticancer activity](https://doi.org/10.64898/2026.12.18.775093) (bioRxiv, 2026-12-20; first seen 2026-12-21; Sequence design, Binders and therapeutics, Experimental validation)
+- [De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses](https://doi.org/10.64898/2026.12.17.774659) (bioRxiv, 2026-12-19; first seen 2026-12-21; Sequence design, Binders and therapeutics)
 - [The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.](https://doi.org/10.64898/2026.12.16.774716) (bioRxiv, 2026-12-18; first seen 2026-12-18; Sequence design, Binders and therapeutics, Experimental validation)
 - [MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics](https://doi.org/10.64898/2026.06.10.731383) (bioRxiv, 2026-12-17; first seen 2026-12-18; Sequence design, Binders and therapeutics, Enzymes and function)
 - [MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody–Antigen Kinetics](https://pubs.acs.org/jctcce/article/doi/10.1021/acs.jctc.6c01926/5495652/MAHLER-Integrating-Metadynamics-and-Inverse) (Journal of Chemical Theory and Computation, 2026-12-16; first seen 2026-12-17; Sequence design, Binders and therapeutics, Enzymes and function)
@@ -361,8 +365,9 @@ Updated: **2026-12-20** (`2026-12-20T05:16:58Z`)
 - [Evaluating Protein Language Model Embeddings for Viral Clade Assignment.](https://pubmed.ncbi.nlm.nih.gov/42011844/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Protein language models)
 
 <a id="paper-category-binders-and-therapeutics"></a>
-#### Binders & Therapeutics / 结合蛋白与治疗 (91)
+#### Binders & Therapeutics / 结合蛋白与治疗 (92)
 
+- [De novo designed protein binders for programmable control of biomolecular condensates](https://doi.org/10.64898/2026.12.18.775121) (bioRxiv, 2026-12-19; first seen 2026-12-21; Binders and therapeutics)
 - [Unveiling molecular recognition mechanisms in de novo designed beta-barrels](https://doi.org/10.64898/2026.12.16.774607) (bioRxiv, 2026-12-18; first seen 2026-12-19; Binders and therapeutics)
 - [Large language model agents with adaptive expert context for extracting cyclic peptide structures and properties](https://doi.org/10.64898/2026.12.14.774042) (bioRxiv, 2026-12-16; first seen 2026-12-17; Binders and therapeutics)
 - [Machine Learning-Guided Screening and Molecular Modeling for the Identification of Potential PRMT5 Inhibitors in Cancer](https://doi.org/10.64898/2026.10.19.760131) (bioRxiv, 2026-12-16; first seen 2026-12-16; Binders and therapeutics)
@@ -554,7 +559,7 @@ Updated: **2026-12-20** (`2026-12-20T05:16:58Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-20](outputs/daily/2026-12-20.md)
+- [Daily report for 2026-12-21](outputs/daily/2026-12-21.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

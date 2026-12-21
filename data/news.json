@@ -183,7 +183,7 @@
     "0b9a234ed92491dafb58619c4490b0a588e2038b": {
       "category": "产业动态",
       "first_seen": "2026-12-15",
-      "published": "2026-12-11",
+      "published": "2026-12-10",
       "source": "BigGo Finance",
       "summary": "AI Drug Discovery Startup Tacit Labs Raises $48 Million Series A Co-Led by a16z and Sequoia BigGo Finance",
       "title": "AI Drug Discovery Startup Tacit Labs Raises $48 Million Series A Co-Led by a16z and Sequoia",
@@ -714,7 +714,7 @@
     "2febf580702ec37e7ceaba2b5964cf3ae01afc41": {
       "category": "产业动态",
       "first_seen": "2026-12-11",
-      "published": "2026-12-09",
+      "published": "2026-12-18",
       "source": "Gadget Flow",
       "summary": "VERTU AlphaFold Luxury AI Foldable Phone Gadget Flow",
       "title": "VERTU AlphaFold Luxury AI Foldable Phone",
@@ -854,15 +854,6 @@
       "summary": "The Claude effect: In AI drug discovery, commoditisation leads to collaboration pharmaphorum",
       "title": "The Claude effect: In AI drug discovery, commoditisation leads to collaboration",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbFFMOFNXRHlOZ21WUEZTUzd3b09iVEVReHBkUTdMX0pDZXZDMUoxUEFnRTJmU2ZKUFJURlE0VlpYaTE0RUJrQy1kdVY0NEQtc0RLZ1pCZ1VJMnc1bFc4Rl81WDFOR3Y0M3BQNDJkUlBST2FoTGliVDlKWVlVXzk1S1liQU92VHdMS0dZazlEbFhZWnJDNE5heDg2VjlnSGFuMDJ2VA?oc=5"
-    },
-    "39652ecec7575fb5279c314c76061d164c9354a7": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2025-08-27",
-      "source": "GitHub · NVIDIA/bionemo-framework",
-      "summary": "Merge branch 'main' into release-v2.7rc1",
-      "title": "bionemo-framework · 2.7",
-      "url": "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/releases/tag/2.7"
     },
     "3a365fca93b761491319a7e7b557c4caab2c5de5": {
       "category": "产业动态",
@@ -2131,7 +2122,7 @@
       "source": "아시아경제",
       "summary": "JW Pharmaceutical Embarks on AI Drug Development Using Protein Data Obtained in Space 아시아경제",
       "title": "JW Pharmaceutical Embarks on AI Drug Development Using Protein Data Obtained in Space",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyd3JGMFNyb196bFpkNl9HaFdiQ3d4Z3dsVVMzWm4tNjdSdFpILV84VklMS0JUUmI0S19CRlpFUjVoWXhzc044V09xOHhheXI3VjVYWFdzNzB0dFV1VTk1akk5TzVFM0wycUpKbW02cmY4UkE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82bE0zMW92YmxCWE42allGQzhNRGs1WTJUUU4yb2s3YTBmVnJnMzJINHlNd0IyemZHNU1Na0h2UmhNTXJ1UG5Ja3M0cTYzbjM1cDZwcVA0RUhvUXJTRUZzMjdnQkU?oc=5"
     },
     "9657d2d0b06ba1ef2e78be54e901baec1a82e4ad": {
       "category": "产业动态",
@@ -2601,6 +2592,15 @@
       "title": "NVIDIA's CUDA Turns 20: From AlexNet to AlphaFold, the Backbone of Scientific Computing",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51Smh0SmhqS1RiNEN0VUdYaGJVeU55aHdSUTQwX0l2WHdBREtfSjNIVW1ncG1hR3lLYkJZM3dCeVJoZmNhR1RmLWtNU3RCQm1abzdDTzMySEkxNldIWDBzeDNxaFhfSUdjTVJKLVNqNXVfeVpCRWc?oc=5"
     },
+    "b72a8bb164dd950b227e554bfe46c3e0ecfc7b09": {
+      "category": "产业动态",
+      "first_seen": "2026-12-21",
+      "published": "2026-12-19",
+      "source": "AI Funding Tracker",
+      "summary": "Terray Therapeutics Funding: $157M Series C Led by Apandion for AI Drug Discovery AI Funding Tracker",
+      "title": "Terray Therapeutics Funding: $157M Series C Led by Apandion for AI Drug Discovery",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GM0xzX2NQWGltdWRTLUEyU0luYmxCaEs0amtNX3BFQ09MdEVBS2Z1a2c1S1FJZHBiNFlJamZWLUxMb3A4R01XRzdMaTBkVTZUem05V2xzMU1CdHZIeTEzSFFVRjdzckFt?oc=5"
+    },
     "b75d420e4d7f805b4da13a0a93eed3deca0e20b0": {
       "category": "产业动态",
       "first_seen": "2026-10-17",
@@ -2997,15 +2997,6 @@
       "title": "The AI Tools Speeding Up Drug Discovery Come With Risky Fine Print",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYTVaVVZRNXFpUkRJVGNxV1oxdFhoUlJPODNmRnRyYkhHOWUtMzNrYk5tbEtNcnowV21ia3BtM3ZYTWtYVHlXaXFaM3p2em9PWXFMV29pdjlnMGZSUmQzX1oxMHVyTjVtQ0VGTGNQN0ZVb0FOQmFlWWRudFVnWXAzQTZXY243cEZMR0tJN0JYazd2VFNfaHZGRmFWY3JHN3BKTXBnLW9JZVBEZHhhUG9lWkdnSEpzeEZ4R2dZb01PUmNEMUwtdUw3TWxXQjJ0ZWMzdXdMbGFXM1dJQWplVHFIdjNTVzFUMzF6NkE?oc=5"
     },
-    "d2a9f066c56c35317689fc94b5fae8ab139c0f1e": {
-      "category": "研究机构",
-      "first_seen": "2026-09-29",
-      "published": "2025-08-01",
-      "source": "Institute for Protein Design",
-      "summary": "Protein design is expanding from building single molecules to generating entire systems from scratch with parts that work together in ways nature never explored. The post Creating multi-protein systems with atomic precision first appeared…",
-      "title": "Creating multi-protein systems with atomic precision",
-      "url": "https://www.ipd.uw.edu/2025/08/creating-multi-protein-systems/"
-    },
     "d2c76d087805d309fa17c0f7a84b19ccae3da67e": {
       "category": "产业动态",
       "first_seen": "2026-10-01",
@@ -3243,7 +3234,7 @@
     "e2cf4cc611bf67772ed33486172acd51263e0790": {
       "category": "产业动态",
       "first_seen": "2026-12-05",
-      "published": "2026-12-05",
+      "published": "2026-12-04",
       "source": "BigGo Finance",
       "summary": "AI Drug Discovery Boom Continues as Nvidia, Google Both Roll Out Biological Models; Wet-Lab Demand Emerges as New Bottleneck BigGo Finance",
       "title": "AI Drug Discovery Boom Continues as Nvidia, Google Both Roll Out Biological Models; Wet-Lab Demand Emerges as New Bottleneck",
@@ -3582,6 +3573,15 @@
       "title": "OpenProtein.AI Selected to Build Next-Generation Protein Foundation Models Under DARPA Program",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTnlTS2pLMHNFZFI5YldHeUZlUXpqbGpuX214RGJsVVNEczRyRE9Ib01GYXAyRnd4SklnNXY4dUVHbExadkUxekdwU1U5aWZBeTFNUEhlVzl2cEVNWkE1eV9fRl9PTjZMbjZla2c1aVNDZVlTUXdjRU5LRV9NSWhGektlYmdQSi0zdjVuNDlUXzVnNmpHRWNaMG9DWHoxa0JEU2hTbVVoNnJ6R1oxMm9tV2xkTWpPT1VQcVdpZVJmd045SzBv?oc=5"
     },
+    "fd7992d6a277b6c7e6e5255e97bd77209b13eb9e": {
+      "category": "产业动态",
+      "first_seen": "2026-12-21",
+      "published": "2026-12-20",
+      "source": "MLQ.ai",
+      "summary": "Nvidia-backed Terray raises $157M Series C for AI drug discovery MLQ.ai",
+      "title": "Nvidia-backed Terray raises $157M Series C for AI drug discovery",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWtyakVZQTljNXZVdVplX09mbXQxTDB0MnRsd0NjU1UzQ1Zmb21SRWZINTV5VGdfN1UtTThQUGtXaWRtZHRJRGVXVWNaemx1bHZTRXdCaExNZF82Z1dKYWs5MW4zX05Sa2ZKZnZzWWhtaUNEVlg2cDFFTWphZm9wb3psOUhTNV84MnpKag?oc=5"
+    },
     "fe444ff8d97f390915a4277708c0e48242b60413": {
       "category": "研究机构",
       "first_seen": "2026-09-29",
@@ -3601,5 +3601,5 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXdsUE9IOUVHR3pxWm50WFBub2tTTGlSd2pjTjRUUVdCVjNuUHNiX2ZVamlOUUl0WTNIajNxLUJXXzluY3lZekxMbHpWaG1aRzRkSk54c3BaQnU3cEREa0JuYmI2Z2hBNGJkcEFQREMxRk1SYXVaVjJxdm8wTjZDaWhIcnlLd3U1RU5WMThKZzFtZ3Z5YjBTRWhaQzNqQWdSZjUyZFJZNEttYmNzLUpqOTJkWnk3SlE?oc=5"
     }
   },
-  "updated_at": "2026-12-20T05:17:01+00:00"
+  "updated_at": "2026-12-21T05:52:19+00:00"
 }

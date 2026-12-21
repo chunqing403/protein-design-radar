@@ -14156,6 +14156,97 @@
         "Experimental validation"
       ],
       "url": "https://doi.org/10.64898/2026.12.16.774716"
+    },
+    "doi:10.64898/2026.12.17.774659": {
+      "abstract": "The ongoing emergence of new viral strains underscores the need for pandemic preparedness and prevention. However, current SARS-CoV-2 vaccines generate immune responses largely toward immunodominant yet variable spike regions, limiting cross-variant breadth and allowing for antigenic escape. An alternative strategy is to redirect immune responses toward conserved, functionally important spike regions, enabling pan-{beta}-coronavirus protection. Toward this goal, we developed AI-Engineered Grafted Immunogen Scaffolds (AEGIS): de novo-designed proteins presenting native conformations of two functionally important, transiently accessible, discontiguous epitopes within the highly conserved S2 subunit hinge region. Rabbit immunizations with two designed constructs elicited broadly reactive antibodies that neutralized SARS-CoV-2 lineages, SARS-CoV-1 and MERS-CoV in pseudotyped lentiviral assays. Notably, prefusion-stabilizing 2P substitutions (K986P/V987P) used in mRNA vaccines map to one of these conserved epitopes, potentially diminishing antibody response breadth. These findings demonstrate that computationally designed, epitope-focused immunogens can redirect immune response towards conserved spike regions and elicit broad neutralization across divergent {beta}-coronaviruses.",
+      "authors": [
+        "Sasidharan, S.",
+        "Sokhanran, P.",
+        "Hsueh, S. C. C.",
+        "Garg, P.",
+        "Tokuriki, N.",
+        "Plotkin, S. S."
+      ],
+      "doi": "10.64898/2026.12.17.774659",
+      "first_seen": "2026-12-21",
+      "published": "2026-12-19",
+      "reasons": [
+        "de novo design",
+        "antibody"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.17.774659",
+      "title": "De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses",
+      "topics": [
+        "Sequence design",
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.17.774659"
+    },
+    "doi:10.64898/2026.12.18.775093": {
+      "abstract": "The tumor suppressor p53 is frequently inactivated in tumors through mechanisms such as mutation or through suppression of wild-type (WT) p53 by its negative regulator MDM2. Restoring WT p53 activity by inhibiting the MDM2-p53 interaction is therefore a promising therapeutic strategy. However, current approaches rely on small-molecule and peptide antagonists of MDM2, and none has resulted in an approved therapy. An alternative is to target the p53 transactivation domain (TAD) itself. Because the TAD is intrinsically disordered, it has remained undruggable by traditional structure-based approaches. Here, we use de novo protein design to generate binders of the MDM2-binding region of the p53 TAD. The designed binders induce diverse non-canonical conformations in the TAD, and the lead candidate binds with nanomolar affinity. The crystal structure of the complex confirms the design, in which the TAD adopts an extended conformation, unlike the helical conformation of its native binding partners. When delivered intracellularly, mediated by HP peptide coacervates, the binder induces p53-mediated cell death in cancer cells. Our findings show that de novo designed proteins can target the disordered p53 TAD and produce p53-dependent anticancer activity.",
+      "authors": [
+        "Stevens, A.",
+        "Neo, Q. Y.",
+        "Vosselman, T.",
+        "Lohkamp, B.",
+        "Sharma, P.",
+        "Miserez, A.",
+        "Kannan, P.",
+        "Lane, D. P.",
+        "Landreh, M."
+      ],
+      "doi": "10.64898/2026.12.18.775093",
+      "first_seen": "2026-12-21",
+      "published": "2026-12-20",
+      "reasons": [
+        "protein design",
+        "de novo protein",
+        "de novo design",
+        "protein",
+        "peptide",
+        "binding"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.18.775093",
+      "title": "De novo designed protein induces p53-mediated anticancer activity",
+      "topics": [
+        "Sequence design",
+        "Binders and therapeutics",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.18.775093"
+    },
+    "doi:10.64898/2026.12.18.775121": {
+      "abstract": "Controlling the molecular interactions that drive biomolecular condensation offers opportunities to manipulate cellular organization. Here, we demonstrate how de novo designed protein binders can regulate the assembly and composition of synthetic biomolecular condensates in mammalian cells. Using AI-guided protein design and in silico affinity maturation, we generated binders targeting the interaction module of the phase-separating scaffold and experimentally screened 60 candidates. Designed binders were recruited to condensates and suppressed their formation in a concentration- and affinity-dependent manner. Single-cell analysis revealed a transition from client-like recruitment at low binder concentrations to inhibition of condensate formation at higher concentrations. Ultra coarse-grained simulations showed how binders enrich within condensates and disrupt the multivalent network by competing for scaffold interaction sites. Furthermore, coupling designed binders to an RNA-binding domain enabled selective RNA recruitment to condensates. Our work establishes genetically encodable molecular regulators for programming condensate assembly and composition without redesigning the underlying scaffold.",
+      "authors": [
+        "Vu, D.-D.",
+        "Amhaz, S.",
+        "Lavagna, E.",
+        "Rakotomalala-lo, E.",
+        "Aera, V.",
+        "Plamont, M.-A.",
+        "Barducci, A.",
+        "Gueroui, Z.",
+        "Bonomi, M."
+      ],
+      "doi": "10.64898/2026.12.18.775121",
+      "first_seen": "2026-12-21",
+      "published": "2026-12-19",
+      "reasons": [
+        "protein design",
+        "de novo design",
+        "affinity maturation",
+        "protein",
+        "binding"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.18.775121",
+      "title": "De novo designed protein binders for programmable control of biomolecular condensates",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.18.775121"
     }
   }
 }
