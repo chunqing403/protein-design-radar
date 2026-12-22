@@ -330,6 +330,12 @@
       "title": "Artificial intelligence-assisted design of affinity peptide ligand for botulinum neurotoxin A",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0045206826013350"
     },
+    "doi:10.1016/j.bioorg.2026.110950": {
+      "first_seen": "2026-12-22",
+      "source": "Bioorganic Chemistry",
+      "title": "In silico selection of enzymatic targets and chimeric protein design for gliotoxin inactivation",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0045206826014872"
+    },
     "doi:10.1016/j.biortech.2026.134897": {
       "first_seen": "2026-09-01",
       "source": "PubMed",
@@ -1560,6 +1566,12 @@
       "title": "ToxMamba: a novel method for toxic peptide prediction based on the fusion of pretrained embeddings and multi-scale state space models",
       "url": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag516/8876010"
     },
+    "doi:10.1093/bib/bbag730": {
+      "first_seen": "2026-12-22",
+      "source": "Briefings in Bioinformatics",
+      "title": "Correction to: CLABP: a contrastive learning framework integrating protein language models and structural information for antibacterial peptide prediction",
+      "url": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag730/9267004"
+    },
     "doi:10.1093/bioinformatics/btag375": {
       "first_seen": "2026-07-03",
       "source": "PubMed",
@@ -2009,6 +2021,12 @@
       "source": "bioRxiv",
       "title": "Zero-Shot Generation of Protein Conformational Ensembles Through AlphaFold Latent Flooding",
       "url": "https://doi.org/10.64898/2026.04.16.718914"
+    },
+    "doi:10.64898/2026.04.26.720921": {
+      "first_seen": "2026-12-22",
+      "source": "bioRxiv",
+      "title": "Critical evaluation of foundation models for protein discovery",
+      "url": "https://doi.org/10.64898/2026.04.26.720921"
     },
     "doi:10.64898/2026.04.29.721692": {
       "first_seen": "2026-10-23",
@@ -2994,6 +3012,12 @@
       "title": "LRTox: A Label-Relation-Aware Transformer for Interpretable Multi-Label Protein Toxicity Prediction",
       "url": "https://doi.org/10.64898/2026.12.11.773458"
     },
+    "doi:10.64898/2026.12.12.773608": {
+      "first_seen": "2026-12-22",
+      "source": "bioRxiv",
+      "title": "From Sequence to Mechanism: Interpretable Machine Learning and Multiscale Molecular Analysis of Spectral Tuning in Microbial Rhodopsins",
+      "url": "https://doi.org/10.64898/2026.12.12.773608"
+    },
     "doi:10.64898/2026.12.12.773618": {
       "first_seen": "2026-12-15",
       "source": "bioRxiv",
@@ -3012,6 +3036,12 @@
       "title": "Protein language models do not share a universal latent space geometry",
       "url": "https://doi.org/10.64898/2026.12.14.773857"
     },
+    "doi:10.64898/2026.12.14.773885": {
+      "first_seen": "2026-12-22",
+      "source": "bioRxiv",
+      "title": "All-atom biomolecular foundation models learn biological handedness, not 3D chirality",
+      "url": "https://doi.org/10.64898/2026.12.14.773885"
+    },
     "doi:10.64898/2026.12.14.773951": {
       "first_seen": "2026-12-16",
       "source": "bioRxiv",
@@ -3023,6 +3053,18 @@
       "source": "bioRxiv",
       "title": "Large language model agents with adaptive expert context for extracting cyclic peptide structures and properties",
       "url": "https://doi.org/10.64898/2026.12.14.774042"
+    },
+    "doi:10.64898/2026.12.14.774087": {
+      "first_seen": "2026-12-22",
+      "source": "bioRxiv",
+      "title": "In Silico Profiling of Pollutant Interactions with Mitochondrial Proteins and a Graphene Oxide-Based Carbonaceous Surface Model",
+      "url": "https://doi.org/10.64898/2026.12.14.774087"
+    },
+    "doi:10.64898/2026.12.15.773676": {
+      "first_seen": "2026-12-22",
+      "source": "bioRxiv",
+      "title": "GeneStructor: Application of protein structural modelling and machine learning for refining gene structures",
+      "url": "https://doi.org/10.64898/2026.12.15.773676"
     },
     "doi:10.64898/2026.12.15.774151": {
       "first_seen": "2026-12-17",
@@ -3089,6 +3131,12 @@
       "source": "bioRxiv",
       "title": "De novo designed protein binders for programmable control of biomolecular condensates",
       "url": "https://doi.org/10.64898/2026.12.18.775121"
+    },
+    "doi:10.64898/2026.12.18.775253": {
+      "first_seen": "2026-12-22",
+      "source": "bioRxiv",
+      "title": "Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models",
+      "url": "https://doi.org/10.64898/2026.12.18.775253"
     }
   }
 }

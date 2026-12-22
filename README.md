@@ -7,33 +7,39 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-21** (`2026-12-21T05:52:17Z`)
+Updated: **2026-12-22** (`2026-12-22T06:53:32Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [De novo designed protein induces p53-mediated anticancer activity](https://doi.org/10.64898/2026.12.18.775093)<br><sub>Stevens, A., Neo, Q. Y., Vosselman, T. et al.</sub> | bioRxiv<br>2026-12-20 | Sequence design, Binders and therapeutics, Experimental validation |
-| 2 | [De novo designed protein binders for programmable control of biomolecular condensates](https://doi.org/10.64898/2026.12.18.775121)<br><sub>Vu, D.-D., Amhaz, S., Lavagna, E. et al.</sub> | bioRxiv<br>2026-12-19 | Binders and therapeutics |
-| 3 | [De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses](https://doi.org/10.64898/2026.12.17.774659)<br><sub>Sasidharan, S., Sokhanran, P., Hsueh, S. C. C. et al.</sub> | bioRxiv<br>2026-12-19 | Sequence design, Binders and therapeutics |
+| 1 | [From Sequence to Mechanism: Interpretable Machine Learning and Multiscale Molecular Analysis of Spectral Tuning in Microbial Rhodopsins](https://doi.org/10.64898/2026.12.12.773608)<br><sub>Pandey, S. K., Naik, A., Patel, J. S.</sub> | bioRxiv<br>2026-12-21 | Experimental validation |
+| 2 | [All-atom biomolecular foundation models learn biological handedness, not 3D chirality](https://doi.org/10.64898/2026.12.14.773885)<br><sub>Wang, D., Jin, J., Ma, X. et al.</sub> | bioRxiv<br>2026-12-21 | Structure generation, Protein language models |
+| 3 | [In Silico Profiling of Pollutant Interactions with Mitochondrial Proteins and a Graphene Oxide-Based Carbonaceous Surface Model](https://doi.org/10.64898/2026.12.14.774087)<br><sub>Gurjar, V., Srivastava, U., Kushwah, R. et al.</sub> | bioRxiv<br>2026-12-21 | Experimental validation |
+| 4 | [Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models](https://doi.org/10.64898/2026.12.18.775253)<br><sub>Nishiwaki, H., Wong, L.</sub> | bioRxiv<br>2026-12-21 | Protein language models, Enzymes and function |
+| 5 | [GeneStructor: Application of protein structural modelling and machine learning for refining gene structures](https://doi.org/10.64898/2026.12.15.773676)<br><sub>Sharma, E., Mesdaghi, S., Hirozane-Kishikawa, T. et al.</sub> | bioRxiv<br>2026-12-21 | General |
+| 6 | [Critical evaluation of foundation models for protein discovery](https://doi.org/10.64898/2026.04.26.720921)<br><sub>Zhou, H., Shi, L., Yang, Y. et al.</sub> | bioRxiv<br>2026-12-20 | Protein language models |
+| 7 | [In silico selection of enzymatic targets and chimeric protein design for gliotoxin inactivation](https://linkinghub.elsevier.com/retrieve/pii/S0045206826014872)<br><sub>Ariadne González-Jiménez, Cesar Mateo Flores-Ortiz, Olga Nelly Rodríguez-Peña</sub> | Bioorganic Chemistry<br>2026-12 | General |
+| 8 | [Correction to: CLABP: a contrastive learning framework integrating protein language models and structural information for antibacterial peptide prediction](https://academic.oup.com/bib/article/doi/10.1093/bib/bbag730/9267004)<br><sub>Unknown authors</sub> | Briefings in Bioinformatics<br>2026-11-02 | Protein language models, Binders and therapeutics |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 121 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 122 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 54 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 146 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 149 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 92 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 23 |
-| [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 8 |
-| [General / 综合](#paper-category-general) | 54 |
+| [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 10 |
+| [General / 综合](#paper-category-general) | 56 |
 
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (121)
+#### Structure Generation / 结构生成 (122)
 
+- [All-atom biomolecular foundation models learn biological handedness, not 3D chirality](https://doi.org/10.64898/2026.12.14.773885) (bioRxiv, 2026-12-21; first seen 2026-12-22; Structure generation, Protein language models)
 - [TEDlm: domain-centric protein language models for homology, contact, and function prediction](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag948/9258625) (Bioinformatics, 2026-12-17; first seen 2026-12-18; Structure generation, Protein language models, Enzymes and function)
 - [STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion](https://doi.org/10.1101/2025.11.20.689577) (bioRxiv, 2026-12-17; first seen 2026-12-18; Structure generation, Protein language models, Binders and therapeutics, Enzymes and function)
 - [AlphaFit: Memory-efficient AlphaFold 3 for long proteins and complexes on small GPUs](https://doi.org/10.64898/2026.12.16.774640) (bioRxiv, 2026-12-17; first seen 2026-12-18; Structure generation)
@@ -215,8 +221,11 @@ Updated: **2026-12-21** (`2026-12-21T05:52:17Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (146)
+#### Protein Language Models / 蛋白质语言模型 (149)
 
+- [Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models](https://doi.org/10.64898/2026.12.18.775253) (bioRxiv, 2026-12-21; first seen 2026-12-22; Protein language models, Enzymes and function)
+- [Critical evaluation of foundation models for protein discovery](https://doi.org/10.64898/2026.04.26.720921) (bioRxiv, 2026-12-20; first seen 2026-12-22; Protein language models)
+- [Correction to: CLABP: a contrastive learning framework integrating protein language models and structural information for antibacterial peptide prediction](https://academic.oup.com/bib/article/doi/10.1093/bib/bbag730/9267004) (Briefings in Bioinformatics, 2026-11-02; first seen 2026-12-22; Protein language models, Binders and therapeutics)
 - [CryoLigATE: Enhancing the Resolvability of Cryo-EM Maps in Protein–Ligand Complexes Using Deep Learning](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03034/5496511/CryoLigATE-Enhancing-the-Resolvability-of-Cryo-EM) (Journal of Chemical Information and Modeling, 2026-12-18; first seen 2026-12-19; Protein language models, Experimental validation)
 - [TmBench: Assessing protein language models for predicting protein thermal stability](https://doi.org/10.64898/2026.12.11.772873) (bioRxiv, 2026-12-18; first seen 2026-12-19; Protein language models, Experimental validation)
 - [MVP-DBP: Integrating multi-view protein language models for DNA-binding protein identification.](https://pubmed.ncbi.nlm.nih.gov/43211950/) (PubMed, 2026 Dec 18; first seen 2026-12-19; Protein language models, Enzymes and function, Experimental validation)
@@ -488,8 +497,10 @@ Updated: **2026-12-21** (`2026-12-21T05:52:17Z`)
 - [EvoSeq-ML: Advancing Data-Centric Machine Learning with Evolutionary-Informed Protein Sequence Representation and Generation](https://doi.org/10.1101/2024.10.02.616302) (biorxiv, 2026-06-27; first seen 2026-06-30; Enzymes and function)
 
 <a id="paper-category-experimental-validation"></a>
-#### Experimental Validation / 实验验证 (8)
+#### Experimental Validation / 实验验证 (10)
 
+- [From Sequence to Mechanism: Interpretable Machine Learning and Multiscale Molecular Analysis of Spectral Tuning in Microbial Rhodopsins](https://doi.org/10.64898/2026.12.12.773608) (bioRxiv, 2026-12-21; first seen 2026-12-22; Experimental validation)
+- [In Silico Profiling of Pollutant Interactions with Mitochondrial Proteins and a Graphene Oxide-Based Carbonaceous Surface Model](https://doi.org/10.64898/2026.12.14.774087) (bioRxiv, 2026-12-21; first seen 2026-12-22; Experimental validation)
 - [Physics-Informed Pre-Trained Graph Learning for Quantum-Mechanical Interaction-Energy Prioritization in Ligand Screening](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04163/5492480/Physics-Informed-Pre-Trained-Graph-Learning-for) (Journal of Chemical Information and Modeling, 2026-12-11; first seen 2026-12-11; Experimental validation)
 - [Agreement between structure prediction tools does not indicate biological plausibility in cancer fusion proteins](https://doi.org/10.64898/2026.11.20.768091) (bioRxiv, 2026-11-23; first seen 2026-11-24; Experimental validation)
 - [DAQplugin: Interactive deep learning-based validation of Cryo-EM protein models in ChimeraX](https://linkinghub.elsevier.com/retrieve/pii/S0969212626003308) (Structure, 2026-11; first seen 2026-11-19; Experimental validation)
@@ -500,8 +511,10 @@ Updated: **2026-12-21** (`2026-12-21T05:52:17Z`)
 - [Transferable Implicit Solvent Machine Learning Potential for Drugs and Proteins Approaching Ab Initio Accuracy](http://arxiv.org/abs/2607.10887v1) (arXiv, 2026-07-12; first seen 2026-07-14; Experimental validation)
 
 <a id="paper-category-general"></a>
-#### General / 综合 (54)
+#### General / 综合 (56)
 
+- [GeneStructor: Application of protein structural modelling and machine learning for refining gene structures](https://doi.org/10.64898/2026.12.15.773676) (bioRxiv, 2026-12-21; first seen 2026-12-22; General)
+- [In silico selection of enzymatic targets and chimeric protein design for gliotoxin inactivation](https://linkinghub.elsevier.com/retrieve/pii/S0045206826014872) (Bioorganic Chemistry, 2026-12; first seen 2026-12-22; General)
 - [Artificial intelligence for protein conformational modeling: States, ensembles, and dynamics](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002356) (Current Opinion in Structural Biology, 2027-02; first seen 2026-12-20; General)
 - [Deep learning enables resolution-enhanced protein MAS NMR](https://doi.org/10.64898/2026.12.15.774220) (bioRxiv, 2026-12-16; first seen 2026-12-17; General)
 - [Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design](https://linkinghub.elsevier.com/retrieve/pii/S0300908426003536) (Biochimie, 2026-12; first seen 2026-12-16; General)
@@ -559,7 +572,7 @@ Updated: **2026-12-21** (`2026-12-21T05:52:17Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-21](outputs/daily/2026-12-21.md)
+- [Daily report for 2026-12-22](outputs/daily/2026-12-22.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

@@ -1445,6 +1445,28 @@
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0045206826013350"
     },
+    "doi:10.1016/j.bioorg.2026.110950": {
+      "abstract": "",
+      "authors": [
+        "Ariadne González-Jiménez",
+        "Cesar Mateo Flores-Ortiz",
+        "Olga Nelly Rodríguez-Peña"
+      ],
+      "doi": "10.1016/j.bioorg.2026.110950",
+      "first_seen": "2026-12-22",
+      "published": "2026-12",
+      "reasons": [
+        "protein design",
+        "protein"
+      ],
+      "source": "Bioorganic Chemistry",
+      "source_id": "10.1016/j.bioorg.2026.110950",
+      "title": "In silico selection of enzymatic targets and chimeric protein design for gliotoxin inactivation",
+      "topics": [
+        "General"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0045206826014872"
+    },
     "doi:10.1016/j.biortech.2026.134897": {
       "abstract": "Amentoflavone-type biflavonoids exhibit potent neuroprotective activities but are limited by scarce natural abundance and inefficient chemical synthesis routes. Here, we establish a stable Escherichia coli platform for de novo amentoflavone biosynthesis through multilevel engineering of a cytochrome P450-dependent oxidative coupling module. Systematic optimization of redox partner pairing, N-terminal expression regulation, and intrinsic catalytic activity substantially enhances the performance of the key P450 enzyme GbCYP90J6. Protein language model-guided directed evolution identifies high-activity variants that, when combined with an optimized expression tag, markedly improve in vivo catalysis. Integration of precursor flux balancing, expression optimization, and enzyme evolution results in an overall 8.34-fold increase in de novo amentoflavone production, reaching 6.59 mg/L in shake-flask cultivation. Fed-batch fermentation in a 5-L bioreactor increases the amentoflavone titer to 22.01 mg/L, demonstrating pathway scalability while revealing cellular tolerance as a remaining bottleneck. Together, this study establishes a framework for engineering P450-dependent intermolecular C-C coupling and highlights the necessity of balancing catalytic efficiency with cellular robustness in microbial cell factories.",
       "authors": [
@@ -6861,6 +6883,26 @@
       ],
       "url": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag516/8876010"
     },
+    "doi:10.1093/bib/bbag730": {
+      "abstract": "",
+      "authors": [],
+      "doi": "10.1093/bib/bbag730",
+      "first_seen": "2026-12-22",
+      "published": "2026-11-02",
+      "reasons": [
+        "protein language model",
+        "protein",
+        "peptide"
+      ],
+      "source": "Briefings in Bioinformatics",
+      "source_id": "10.1093/bib/bbag730",
+      "title": "Correction to: CLABP: a contrastive learning framework integrating protein language models and structural information for antibacterial peptide prediction",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics"
+      ],
+      "url": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag730/9267004"
+    },
     "doi:10.1093/bioinformatics/btag375": {
       "abstract": "Protein language models (PLMs) capture intricate amino-acid dependencies, producing embeddings that encode rich structural, functional, and evolutionary information. Despite their potential, current extraction workflows rely on arbitrary choices, with respect to embedding layer, pooling, and padding, that frequently yield suboptimal representations for feature extraction and downstream analyses. Large-scale embedding generation is further limited by inefficiencies in computation and memory: (i) accumulating all model outputs in memory before writing to disk causes severe bottlenecks, and (ii) repeatedly embedding identical sequences to extract different modes introduces redundant computation and drastically reduces throughput and scalability. We introduce PEPE (Parallel Extraction for Protein Embeddings), a command-line tool and Python library that enables efficient, high-throughput, and multimodal extraction from protein language models. PEPE's parallelized and streaming-based architecture achieves runtimes several orders of magnitude faster than sequential approaches. Unlike conventional methods-whose peak memory usage scales linearly with output size and fails when memory capacity is exceeded-PEPE maintains stable, low memory consumption, enabling multimodal embedding extraction even beyond available RAM. PEPE supports a wide range of state-of-the-art and custom PLMs through a simple, flexible interface. By combining scalability, robustness, and ease of use, PEPE allows researchers to generate massive, information-rich embedding datasets efficiently, and facilitate the discovery of optimal representations for structural, functional, and evolutionary downstream tasks. By streamlining the generation of diverse embedding configurations, PEPE provides researchers with the necessary data to identify high-performing latent states for specific biological contexts without requiring additional computational resources. PEPE is a command-line tool written in Python and published under MIT license. The source code and documentation are available at https://github.com/csi-greifflab/pepe-cli. PEPE is also available for installation from PyPI under https://pypi.org/project/pepe-cli and deposited on Zenodo at https://zenodo.org/records/20268104.",
       "authors": [
@@ -9020,6 +9062,31 @@
         "Experimental validation"
       ],
       "url": "https://doi.org/10.64898/2026.04.16.718914"
+    },
+    "doi:10.64898/2026.04.26.720921": {
+      "abstract": "Biomedical research is shifting from knowledge-based modeling toward data-driven foundation models, showcased in protein discovery by protein language models (PLMs). Because knowledge-based methods encode domain principles directly, legacy benchmarks could focus on retrieval accuracy alone. When foundation models inherit these benchmarks without explicit modeling, underlying assumptions no longer hold, leaving trustworthiness untested. Here we systematically investigate whether similarity scores behave as coherent scientific evidence across biological fidelity, evidence consistency, and manipulation robustness using a diagnostic framework, PLM-GUARD. Across ten search methods and six tests, PLM-based scores fail to decrease consistently with evolutionary divergence, drop unevenly after structure-preserving redesign, shift unpredictably under query duplication or truncation, and allow shuffled sequences or weight-permuted models to outscore true homologs. Conventional alignment-based methods preserve biological and evidential coherence, while hybrid residue-level matching falls in between. Beyond protein discovery, our findings expose a mismatch between legacy benchmarks and foundation models, arguing that trustworthy scientific AI requires diagnostic sanity checks alongside predictive benchmarks.",
+      "authors": [
+        "Zhou, H.",
+        "Shi, L.",
+        "Yang, Y.",
+        "Lu, Y. Y."
+      ],
+      "doi": "10.64898/2026.04.26.720921",
+      "first_seen": "2026-12-22",
+      "published": "2026-12-20",
+      "reasons": [
+        "protein language model",
+        "foundation model",
+        "protein",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.04.26.720921",
+      "title": "Critical evaluation of foundation models for protein discovery",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://doi.org/10.64898/2026.04.26.720921"
     },
     "doi:10.64898/2026.04.29.721692": {
       "abstract": "Protein dynamics captures the interactions between residues and the conformational changes they undergo. Encoding such information could enhance a deep learning model's ability to predict protein properties. Here we introduce a dynamics-aware protein language model (DPLM) that encodes protein dynamics into a sequence-derived representation. We represent each molecular dynamics (MD) trajectory as a sequence of backbone C contact maps and encode it with a Video Vision Transformer (ViViT). We then align the ViViT-derived dynamics embedding with the ESM2-derived sequence embedding using dual-view contrastive learning. The root-mean-square fluctuation correlation and dynamic cross-correlation matrix reconstruction confirm that contrastive learning incorporates dynamics information into the sequence embedding. We applied DPLM as a protein representation backbone for predicting diverse dynamics-related downstream tasks, including liquid-liquid phase separation, cryptic-site detection, and mutation effect on protein thermal stability. DPLM shows strong performance, especially where the evolutionary or structural signal is weak. These results show that learning the geometry of molecular motion yields transferable dynamic information that complements the evolutionary and structural features of existing PLMs.",
@@ -13802,6 +13869,30 @@
       ],
       "url": "https://doi.org/10.64898/2026.12.11.773458"
     },
+    "doi:10.64898/2026.12.12.773608": {
+      "abstract": "Microbial rhodopsins are light-sensitive membrane proteins widely used in optogenetics and bioengineering. Their functional properties are largely determined by the absorption maximum ({lambda}max), making accurate prediction and mechanistic understanding of spectral tuning essential for rational protein engineering. Experimental characterization of {lambda}max remains labor-intensive, whereas computational approaches such as molecular dynamics and hybrid quantum mechanics/molecular mechanics calculations are computationally demanding and difficult to scale. Although machine learning (ML) models have shown promise for {lambda}max prediction, the molecular mechanisms underlying ML-derived spectral determinants remain poorly understood. Here, we present an interpretable ML framework that combines sequence-based prediction with multiscale molecular analysis to identify residues associated with spectral tuning and investigate their molecular effects. Using a dataset of 878 microbial rhodopsin sequences, we evaluated multiple classical ML regressors. The best-performing XGBoost model achieved a test-set coefficient of determination (R2) of 0.91 and a mean absolute error of 6.5 nm. SHAP-based interpretation identified key chromophore-proximal residues associated with {lambda}max prediction and prioritized two experimentally characterized mutations for mechanistic investigation in Krokinobacter rhodopsin 2 (KR2): the blue-shifted G153V and red-shifted S254M variants. Molecular dynamics simulations revealed distinct local structural changes in the two mutants. S254M expands and hydrates the retinal-binding pocket, promoting a more planar retinal conformation. In contrast, G153V introduces local steric constraints that contribute to retinal distortion. Subsequent bond-length alternation analysis of the QM/MM-optimized structures revealed increased bond-length alternation in G153V, consistent with reduced {pi}-conjugation, whereas S254M remained comparable to the wild type. Together, these results connect sequence-based predictions with structural and electronic changes associated with spectral tuning. The proposed framework provides a practical approach for prioritizing variants and investigating the molecular basis of spectral tuning in microbial rhodopsins, with potential applications in rational protein engineering.",
+      "authors": [
+        "Pandey, S. K.",
+        "Naik, A.",
+        "Patel, J. S."
+      ],
+      "doi": "10.64898/2026.12.12.773608",
+      "first_seen": "2026-12-22",
+      "published": "2026-12-21",
+      "reasons": [
+        "protein engineering",
+        "protein",
+        "binding",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.12.773608",
+      "title": "From Sequence to Mechanism: Interpretable Machine Learning and Multiscale Molecular Analysis of Spectral Tuning in Microbial Rhodopsins",
+      "topics": [
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.12.773608"
+    },
     "doi:10.64898/2026.12.12.773618": {
       "abstract": "Solvent structure and thermodynamics fundamentally shape protein recognition, yet characterizing these properties across conformational ensembles remains computationally expensive. Grid Inhomogeneous Solvation Theory (GIST) computes voxel-wise solvation thermodynamics from explicit-solvent molecular dynamics, but its cost prevents high-throughput use across diverse conformers. Deep learning approaches such as DeepGIST predict these fields directly from static structures, but the dominance of bulk water voxels in the training grid limits their sensitivity to subtle hydration differences near the solute surface. We therefore introduce a surface-aware training strategy for a DeepGIST-derived 3D U-Net, using geometry-defined surface-shell supervision. We assembled 1,260 conformers from 126 antibody Fv structures, combining five constant-pH MD (CpHMD) conformers per antibody with five GaMD conformers per antibody generated in this work, and computed target GIST fields from 100 ns solute-restrained trajectories. Confining supervision to a 1-10 [A] shell around the solute surface raised absolute free-energy ({Delta}G) Pearson correlation from 0.813 {+/-} 0.013 with full-grid training to 0.880 {+/-} 0.005 on 13 evaluation antibodies. To test sensitivity to hydration changes between highly similar conformers, we isolated the subtle variations unique to each conformer by mathematically subtracting each antibody's average hydration field across conformers. When predicting the resulting conformer-driven hydration patterns, surface supervision improved the Pearson correlation from 0.845 {+/-} 0.005 (full-grid baseline) to 0.906 {+/-} 0.003. Furthermore, without any retraining, this predictive accuracy extended to 67 additional protein structures (r = 0.863 {+/-} 0.007), demonstrating that absolute, structure-conditioned hydration-field prediction transfers beyond the antibody training domain. Together, these results provide a scalable framework for predicting conformer-resolved protein hydration thermodynamics.",
       "authors": [
@@ -13884,6 +13975,35 @@
       ],
       "url": "https://doi.org/10.64898/2026.12.14.773857"
     },
+    "doi:10.64898/2026.12.14.773885": {
+      "abstract": "Three-dimensional chirality governs drug potency and macromolecular folding, yet whether all-atom foundation models learn chiral physics or reflect biological handedness bias remains untested. Across six open-weight architectures and four scales, every model silently rewrites disfavored stereoisomers into pocket-preferred hands (chiral laundering), inverting distomers 2.3- to 5.3-fold more often than eutomers. Reading this rewriting direction alone selects the active enantiomer in 43 of 51 activity cliffs and generalizes to 2024-2026 patents, while the same prior disrupts de novo design, atropisomers, sulfoxides, D-peptides and mirror-image proteins. Reverse-diffusion trajectories reveal why: chirality-blind trunks pre-lock pocket side chains from step 0, anchoring ligand scaffolds near 2.5 [A] before steric caging forces inversion near 1.2 [A]. Guided by this bifurcation window, we introduce MirrorBind to pair valid 3D generation with stereoselective scoring. Its training-free sampler (PlasticReseat) restores stereochemistry across Boltz-2, Protenix-v1 (88-96% PoseBusters validity), four chiral motifs and de novo refolding, while steric strain and a zero-achiral-drift calibration layer (MirrorBind-Aff) lift joint validity and top-1 selection 13-fold across 2^k drug series. Probing up to 48 backbone layers via LoRA suppresses local D-to-L flips yet leaves global mirror folds and tight-pocket biases intact, explaining why inference-time control is essential today and motivating more symmetric training strategies.",
+      "authors": [
+        "Wang, D.",
+        "Jin, J.",
+        "Ma, X.",
+        "Chen, D.",
+        "Qiao, J.",
+        "Wei, L.",
+        "Wu, S.",
+        "Liu, Q."
+      ],
+      "doi": "10.64898/2026.12.14.773885",
+      "first_seen": "2026-12-22",
+      "published": "2026-12-21",
+      "reasons": [
+        "de novo design",
+        "folding",
+        "foundation model"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.14.773885",
+      "title": "All-atom biomolecular foundation models learn biological handedness, not 3D chirality",
+      "topics": [
+        "Structure generation",
+        "Protein language models"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.14.773885"
+    },
     "doi:10.64898/2026.12.14.773951": {
       "abstract": "De novo protein design enables programmable molecular recognition, yet intrinsically disordered proteins (IDPs) remain challenging targets because they lack well-defined structural interfaces. -synuclein (Syn), a protein involved in synaptic vesicle regulation, undergoes pathological aggregation into amyloid fibrils associated with Parkinson's disease and related synucleinopathies. Selective stabilization of local conformational states offers a potential strategy for modulating amyloid assembly. Here, we use {beta}-strand augmentation as a design principle and the Syn segment encompassing the AS69-bound {beta}-hairpin core as a biologically informed template to generate miniproteins that inhibit fibril formation. Combining generative protein design with rapid cell-free expression and biolayer interferometry (BLI), we identified BB-6, a single-domain miniprotein with a dissociation constant (KD) of 60.1 nM for full-length Syn, from an initial panel of 24 designs. Flow-induced dispersion analysis (FIDA) independently supported recognition of full-length monomeric Syn in solution, yielding an apparent KD of 31 nM. Subsequent phage-display screening of 1,000 computationally designed miniproteins expanded the sequence and predicted scaffold diversity of the binder panel. Selected fragment crystallizable (Fc) fusions exhibited apparent single-digit nanomolar binding affinities. BB-6 and HS-31 retained nanomolar binding to the familial Parkinson's disease-associated A53T and E46K variants. Chemical protein footprinting and residue-resolved nuclear magnetic resonance (NMR) measurements supported recognition of the intended Syn region, while circular dichroism (CD) revealed binding-associated gains in ordered secondary structure. BB-6 exhibited low nonspecific binding in a baculovirus-particle enzyme-linked immunosorbent assay (BVP ELISA) in both His-tagged and Fc-fused formats. HS-31 displayed an apparent melting temperature of 76 {degrees}C, and BB-6 remained incompletely unfolded at 90 {degrees}C. Both miniproteins inhibited spontaneous aggregation at substoichiometric concentrations, reduced elongation-dominated seeded growth by more than 90% at equimolar concentrations relative to Syn monomer. Together, these findings demonstrate that biologically informed conformational templates, generative protein design and experimental optimization enable the engineering of high-affinity, thermally robust miniproteins that modulate the assembly of IDPs, providing a framework for targeting pathological protein aggregation.",
       "authors": [
@@ -13948,6 +14068,68 @@
         "Binders and therapeutics"
       ],
       "url": "https://doi.org/10.64898/2026.12.14.774042"
+    },
+    "doi:10.64898/2026.12.14.774087": {
+      "abstract": "Polycyclic aromatic hydrocarbons (PAHs) are ubiquitous contaminants of incomplete combustion, associated with carbonaceous particulate matter, transformation products and airborne nanoparticulate-associated emerging contaminants. These pollutants can cause mitochondrial toxicity, while association with carbonaceous particles may affect their biological availability. Recent work on nanoplastics and airborne nanoparticulates indicates particle-specific effects on mitochondrial homeostasis, oxidative stress and mitoepigenetic responses, and our earlier observations showed distinct mitochondrial oxidative and epigenetic responses to carcinogenic benzo[a]pyrene and non-carcinogenic anthracene. We explored predicted interactions of selected PAHs, transformation products and airborne nanoparticulate-associated chemicals with mitochondrial protein receptor preparations, and their association with a carbonaceous surface, represented by our newly developed graphene oxide-based carbonaceous interface model, a systematic framework for surface association behaviour. Docking of 72 ligand entries with the Glide module of Schrodinger Suite 2025 gave 2,408 scores. After excluding one chemically unspecified \"Fragment\" entry, 71 named ligands and 2,376 docking records across 35 receptor preparations remained; 218 met a docking score threshold of less than or equal to -7.0. Selected complexes were assessed by Prime MM/GBSA and molecular dynamics, using protein and ligand root-mean-square deviation (RMSD) and protein root-mean-square fluctuation (RMSF). Surface association was assessed by docking to the platform. Among named compounds in the MM/GBSA subset, bis(2-ethylhexyl) benzene-1,2-dicarboxylate bound to receptor preparation 5XTB showed the most negative binding energy (-84.251 kcal/mol). Molecular dynamics showed complex-dependent structural variation, with large deviations in the 5XTB complex, indicating that favourable static scores did not necessarily imply minimal structural change. In surface docking, 3-hydroxyindeno[1,2,3-cd]pyrene gave the most negative GlideScore (-11.042). Our findings link pollutant-protein interaction profiles with carbonaceous surface association and demonstrate the utility and applicability of our model, providing a basis for examining, in future studies, how carcinogenic and non-carcinogenic PAHs may differ in molecular behaviour. Further experimental validation is necessary to establish the biological relevance of these predictions.",
+      "authors": [
+        "Gurjar, V.",
+        "Srivastava, U.",
+        "Kushwah, R.",
+        "Tiwari, R. P.",
+        "Dash, D.",
+        "Nema, R. K.",
+        "Tiwari, R.",
+        "Garg, P.",
+        "Srivastava, R. K.",
+        "Mishra, P. K."
+      ],
+      "doi": "10.64898/2026.12.14.774087",
+      "first_seen": "2026-12-22",
+      "published": "2026-12-21",
+      "reasons": [
+        "experimental validation",
+        "protein",
+        "binding"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.14.774087",
+      "title": "In Silico Profiling of Pollutant Interactions with Mitochondrial Proteins and a Graphene Oxide-Based Carbonaceous Surface Model",
+      "topics": [
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.14.774087"
+    },
+    "doi:10.64898/2026.12.15.773676": {
+      "abstract": "Accurate prediction of gene structure within genomes has progressed incrementally through the incorporation of multiple signals, including DNA motifs, protein orthology, and transcriptomics evidence. State-of-the-art automated gene finding software is still error prone, particularly in terms of picking the most likely gene model out of a panel of predicted alternatives at a given locus. Protein structures are well conserved across kingdoms and with the advent of AI-driven structure modelling at scale, offers the opportunity for a new angle on gene finding. Here, we use the protein structure plausibility and its evolutionary conservation (folded structure & structure search) alongside sequence derived metrics and machine learning to create a framework called GeneStructor to rank isoforms arising at a gene locus. GeneStructor uses a machine learning classifier trained on AlphaFold-derived protein structure and protein sequence-based metrics of manually curated and validated genes in Asian rice (Oryza sativa L.). Despite several groups performing both automated and manual annotation of the rice genome, there remains in widespread circulation many different (and incorrect) gene models at any given locus from different sources. We show two implementations of GeneStructor, first using AlphaFold 2 on core rice genes (conserved in the rice pan-genome) and a faster method using Protenix-Mini on over 110k non-redundant proteins covering all possible gene loci. We demonstrate through alignment with experimentally determined protein structures, how better ranked isoforms have more accurate gene structure that would have been missed by a focus only on transcriptomic data. The top ranked gene models will be updated as AI-assisted curation in the next Rice Annotation Project Database (RAP-DB) release, thus demonstrating the utility of the method for improving genome curation activities.",
+      "authors": [
+        "Sharma, E.",
+        "Mesdaghi, S.",
+        "Hirozane-Kishikawa, T.",
+        "Kawahara, Y.",
+        "Itoh, T.",
+        "Rothwell, A.",
+        "Johnson, E. J.",
+        "Sadanandom, A.",
+        "Rigden, D. J.",
+        "Jones, A. R."
+      ],
+      "doi": "10.64898/2026.12.15.773676",
+      "first_seen": "2026-12-22",
+      "published": "2026-12-21",
+      "reasons": [
+        "AlphaFold",
+        "AI-driven",
+        "protein",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.15.773676",
+      "title": "GeneStructor: Application of protein structural modelling and machine learning for refining gene structures",
+      "topics": [
+        "General"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.15.773676"
     },
     "doi:10.64898/2026.12.15.774151": {
       "abstract": "Protein language models represent a protein sequence as an ordered set of vectors, one per amino acid. To compare proteins, these sets are often aggregated into a single vector, which is easier to use but may discard useful information. We compare aggregation methods that progressively retain more information: a pooled vector, a few representative vectors, an unordered distribution of the embeddings, and the complete set compared by alignment (dynamic time warping, DTW). We evaluated these methods using the last layer of ESM-2, ProtT5 and ESM C 600M, which is the usual choice, and each of the other layers, on three datasets: the separation of universal single-copy genes from 23 bacterial genomes into families, homology search on SCOPe40, and the correlation with structural and sequence similarity on four proteomes. Using the last layer, only DTW comes close to structural tools: with ProtT5, it reaches a mean sensitivity of 0.48 on SCOPe40, where Foldseek obtains 0.50, while pooled vectors reach at most 0.23. An intermediate layer greatly improves every aggregation method: the sensitivity of average pooling is multiplied by 2.1 to 12.1. DTW remains the best method and reaches the level of Foldseek (0.53 with ProtT5). On the three datasets, changing the aggregation method or the layer improves the results and combining both improves them further. Changing the layer costs nothing, whereas DTW needs about 6 000 times more operations than pooling. The layer therefore matters as much as the aggregation method, and should be chosen and reported with the same care.",
@@ -14247,6 +14429,29 @@
         "Binders and therapeutics"
       ],
       "url": "https://doi.org/10.64898/2026.12.18.775121"
+    },
+    "doi:10.64898/2026.12.18.775253": {
+      "abstract": "Protein language models (PLMs) have been widely reported to outperform traditional alignment-based methods for protein function prediction, even for sequences in the \"twilight zone\" of low sequence identity. However, these claims rest on evaluation protocols that may systematically inflate performance through two mechanisms: multi-label bias in the F1-score and data leakage from pretraining corpora. Recent work has begun to quantify leakage in property prediction and protein-protein interaction tasks, but its consequences for protein function prediction remain under-examined. We conducted a controlled reevaluation using single-domain proteins from the COG 2024 database, the Hit@k metric, and explicit stratification by sequence identity to both the training set and the PLM pretraining corpus (UniRef90). In this setting, a simple cosine-similarity model using ProteinBERT embeddings underperformed relative to the alignment-based tool DIAMOND for twilight-zone proteins. Moreover, both methods exhibited degraded performance on proteins with low identity to the pretraining set--a finding that complicates the interpretation of PLM gains as evidence of learned biological principles rather than memorization. A follow-up analysis revealed an additional, unrecognised limitation: PLM-based classifiers suffer a marked performance drop on short proteins that alignment tools do not share. These results suggest that existing function-prediction benchmarks may overstate the robustness of PLM-based methods and highlight the need for single-label, leakage-aware, and length-stratified evaluation protocols.",
+      "authors": [
+        "Nishiwaki, H.",
+        "Wong, L."
+      ],
+      "doi": "10.64898/2026.12.18.775253",
+      "first_seen": "2026-12-22",
+      "published": "2026-12-21",
+      "reasons": [
+        "protein language model",
+        "protein",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.18.775253",
+      "title": "Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models",
+      "topics": [
+        "Protein language models",
+        "Enzymes and function"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.18.775253"
     }
   }
 }
