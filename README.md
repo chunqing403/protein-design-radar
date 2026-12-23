@@ -7,20 +7,13 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-22** (`2026-12-22T06:53:32Z`)
+Updated: **2026-12-23** (`2026-12-23T06:16:44Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [From Sequence to Mechanism: Interpretable Machine Learning and Multiscale Molecular Analysis of Spectral Tuning in Microbial Rhodopsins](https://doi.org/10.64898/2026.12.12.773608)<br><sub>Pandey, S. K., Naik, A., Patel, J. S.</sub> | bioRxiv<br>2026-12-21 | Experimental validation |
-| 2 | [All-atom biomolecular foundation models learn biological handedness, not 3D chirality](https://doi.org/10.64898/2026.12.14.773885)<br><sub>Wang, D., Jin, J., Ma, X. et al.</sub> | bioRxiv<br>2026-12-21 | Structure generation, Protein language models |
-| 3 | [In Silico Profiling of Pollutant Interactions with Mitochondrial Proteins and a Graphene Oxide-Based Carbonaceous Surface Model](https://doi.org/10.64898/2026.12.14.774087)<br><sub>Gurjar, V., Srivastava, U., Kushwah, R. et al.</sub> | bioRxiv<br>2026-12-21 | Experimental validation |
-| 4 | [Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models](https://doi.org/10.64898/2026.12.18.775253)<br><sub>Nishiwaki, H., Wong, L.</sub> | bioRxiv<br>2026-12-21 | Protein language models, Enzymes and function |
-| 5 | [GeneStructor: Application of protein structural modelling and machine learning for refining gene structures](https://doi.org/10.64898/2026.12.15.773676)<br><sub>Sharma, E., Mesdaghi, S., Hirozane-Kishikawa, T. et al.</sub> | bioRxiv<br>2026-12-21 | General |
-| 6 | [Critical evaluation of foundation models for protein discovery](https://doi.org/10.64898/2026.04.26.720921)<br><sub>Zhou, H., Shi, L., Yang, Y. et al.</sub> | bioRxiv<br>2026-12-20 | Protein language models |
-| 7 | [In silico selection of enzymatic targets and chimeric protein design for gliotoxin inactivation](https://linkinghub.elsevier.com/retrieve/pii/S0045206826014872)<br><sub>Ariadne González-Jiménez, Cesar Mateo Flores-Ortiz, Olga Nelly Rodríguez-Peña</sub> | Bioorganic Chemistry<br>2026-12 | General |
-| 8 | [Correction to: CLABP: a contrastive learning framework integrating protein language models and structural information for antibacterial peptide prediction](https://academic.oup.com/bib/article/doi/10.1093/bib/bbag730/9267004)<br><sub>Unknown authors</sub> | Briefings in Bioinformatics<br>2026-11-02 | Protein language models, Binders and therapeutics |
+| 1 | [Protein Language Models: Learning From Evolution, Designing Beyond It](https://doi.org/10.64898/2026.09.23.753106)<br><sub>Brenner, M., Schlensok, J., Plaikner, A. et al.</sub> | bioRxiv<br>2026-12-22 | Protein language models, Enzymes and function, Experimental validation |
 
 ### Paper Directory / 文献目录
 
@@ -28,7 +21,7 @@ Updated: **2026-12-22** (`2026-12-22T06:53:32Z`)
 |---|---:|
 | [Structure Generation / 结构生成](#paper-category-structure-generation) | 122 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 54 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 149 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 150 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 92 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 23 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 10 |
@@ -221,8 +214,9 @@ Updated: **2026-12-22** (`2026-12-22T06:53:32Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (149)
+#### Protein Language Models / 蛋白质语言模型 (150)
 
+- [Protein Language Models: Learning From Evolution, Designing Beyond It](https://doi.org/10.64898/2026.09.23.753106) (bioRxiv, 2026-12-22; first seen 2026-12-23; Protein language models, Enzymes and function, Experimental validation)
 - [Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models](https://doi.org/10.64898/2026.12.18.775253) (bioRxiv, 2026-12-21; first seen 2026-12-22; Protein language models, Enzymes and function)
 - [Critical evaluation of foundation models for protein discovery](https://doi.org/10.64898/2026.04.26.720921) (bioRxiv, 2026-12-20; first seen 2026-12-22; Protein language models)
 - [Correction to: CLABP: a contrastive learning framework integrating protein language models and structural information for antibacterial peptide prediction](https://academic.oup.com/bib/article/doi/10.1093/bib/bbag730/9267004) (Briefings in Bioinformatics, 2026-11-02; first seen 2026-12-22; Protein language models, Binders and therapeutics)
@@ -478,8 +472,8 @@ Updated: **2026-12-22** (`2026-12-22T06:53:32Z`)
 - [Zero-Shot Generation of Protein Conformational Ensembles Through AlphaFold Latent Flooding](https://doi.org/10.64898/2026.04.16.718914) (bioRxiv, 2026-11-25; first seen 2026-11-26; Enzymes and function, Experimental validation)
 - [De Novo Design of C-H Hydroxylation Enzymes with Programmed Selectivities](https://doi.org/10.64898/2026.11.12.766315) (bioRxiv, 2026-11-16; first seen 2026-11-17; Enzymes and function, Experimental validation)
 - [From static structures to conformational ensembles: Artificial intelligence for protein sampling and dynamics.](https://pubmed.ncbi.nlm.nih.gov/43044348/) (PubMed, 2026 Nov 17; first seen 2026-11-17; Enzymes and function, Experimental validation)
+- [Programmed mineralization of metal-oxides by de novo designed protein templates](https://doi.org/10.1101/2024.06.24.600095) (bioRxiv, 2026-12-22; first seen 2026-11-07; Enzymes and function)
 - [De Novo Design of Catalytically Active Salen-Binding Proteins](https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c08768/5466131/De-Novo-Design-of-Catalytically-Active-Salen) (Journal of the American Chemical Society, 2026-11-07; first seen 2026-11-07; Enzymes and function, Experimental validation)
-- [Programmed mineralization of metal-oxides by de novo designed protein templates](https://doi.org/10.1101/2024.06.24.600095) (bioRxiv, 2026-11-05; first seen 2026-11-07; Enzymes and function)
 - [Effective enzyme engineering through modeling kinetic parameter changes upon mutations with geometric deep learning](https://www.nature.com/articles/s41467-026-79287-x) (Nat Commun, 2026-11-05; first seen 2026-11-06; Enzymes and function)
 - [EvoSeq-ML: Advancing Data-Centric Machine Learning with Evolutionary-Informed Protein Sequence Representation and Generation](https://academic.oup.com/peds/advance-article/doi/10.1093/protein/gzag033/9010796) (Protein Engineering, Design and Selection, 2026-11-03; first seen 2026-11-04; Enzymes and function)
 - [Harnessing artificial intelligence to understand enzyme catalysis and discover new enzymes](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002046) (Current Opinion in Structural Biology, 2027-02; first seen 2026-10-30; Enzymes and function)
@@ -521,8 +515,8 @@ Updated: **2026-12-22** (`2026-12-22T06:53:32Z`)
 - [328 Artificial intelligence-driven protein clock to estimate epidermal biological age - results from the inspire-T cohort](https://linkinghub.elsevier.com/retrieve/pii/S0022202X26042107) (Journal of Investigative Dermatology, 2026-12; first seen 2026-12-09; General)
 - [Benchmarking MSA pairing for protein–protein complex structure prediction reveals a depth-over-pairing principle for AlphaFold3](https://www.nature.com/articles/s41594-026-01951-z) (Nat Struct Mol Biol, 2026-12-07; first seen 2026-12-08; General)
 - [Author Correction: De novo designed protein guiding targeted protein degradation](https://www.nature.com/articles/s41467-026-79940-5) (Nat Commun, 2026-12-02; first seen 2026-12-02; General)
+- [ppigFinder: an integrated desktop application for bacterial genome annotation and AlphaFold 3 based protein protein interaction screening](https://doi.org/10.64898/2026.08.23.746524) (bioRxiv, 2026-12-21; first seen 2026-12-01; General)
 - [Effects of grain- and oilseed-based fermented protein on the growth and health of penaeid shrimp: An AI-driven meta-analysis](https://linkinghub.elsevier.com/retrieve/pii/S2352513426005831) (Aquaculture Reports, 2026-12; first seen 2026-12-01; General)
-- [ppigFinder: an integrated desktop application for bacterial genome annotation and AlphaFold 3 based protein protein interaction screening](https://doi.org/10.64898/2026.08.23.746524) (bioRxiv, 2026-11-30; first seen 2026-12-01; General)
 - [PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.](https://pubmed.ncbi.nlm.nih.gov/43108489/) (PubMed, 2026 Nov 30; first seen 2026-12-01; General)
 - [AI-driven design of plastic-binding peptides toward analytical recognition of multiple microplastic types](https://www.nature.com/articles/s41598-026-81809-y) (Sci Rep, 2026-11-28; first seen 2026-11-29; General)
 - [AI-Driven Prediction of Drug-Target Interactions for New Chemical Entities](https://doi.org/10.64898/2026.11.18.767501) (bioRxiv, 2026-11-27; first seen 2026-11-28; General)
@@ -572,7 +566,7 @@ Updated: **2026-12-22** (`2026-12-22T06:53:32Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-22](outputs/daily/2026-12-22.md)
+- [Daily report for 2026-12-23](outputs/daily/2026-12-23.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

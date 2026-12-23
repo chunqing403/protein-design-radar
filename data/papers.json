@@ -7746,7 +7746,7 @@
       ],
       "doi": "10.1101/2024.06.24.600095",
       "first_seen": "2026-11-07",
-      "published": "2026-11-05",
+      "published": "2026-12-22",
       "reasons": [
         "de novo design",
         "protein",
@@ -9602,7 +9602,7 @@
       ],
       "doi": "10.64898/2026.08.23.746524",
       "first_seen": "2026-12-01",
-      "published": "2026-11-30",
+      "published": "2026-12-21",
       "reasons": [
         "structure prediction",
         "AlphaFold",
@@ -10458,6 +10458,35 @@
         "Structure generation"
       ],
       "url": "https://doi.org/10.64898/2026.09.16.752260"
+    },
+    "doi:10.64898/2026.09.23.753106": {
+      "abstract": "Protein language models (PLMs) have transformed our ability to learn from evolutionary sequence space, but protein engineering ultimately asks a different question: not what evolution selected, but what we should build next. Zero-shot likelihoods therefore provide useful, but not universal, measures of fitness and can misalign with engineering objectives. Experimental supervision redirects these priors towards properties of interest, enabling target-specific prediction and closed-loop optimization. PLMs thereby complement structure-based design: structural methods provide geometric control, while PLMs integrate experimental feedback to optimize functional and developability properties. Realizing this potential requires evaluation beyond retrospective predictive accuracy, towards extrapolation, multi-objective optimization, and prospective experimental success. We argue for recurring competitions combining scalable predictive benchmarks with prospective experimental challenges. Ultimately, progress should be measured not by predicting existing experiments, but by enabling successful new ones.",
+      "authors": [
+        "Brenner, M.",
+        "Schlensok, J.",
+        "Plaikner, A.",
+        "Schmirler, R.",
+        "Heinzinger, M."
+      ],
+      "doi": "10.64898/2026.09.23.753106",
+      "first_seen": "2026-12-23",
+      "published": "2026-12-22",
+      "reasons": [
+        "protein engineering",
+        "protein language model",
+        "protein",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.09.23.753106",
+      "title": "Protein Language Models: Learning From Evolution, Designing Beyond It",
+      "topics": [
+        "Protein language models",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.09.23.753106"
     },
     "doi:10.64898/2026.09.23.753608": {
       "abstract": "Fixed-backbone sequence discovery, or inverse folding, is a critical recurring task in the development of new polypeptide therapeutics. Once promising backbones are established for a target pocket, computational inverse folding methods greatly help accelerate generation of candidate sequences. Such methods are mature for the traditional case of limiting to the fixed twenty-letter canonical vocabulary; however, they cannot access the broader space of non-canonical amino acids (NCAAs). This design constraint is exacerbated for peptide binders, a fast-growing modality that readily incorporates NCAAs, though in practice non-canonical design frequently depends on laborious medicinal-chemistry campaigns. An extension of inverse folding to NCAAs is thus critical to accelerating design of novel therapeutic peptides. AtomWeaver uses a joint all-site, atom-level generative scheme that does not restrict side-chain categorical assignment by either predetermined or co-resolving residue identity. Conditioned only on a fixed peptide backbone and its target protein, its multi-component flow guides side-chain atoms as unlabeled points in R3 from a nested shell prior to a variable-count final atom cloud. Identity is then read by matching each predicted cloud against a reference library of canonical and non-canonical templates. Since identity is decided only at decode time, the addressable vocabulary is a property of the library rather than of the trained weights: a new NCAA costs one reference structure and no retraining, and the model can select residues it was never prompted for and never saw in training. On a deep mutational scan of two peptide-target systems, AtomWeaver's canonical readout shows high observed mean agreement with experimental values among the compared inverse-folding methods. In the mixed canonical-noncanonical setting that canonical-only baselines cannot support at all, it likewise retains ranking signal across both systems. AtomWeaver also displayed self-consistent designs on de novo binder backbones, with the highest interface confidence among compared methods. Notably, it reached these metrics while achieving broad empirical coverage of our 300-residue vocabulary, including four non-canonical types never visible in training. AtomWeaver thus serves canonical and non-canonical peptide design alike, while transforming residue vocabulary to an expandable inference-time choice.",

@@ -45,15 +45,6 @@
       "title": "Google gives European researchers access to AlphaFold 3",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEFfQjZsUi1iRE9iNXBSLWN4TDJyWjNVZUZyWks2MDFhalBZeVFHR3RfTXNNcWhDT0lxQkM0Y2MzcC1JUFRJRy0wbFJORnhSSWt4X2VMMzlydXQyampCb2pJWFBFWEZlR3pzLVQ0VWJma1p5eFhMblFpMDhfTDBwUnZyOEt6c252Y1BnbVhaZlZaRGRHTlQ5a0lmMEhtSVJrODRCclR5QzlTaXc?oc=5"
     },
-    "02f3791bc567c4c72960b626ea9f79d1487d852c": {
-      "category": "研究机构",
-      "first_seen": "2026-09-29",
-      "published": "2025-10-15",
-      "source": "Institute for Protein Design",
-      "summary": "Combining the speed of mRNA and potency of design proteins yielded up to 28-fold more antibodies — and a platform technology that could transform how we respond to viral threats. The post Delivering protein nanoparticle vaccines via mRNA f…",
-      "title": "Delivering protein nanoparticle vaccines via mRNA",
-      "url": "https://www.ipd.uw.edu/2025/10/delivering-protein-nanoparticle-vaccines-via-mrna/"
-    },
     "0495ff7d1055b2b3d2df55e77ca0091c286eefe2": {
       "category": "产业动态",
       "first_seen": "2026-09-29",
@@ -98,15 +89,6 @@
       "summary": "Caravel Bio Secures $1.2M NSF Phase II Grant to Scale the Data Engine Behind Its Full-Stack Protein Engineering Platform PR Newswire",
       "title": "Caravel Bio Secures $1.2M NSF Phase II Grant to Scale the Data Engine Behind Its Full-Stack Protein Engineering Platform",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNd3MxejRvRFVPTjdkWWNRVHU2cHpSaHRXbnBPeUhnUDlpX2pzUjNoUThob1ZhLXloU0ZHVTE0OVB1UEVhRW1meDZkekNyRXBaWFczVkdtbUJmTTZHWlVaY2Ftd196NVR1SEFGUGNHMlF2SkNmZGVEaE5TdG5QQTNESlN6LXZ6M2Z0UFA0TjljWGpMZEt5c21uZ3BjVlFMdFpXNWVPYjZLVlNQNEZRWFJYdnZrYnlBeWx3TzhtcXFxTExQRHlPeVI5QWlBWnVzV0g1Y2lJeXRkYVc4X1JRcmJwT1RlRXpVd0ZYaXNJNDBBMnFuR25GWXNDbmhtdDlOeVNVbi1mbUFn?oc=5"
-    },
-    "06c8b0222d8aaf605a18d4cc46e7d96ed595f2cb": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2025-10-27",
-      "source": "GitHub · NVIDIA/bionemo-framework",
-      "summary": "Signed-off-by: Timur Rvachov trvachov@nvidia.com",
-      "title": "bionemo-framework · v2.7.1: Updated Version",
-      "url": "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/releases/tag/v2.7.1"
     },
     "075b138312ef67aa8683b70b72eb47b4c3703e73": {
       "category": "产业动态",
@@ -459,6 +441,15 @@
       "title": "Goodfire 用可解释性改进 BioReason-Pro 2 生物推理模型并用湿实验验证假设",
       "url": "https://www.goodfire.com/research/building-stronger-biological-reasoning-models"
     },
+    "1a1a9144ab6f8333fc9a13540b38fc262f948651": {
+      "category": "产业动态",
+      "first_seen": "2026-12-23",
+      "published": "2026-12-10",
+      "source": "Nature",
+      "summary": "New AlphaFold model maps hidden chemical signals in cells Nature",
+      "title": "New AlphaFold model maps hidden chemical signals in cells",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKM1V2Mmt5ZzBqaGNuazdBekUzd2NZZ0FvNFZJc2NpNnlacGx6T3JzYXZoOHBSaUNURUk4Uk0ySEtTRG9lcDFjYXBkSmRTOFh6bFIzYVhjQ0FnUENXOG53?oc=5"
+    },
     "1b8b7ae87d917b9c870f3da65e30d5a761cae4b3": {
       "category": "产业动态",
       "first_seen": "2026-11-26",
@@ -512,6 +503,15 @@
       "summary": "Nvidia-Backed AI Drug Discovery Company Iambic Therapeutics Files for Nasdaq IPO, to Use Proceeds for Cancer Drug Development Yahoo Finance",
       "title": "Nvidia-Backed AI Drug Discovery Company Iambic Therapeutics Files for Nasdaq IPO, to Use Proceeds for Cancer Drug Development",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUVVWek9sbjdLdFBkVTd1UUFOYXZGTGs1akVNeHpXYWlGbnI2Z1A2UFJrNmc1SFREejN5OC11dzh6R19aN3hzUXdJS01RME9MTVdURDZtR1VGdHdRZUVTLUVOdVc5eWZIUEQyeWpMZ0trTkQ1ZHFlQXFneFJhc1l3cy1ETlEwWFJNY3NOekRfNm5GRElfOGM0?oc=5"
+    },
+    "1e86aea16e0fa6d7b338672d5d1fa05f1e31fa43": {
+      "category": "产业动态",
+      "first_seen": "2026-12-23",
+      "published": "2026-11-30",
+      "source": "Nature",
+      "summary": "Iterative AlphaFold2 workflow of G protein-coupled receptors using full length and trimmed sequences: a comparison with AlphaFold3 Nature",
+      "title": "Iterative AlphaFold2 workflow of G protein-coupled receptors using full length and trimmed sequences: a comparison with AlphaFold3",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50eGxDVUZ0WExIaEpUV3BCT1VnQmF3MWh4Vk9zQmtWTElYdXQ0bXlkdUlyQ1ZKZkc4UkV3QTZBVmhhU3N1UGxqYmVaZVVqTDcwN2JwQ2NwRHlXVk14cDNJ?oc=5"
     },
     "1e89bc2dc34fa94c5ea393ba57f36ccb4412fc0d": {
       "category": "产业动态",
@@ -665,6 +665,15 @@
       "summary": "OpenAI's GPT-6.2 hits 10.9% wet-lab rate on new minibinders AI Weekly",
       "title": "OpenAI's GPT-6.2 hits 10.9% wet-lab rate on new minibinders",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVENCMmlDZkRHYjhYQlFTTkpIcjVxQ1VfMFBQOFUyZjlIUlc4THNnQ29CcHlKODFHcndvRUNHeDFYZktyWV91ZjFCLVlvQlIzcTl3T3ZKdk5MUWttVzJaX3hfeWx1WUJxNzdUQnNwZHYyVFpQTkFCQ3BqME5LaGR1NzZnb2E4ZzcxdVE?oc=5"
+    },
+    "2adc9367cd827e0f0b540db64cab698ba1fceab3": {
+      "category": "产业动态",
+      "first_seen": "2026-12-23",
+      "published": "2026-12-22",
+      "source": "FirstWord Pharma",
+      "summary": "Insilico Medicine rolls out closed-loop AI drug discovery system, setting sights on cyclic peptides FirstWord Pharma",
+      "title": "Insilico Medicine rolls out closed-loop AI drug discovery system, setting sights on cyclic peptides",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2ZFo4MVJnZ2x5ZU1Eell1bDktSUhGaVJRMFpGSndaeE1rWDdRUmMwUXUtRlhVUEUwNlk5OFRTRy1TbzktYnpCTGRjdVRUWUs3amc4?oc=5"
     },
     "2c8d1148295d1e61b61f29b6f7c70006a0476a91": {
       "category": "产业动态",
@@ -1719,15 +1728,6 @@
       "title": "Protenix · v1.0.8: Disable triton fused ops by default",
       "url": "https://github.com/bytedance/Protenix/releases/tag/v1.0.8"
     },
-    "7e93248cd0407c38d621dfa08c530cf7daa87ec3": {
-      "category": "研究机构",
-      "first_seen": "2026-09-29",
-      "published": "2025-11-05",
-      "source": "Institute for Protein Design",
-      "summary": "Generating antibodies entirely on computers — no animal immunizations required — could unlock treatments for countless diseases. The post Teaching AI to build antibodies from scratch first appeared on Institute for Protein Design .",
-      "title": "Teaching AI to build antibodies from scratch",
-      "url": "https://www.ipd.uw.edu/2025/11/rfantibody-in-nature/"
-    },
     "7fcbc120284c80228a2a802427980db3e935f304": {
       "category": "产业动态",
       "first_seen": "2026-11-26",
@@ -1763,6 +1763,15 @@
       "summary": "ChatGPT and Claude design functional proteins, challenging DeepMind’s AlphaFold DongA Science",
       "title": "ChatGPT and Claude design functional proteins, challenging DeepMind’s AlphaFold",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wUURUOGZIeDhPMlRtOVFLanBhREt3dVVNN0F6b3R3SVMtcktVcVlReVpXaTFIR2swaTJnb296VFg0aVZlUDU0RHYybVptMlZjUUtpUQ?oc=5"
+    },
+    "831472f84fee33f9758d22f246921f1a26acfb17": {
+      "category": "产业动态",
+      "first_seen": "2026-12-23",
+      "published": "2026-12-10",
+      "source": "Emergent",
+      "summary": "AlphaFold Kinome Maps Cell Signaling Across Six Species Emergent",
+      "title": "AlphaFold Kinome Maps Cell Signaling Across Six Species",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlTFhwdGRqTDJNc1JwUVlvbk10bGRoM3VqZy1RaHlpTEllZThvQ3h3Z1Z3Vno0V19uem9yVjVLZ0Q1WnJ6Zmh4X0xwZWhwclJzbEdTSGJ0dlF6eXhNQ2p1ZWFoQTNsQlhVNlRST2w4WmpNTmhSZmw4?oc=5"
     },
     "83d5bf36c0f35851c04932f34b9ad9a9269faca8": {
       "category": "产业动态",
@@ -2547,6 +2556,15 @@
       "title": "Hopkins students rethink who gets to do protein engineering",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeEg2aFB4QklqbU9JSjFfc1BZMy1fZlhaTmlDYjNCTjRRVTlybGRmdlViZi12X1hZUEJnaFlzd0h3Mlg4QUl0aEl2dGZpalFIYXE4V3R0VlVUbjI2dTNIbVN5cGJCN2pwX19vd3JDN2lacVJMdDNlb3B0NHV6NjQ5OUlzTFJHM3RjNDY1Z2tkSkcwRElSbHVYUjROYjBRdlZZZ19Tbnh0b3k?oc=5"
     },
+    "b489d6ca26a03bc21336167757a89272d634d53f": {
+      "category": "产业动态",
+      "first_seen": "2026-12-23",
+      "published": "2026-12-22",
+      "source": "Drug Discovery News",
+      "summary": "AI protein design moves from computational teams to the bench Drug Discovery News",
+      "title": "AI protein design moves from computational teams to the bench",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzNxT05DcTBhYndiNkd2WHdickFEWDdRUkR4QzdmVzNTZUlwVTZCQUZPdlM5SThGQ0Ffa09uaFRhejRHZEVqbERzaW1LQlFRRDhoR0k5TGlKX0NadEZuazJ4Z281ZWgzVVNuU0d6R1l4cTYwaWV2eXBJSmxkTHFYUVJ2cU1tUVpBc2dqaGJvUEVjNzJ0RFZ4dVdqWV8zbktjOGhV?oc=5"
+    },
     "b55ab4bc038a5368417c820167bc8c9754e187ea": {
       "category": "产业动态",
       "first_seen": "2026-12-11",
@@ -2951,15 +2969,6 @@
       "summary": "Gemini 4 Science Report: AlphaFold 3 TM-score 0.66 to 0.84 explainx.ai",
       "title": "Gemini 4 Science Report: AlphaFold 3 TM-score 0.66 to 0.84",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0tNcFZKLTdiWDA5MWs4a0VRYzZjdExmUFQ3U2w5ODk5dEh6M1JBZXpDUGZkUDFVQjNSbWdXTUZtdmROOHRLYkdMRkxDWHI5TW5vb09nTUx6N01xc1VVemY3eXVDR1NKaUl6WTlUbW4wdEFadUlhSm1PaERrMlBIV0dZV2xTVy1pOVRnVEhmcUZTVExid0dHWXJod21XRENxNkRRMm40SWdpMTFaQ1dDQw?oc=5"
-    },
-    "cebbe95c6a990bea0104c490521498f36c922fcc": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2025-10-14",
-      "source": "GitHub · EvolutionaryScale/esm",
-      "summary": "Release Notes - ESM 3.2.3 bugfix: added chain ids to MolecularComplex bugfix: use biotite for mmcif conversion in MolecularComplex bugfix: updated sequence filtering in esm/utils/msa/filter_sequences.py for better handling of edge cases",
-      "title": "esm · v3.2.3",
-      "url": "https://github.com/Biohub/esm/releases/tag/v3.2.3"
     },
     "cf82a38b4b37e7597e31ffd1c36495d02973227b": {
       "category": "产业动态",
@@ -3528,15 +3537,6 @@
       "title": "A New Era for Protein Design in Oncology: Dr. Ahn Joins the IPD",
       "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/"
     },
-    "f91a90a4420557ff10f95f686a393a4d3233a5ad": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2025-10-01",
-      "source": "GitHub · NVIDIA/bionemo-framework",
-      "summary": "Updates & Improvements Evo2 model improvements: Context, tensor and data parallelism support in the prediction endpoint as well as support for context lengths over 8192 #1123 . Fixes #910 and #1048 . LoRA fine-tuning by @gabenavarro : #980…",
-      "title": "bionemo-framework · NVIDIA BioNeMo Framework v2.7",
-      "url": "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/releases/tag/v2.7"
-    },
     "f967df2bd232f8a438fd94e55e54ffde5417db95": {
       "category": "研究机构",
       "first_seen": "2026-09-29",
@@ -3601,5 +3601,5 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXdsUE9IOUVHR3pxWm50WFBub2tTTGlSd2pjTjRUUVdCVjNuUHNiX2ZVamlOUUl0WTNIajNxLUJXXzluY3lZekxMbHpWaG1aRzRkSk54c3BaQnU3cEREa0JuYmI2Z2hBNGJkcEFQREMxRk1SYXVaVjJxdm8wTjZDaWhIcnlLd3U1RU5WMThKZzFtZ3Z5YjBTRWhaQzNqQWdSZjUyZFJZNEttYmNzLUpqOTJkWnk3SlE?oc=5"
     }
   },
-  "updated_at": "2026-12-22T06:53:36+00:00"
+  "updated_at": "2026-12-23T06:16:46+00:00"
 }
