@@ -299,6 +299,34 @@
       ],
       "url": "http://arxiv.org/abs/2612.22708v1"
     },
+    "arxiv:2612.39698v1": {
+      "abstract": "Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniProt. Adding such knowledge is common; what it adds is often unclear. We give a formal account that separates knowledge computed from the sequence, knowledge from independent evidence and knowledge that shares its source with the labels, and that predicts a different pattern of gains for each. We tested these patterns on ESM-2 (8M parameters) and a k-mer encoder, with three knowledge sources (a GO graph, UniProt sequence features and biophysical descriptors) and four tasks (membrane versus soluble localisation, enzyme commission (EC) numbers, protein abundance and secondary structure). With ESM-2, no source gave a gain larger than the variation between random seeds on EC numbers, abundance or secondary structure, and GO did not help localisation. On EC numbers the same GO branch multiplied the k-mer encoder's area under the precision-recall curve by 3.6, yet left it far below ESM-2. On localisation, UniProt features raised the weighted F1 score from 92.5 to 96.9 with ESM-2 and from 78.3 to 98.8 with the k-mer encoder. Removing the curated subcellular location, the field the labels were derived from, and keeping every other input took ESM-2 to 91.8, below the sequence-only model, and the k-mer encoder to 87.7, still 9.4 points above sequence alone, a gain from inputs we did not remove one at a time. An untrained rule on one UniProt annotation reached 91.3% accuracy, against 92.5% for sequence alone. What knowledge adds therefore depends on its provenance and on what the encoder can already compute. We recommend knowledge-only baselines, removal of label-derived fields and a statement of provenance for every input.",
+      "authors": [
+        "Ramayanam Naga Achyuth",
+        "Hitaeshi Sehgal",
+        "Tirtharaj Dash",
+        "Nilanjana Maji"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-24",
+      "published": "2026-12-23",
+      "reasons": [
+        "protein language model",
+        "ESM",
+        "protein",
+        "enzyme",
+        "sequence",
+        "structure"
+      ],
+      "source": "arXiv",
+      "source_id": "2612.39698v1",
+      "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+      "topics": [
+        "Protein language models",
+        "Enzymes and function"
+      ],
+      "url": "http://arxiv.org/abs/2612.39698v1"
+    },
     "cell:s0092-8674(26)00651-3": {
       "abstract": "AI-driven discovery of GPNMB CAR-T cells as a multi-cancer therapy.",
       "authors": [],
@@ -1454,7 +1482,7 @@
       ],
       "doi": "10.1016/j.bioorg.2026.110950",
       "first_seen": "2026-12-22",
-      "published": "2026-12",
+      "published": "2027-02",
       "reasons": [
         "protein design",
         "protein"
@@ -1853,6 +1881,29 @@
         "Protein language models"
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S2405471226002668"
+    },
+    "doi:10.1016/j.checat.2026.101902": {
+      "abstract": "",
+      "authors": [
+        "Jinha Kim",
+        "Sion Lee",
+        "Jungeun Oh",
+        "Dongsoo Yang"
+      ],
+      "doi": "10.1016/j.checat.2026.101902",
+      "first_seen": "2026-12-24",
+      "published": "2026-12",
+      "reasons": [
+        "artificial intelligence",
+        "enzyme"
+      ],
+      "source": "Chem Catalysis",
+      "source_id": "10.1016/j.checat.2026.101902",
+      "title": "Harnessing artificial intelligence in enzyme engineering for efficient biomanufacturing",
+      "topics": [
+        "Enzymes and function"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S266710932600254X"
     },
     "doi:10.1016/j.chroma.2026.467271": {
       "abstract": "Computational design has emerged as an important approach for the discovery of peptide ligands in development of affinity chromatography. However, fast and efficient identification of high-affinity and specific ligands is still challenging. Here an artificial intelligence (AI)-based strategy for affinity maturation was proposed for improving the binding affinity of peptide ligands of adeno‒associated virus (AAV). To target AAV receptor-binding region on AAV2 capsid, a de novo design method was applied in the development of peptide ligands and three candidate peptides were identified for affinity maturation. We then introduced a multimodal protein language model, ESM3, to guide peptides generation for the maturation of the binding affinity. After three rounds of docking simulations, a high-affinity peptide A4 with a dissociation constant of 3.8 μmol/L was obtained. Molecular dynamics simulation revealed that the binding of A4 was dominated by electrostatic interactions. By coupling A4 onto Sepharose 4 Fast Flow (Sep4FF) gels, Sep4FF‒A4 gels were synthesized and exhibited good selectivity and serotype specificity to AAV2. AAV2 was adsorbed effectively at pH6.0-8.0 and eluted mildly from the affinity column at 500 mmol/L NaCl. Finally, Sep4FF‒A4 chromatography was successfully used to purify AAV2 with a high transduction efficiency from HEK293 cell culture fluids, and it kept stable with AAV2 yields of 67.4-72.7%, DNA clearance ranging from 47.6-58.7% and HCP clearance ranging from 86.3-91.3% in 20 cycles.",
@@ -3217,6 +3268,35 @@
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1047847726000845"
     },
+    "doi:10.1016/j.lddd.2026.100724": {
+      "abstract": "",
+      "authors": [
+        "Dingyun Song",
+        "Yi Yang",
+        "Zhongwen Li",
+        "Licheng Song",
+        "Bin An",
+        "Zheming Yuan",
+        "Yaru Liu",
+        "Ruofan Su",
+        "Wenjing Guo",
+        "Lixin Xie"
+      ],
+      "doi": "10.1016/j.lddd.2026.100724",
+      "first_seen": "2026-12-24",
+      "published": "2026-12",
+      "reasons": [
+        "artificial intelligence",
+        "cell therapy"
+      ],
+      "source": "Letters in Drug Design & Discovery",
+      "source_id": "10.1016/j.lddd.2026.100724",
+      "title": "Corrigendum to “Advances in stem cell therapy, nanomedicine, multi-omics, and artificial intelligence–assisted strategies for the treatment of lung injury and pulmonary fibrosis” [Lett Drug Des Discov 23 (2026) 100370]",
+      "topics": [
+        "Binders and therapeutics"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S1570180826004549"
+    },
     "doi:10.1016/j.molcel.2026.08.028": {
       "abstract": "Despite the significant progress made in recent years, current AI-driven protein engineering methods often suffer from iterative experimental validation, limited success rates, modest improvements, and/or high computational costs. Moreover, their utility for evolving plant proteins remains unexplored. Here we present unZipro, an efficient, scalable, and generalizable framework for zero-shot, in silico protein evolution. unZipro integrates a compact, pre-trained inverse folding model with meta-learning to derive family-specific fitness landscapes. We demonstrate unZipro's ability to directly identify high-activity variants from minimal libraries (∼10 candidates) with an average success rate of 61% across nine diverse proteins, achieving up to a 28-fold increase in the gene-editing activity of T5E-CasΦ2 fusion variants. Leveraging unZipro, we developed state-of-the-art plant gene-editing nucleases, superior firefly luciferase variants, enhanced rice transcription factors, and barley-derived antiviral proteins with elevated potency. Overall, unZipro represents a new paradigm for cost-effective, widely accessible, and transformative protein engineering in biology, biotechnology, and agriculture.",
       "authors": [
@@ -3338,6 +3418,28 @@
         "General"
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S2162253126003045"
+    },
+    "doi:10.1016/j.rechem.2026.104203": {
+      "abstract": "",
+      "authors": [
+        "Anees Ahmed Mahaboob Ali",
+        "Radhakrishnan Delhibabu",
+        "Everette Jacob Remington Nelson"
+      ],
+      "doi": "10.1016/j.rechem.2026.104203",
+      "first_seen": "2026-12-24",
+      "published": "2027-01",
+      "reasons": [
+        "de novo design",
+        "sequence"
+      ],
+      "source": "Results in Chemistry",
+      "source_id": "10.1016/j.rechem.2026.104203",
+      "title": "Joint optimisation of amino acid and coding sequence for de novo designed proteins",
+      "topics": [
+        "General"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S221171562601177X"
     },
     "doi:10.1016/j.sbi.2026.103326": {
       "abstract": "Adaptive immune receptors (AIRs), including antibodies and T-cell receptors (TCRs), mediate antigen recognition and represent a major class of therapeutic biomolecules. Their unique architecture, combining conserved framework with highly diverse complementarity-determining regions (CDRs), poses challenges for structure prediction and design. Recent advances in deep learning have transformed these fields, yet AIR-antigen interactions remain difficult targets due to limited structural data, weak co-evolutionary signals, and conformational heterogeneity. Herein, we review recent progress in structure-based deep learning approaches for AIRs, including AIR-specific language models, structure prediction, and epitope-conditioned design. We discuss commonly used datasets, evaluation metrics, and sources of bias that complicate cross-study comparisons and highlight the need for improved benchmarks. We also review emerging generative design strategies such as inverse folding, diffusion-based backbone generation, sequence-space diffusion, and sequence-structure co-design, and outline key challenges, including accurate modeling of flexible CDR loops, reliable ranking of AIR-antigen complexes, and scalable epitope-specific AIR design.",
@@ -4519,6 +4621,32 @@
         "Enzymes and function"
       ],
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03114/5458018/Systematic-Profiling-of-Encoder-Architectures-and"
+    },
+    "doi:10.1021/acs.jcim.6c03124": {
+      "abstract": "Abstract The site identification by ligand competitive saturation (SILCS) method combines explicit-solvent molecular dynamics and grand canonical Monte Carlo simulations of a target macromolecule in the presence of chemically diverse solutes to estimate the binding free energies associated with different functional groups. These interactions are represented as three-dimensional grid free energy (GFE) maps, which can subsequently be applied in downstream computer-aided drug design (CADD) workflows, such as SILCS-Monte Carlo docking. In such applications, ligand grid free energies (LGFE) are obtained by summing the GFE contributions of ligand functional groups to estimate ligand binding affinity. Although SILCS and LGFE-based scoring have been validated in numerous successful studies, the LGFE formalism implicitly assumes equal weighting of all functional group contributions, an approximation that may not accurately capture target-specific interactions. To overcome this limitation, previous studies have incorporated Bayesian machine learning approaches with LGFE when experimental binding data are available, resulting in improved predictive performance for individual targets. In the current work, we utilized deep learning, specifically graph-structured models, to investigate whether machine learning (ML) can more effectively learn how GFE contributions should be combined to produce a generalized, transferable binding affinity predictor. To this end, we developed a graph convolutional network (GCN)-enriched scoring function that operates on molecular graphs based on SILCS functional group types annotated with GFE contributions. The resulting physics-based ML scoring function extends the conventional LGFE formalism by learning target-dependent relationships among functional group contributions. While the resulting GCN model showed improved predictability of relative and absolute binding affinities on the training set, its ability to predict relative binding affinities on the three test protein systems distinct from the training set remained limited. However, the model showed promising, although variable, performance in predicting ligand selectivity across the evaluated protein pairs, indicating its utility for the prediction of ligand specificity, highlighting the potential of this model as a more reliable tool for ligand design focusing on protein selectivity optimization.",
+      "authors": [
+        "Wenbo Yu",
+        "David J. Weber",
+        "Alexander D. MacKerell"
+      ],
+      "doi": "10.1021/acs.jcim.6c03124",
+      "first_seen": "2026-12-24",
+      "published": "2026-12-23",
+      "reasons": [
+        "deep learning",
+        "graph neural network",
+        "protein",
+        "binding"
+      ],
+      "source": "Journal of Chemical Information and Modeling",
+      "source_id": "10.1021/acs.jcim.6c03124",
+      "title": "Ligand–Protein Specificity Predictions Using Physics-Based Ligand Docking Scoring Features in a Graph Neural Network",
+      "topics": [
+        "Binders and therapeutics",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03124/5499537/Ligand-Protein-Specificity-Predictions-Using"
     },
     "doi:10.1021/acs.jcim.6c03241": {
       "abstract": "Abstract Self-assembling cyclic peptides are promising building blocks for functional biomaterials owing to their enhanced structural stability, proteolytic resistance, and diverse supramolecular architectures. However, how cyclization regulates peptide self-assembly remains poorly understood, and computational frameworks specifically developed for cyclic peptides are still lacking. Here, we demonstrate that disulfide-mediated cyclization fundamentally reshapes peptide self-assembly by significantly enhancing aggregation propensity (AP) and promoting the formation of diverse nanostructures compared with their linear counterparts, as confirmed by coarse-grained molecular dynamics (CGMD) simulations and experimental characterization. Motivated by these findings, we established an integrated computational-experimental framework for the prediction and rational design of self-assembling disulfide-cyclized peptides. A data set comprising 8,000 cyclic pentapeptides was generated using CGMD simulations, and multiple machine learning and deep learning models were systematically evaluated, among which a Graph-Transformer achieved the best predictive performance (R2 = 0.971). The optimized model was subsequently applied to high-throughput screening of 160,000 cyclic hexapeptides using a ranking strategy integrating AP and hydrophobicity, leading to the identification of multiple previously unreported self-assembling candidates. Experimental validation showed excellent agreement with model predictions. Furthermore, systematic sequence analysis revealed residue- and position-dependent assembly rules unique to disulfide-cyclized peptide systems. This work establishes a computational framework for the rapid discovery of self-assembling disulfide-cyclized peptides and provides new mechanistic insights and design principles for peptide-based functional materials.",

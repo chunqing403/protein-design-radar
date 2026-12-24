@@ -7,13 +7,17 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-23** (`2026-12-23T06:16:44Z`)
+Updated: **2026-12-24** (`2026-12-24T06:23:16Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Protein Language Models: Learning From Evolution, Designing Beyond It](https://doi.org/10.64898/2026.09.23.753106)<br><sub>Brenner, M., Schlensok, J., Plaikner, A. et al.</sub> | bioRxiv<br>2026-12-22 | Protein language models, Enzymes and function, Experimental validation |
+| 1 | [Joint optimisation of amino acid and coding sequence for de novo designed proteins](https://linkinghub.elsevier.com/retrieve/pii/S221171562601177X)<br><sub>Anees Ahmed Mahaboob Ali, Radhakrishnan Delhibabu, Everette Jacob Remington Nelson</sub> | Results in Chemistry<br>2027-01 | General |
+| 2 | [What Does Domain Knowledge Add to a Small Protein Language Model?](http://arxiv.org/abs/2612.39698v1)<br><sub>Ramayanam Naga Achyuth, Hitaeshi Sehgal, Tirtharaj Dash et al.</sub> | arXiv<br>2026-12-23 | Protein language models, Enzymes and function |
+| 3 | [Ligand–Protein Specificity Predictions Using Physics-Based Ligand Docking Scoring Features in a Graph Neural Network](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03124/5499537/Ligand-Protein-Specificity-Predictions-Using)<br><sub>Wenbo Yu, David J. Weber, Alexander D. MacKerell</sub> | Journal of Chemical Information and Modeling<br>2026-12-23 | Binders and therapeutics, Enzymes and function, Experimental validation |
+| 4 | [Harnessing artificial intelligence in enzyme engineering for efficient biomanufacturing](https://linkinghub.elsevier.com/retrieve/pii/S266710932600254X)<br><sub>Jinha Kim, Sion Lee, Jungeun Oh et al.</sub> | Chem Catalysis<br>2026-12 | Enzymes and function |
+| 5 | [Corrigendum to “Advances in stem cell therapy, nanomedicine, multi-omics, and artificial intelligence–assisted strategies for the treatment of lung injury and pulmonary fibrosis” [Lett Drug Des Discov 23 (2026) 100370]](https://linkinghub.elsevier.com/retrieve/pii/S1570180826004549)<br><sub>Dingyun Song, Yi Yang, Zhongwen Li et al.</sub> | Letters in Drug Design & Discovery<br>2026-12 | Binders and therapeutics |
 
 ### Paper Directory / 文献目录
 
@@ -21,11 +25,11 @@ Updated: **2026-12-23** (`2026-12-23T06:16:44Z`)
 |---|---:|
 | [Structure Generation / 结构生成](#paper-category-structure-generation) | 122 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 54 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 150 |
-| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 92 |
-| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 23 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 151 |
+| [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 94 |
+| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 24 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 10 |
-| [General / 综合](#paper-category-general) | 56 |
+| [General / 综合](#paper-category-general) | 57 |
 
 ### Categorized Paper Library / 分类文献库
 
@@ -214,8 +218,9 @@ Updated: **2026-12-23** (`2026-12-23T06:16:44Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (150)
+#### Protein Language Models / 蛋白质语言模型 (151)
 
+- [What Does Domain Knowledge Add to a Small Protein Language Model?](http://arxiv.org/abs/2612.39698v1) (arXiv, 2026-12-23; first seen 2026-12-24; Protein language models, Enzymes and function)
 - [Protein Language Models: Learning From Evolution, Designing Beyond It](https://doi.org/10.64898/2026.09.23.753106) (bioRxiv, 2026-12-22; first seen 2026-12-23; Protein language models, Enzymes and function, Experimental validation)
 - [Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models](https://doi.org/10.64898/2026.12.18.775253) (bioRxiv, 2026-12-21; first seen 2026-12-22; Protein language models, Enzymes and function)
 - [Critical evaluation of foundation models for protein discovery](https://doi.org/10.64898/2026.04.26.720921) (bioRxiv, 2026-12-20; first seen 2026-12-22; Protein language models)
@@ -368,8 +373,10 @@ Updated: **2026-12-23** (`2026-12-23T06:16:44Z`)
 - [Evaluating Protein Language Model Embeddings for Viral Clade Assignment.](https://pubmed.ncbi.nlm.nih.gov/42011844/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Protein language models)
 
 <a id="paper-category-binders-and-therapeutics"></a>
-#### Binders & Therapeutics / 结合蛋白与治疗 (92)
+#### Binders & Therapeutics / 结合蛋白与治疗 (94)
 
+- [Ligand–Protein Specificity Predictions Using Physics-Based Ligand Docking Scoring Features in a Graph Neural Network](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03124/5499537/Ligand-Protein-Specificity-Predictions-Using) (Journal of Chemical Information and Modeling, 2026-12-23; first seen 2026-12-24; Binders and therapeutics, Enzymes and function, Experimental validation)
+- [Corrigendum to “Advances in stem cell therapy, nanomedicine, multi-omics, and artificial intelligence–assisted strategies for the treatment of lung injury and pulmonary fibrosis” [Lett Drug Des Discov 23 (2026) 100370]](https://linkinghub.elsevier.com/retrieve/pii/S1570180826004549) (Letters in Drug Design & Discovery, 2026-12; first seen 2026-12-24; Binders and therapeutics)
 - [De novo designed protein binders for programmable control of biomolecular condensates](https://doi.org/10.64898/2026.12.18.775121) (bioRxiv, 2026-12-19; first seen 2026-12-21; Binders and therapeutics)
 - [Unveiling molecular recognition mechanisms in de novo designed beta-barrels](https://doi.org/10.64898/2026.12.16.774607) (bioRxiv, 2026-12-18; first seen 2026-12-19; Binders and therapeutics)
 - [Large language model agents with adaptive expert context for extracting cyclic peptide structures and properties](https://doi.org/10.64898/2026.12.14.774042) (bioRxiv, 2026-12-16; first seen 2026-12-17; Binders and therapeutics)
@@ -464,8 +471,9 @@ Updated: **2026-12-23** (`2026-12-23T06:16:44Z`)
 - [Structural feature-based machine learning benchmarking for protein interface prediction.](https://pubmed.ncbi.nlm.nih.gov/42365029/) (PubMed, 2026 Jun 27; first seen 2026-06-30; Binders and therapeutics)
 
 <a id="paper-category-enzymes-and-function"></a>
-#### Enzymes & Function / 酶与功能 (23)
+#### Enzymes & Function / 酶与功能 (24)
 
+- [Harnessing artificial intelligence in enzyme engineering for efficient biomanufacturing](https://linkinghub.elsevier.com/retrieve/pii/S266710932600254X) (Chem Catalysis, 2026-12; first seen 2026-12-24; Enzymes and function)
 - [Retraction notice to "PFmulDL: a novel strategy enabling multi-class and multi-label protein function annotation by integrating diverse deep learning methods" [Computers in Biology and Medicine 145 (2022) 105465]](https://linkinghub.elsevier.com/retrieve/pii/S0010482526007146) (Computers in Biology and Medicine, 2026-12; first seen 2026-12-15; Enzymes and function)
 - [Integrating artificial intelligence and physics for protein structure, dynamics, and function](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002265) (Current Opinion in Structural Biology, 2027-02; first seen 2026-12-05; Enzymes and function)
 - [AlphaFold Confidence Metrics Differentiate Homogeneous and Heterogeneous Dynamic and Multivalent Protein Complexes](https://doi.org/10.64898/2026.12.02.770905) (bioRxiv, 2026-12-03; first seen 2026-12-04; Enzymes and function)
@@ -505,10 +513,11 @@ Updated: **2026-12-23** (`2026-12-23T06:16:44Z`)
 - [Transferable Implicit Solvent Machine Learning Potential for Drugs and Proteins Approaching Ab Initio Accuracy](http://arxiv.org/abs/2607.10887v1) (arXiv, 2026-07-12; first seen 2026-07-14; Experimental validation)
 
 <a id="paper-category-general"></a>
-#### General / 综合 (56)
+#### General / 综合 (57)
 
+- [Joint optimisation of amino acid and coding sequence for de novo designed proteins](https://linkinghub.elsevier.com/retrieve/pii/S221171562601177X) (Results in Chemistry, 2027-01; first seen 2026-12-24; General)
+- [In silico selection of enzymatic targets and chimeric protein design for gliotoxin inactivation](https://linkinghub.elsevier.com/retrieve/pii/S0045206826014872) (Bioorganic Chemistry, 2027-02; first seen 2026-12-22; General)
 - [GeneStructor: Application of protein structural modelling and machine learning for refining gene structures](https://doi.org/10.64898/2026.12.15.773676) (bioRxiv, 2026-12-21; first seen 2026-12-22; General)
-- [In silico selection of enzymatic targets and chimeric protein design for gliotoxin inactivation](https://linkinghub.elsevier.com/retrieve/pii/S0045206826014872) (Bioorganic Chemistry, 2026-12; first seen 2026-12-22; General)
 - [Artificial intelligence for protein conformational modeling: States, ensembles, and dynamics](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002356) (Current Opinion in Structural Biology, 2027-02; first seen 2026-12-20; General)
 - [Deep learning enables resolution-enhanced protein MAS NMR](https://doi.org/10.64898/2026.12.15.774220) (bioRxiv, 2026-12-16; first seen 2026-12-17; General)
 - [Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design](https://linkinghub.elsevier.com/retrieve/pii/S0300908426003536) (Biochimie, 2026-12; first seen 2026-12-16; General)
@@ -566,7 +575,7 @@ Updated: **2026-12-23** (`2026-12-23T06:16:44Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-23](outputs/daily/2026-12-23.md)
+- [Daily report for 2026-12-24](outputs/daily/2026-12-24.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

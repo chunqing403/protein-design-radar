@@ -78,6 +78,12 @@
       "title": "Inverse Folding with Assignment Flow Matching",
       "url": "http://arxiv.org/abs/2612.22708v1"
     },
+    "arxiv:2612.39698v1": {
+      "first_seen": "2026-12-24",
+      "source": "arXiv",
+      "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+      "url": "http://arxiv.org/abs/2612.39698v1"
+    },
     "cell:s0092-8674(26)00651-3": {
       "first_seen": "2026-07-06",
       "source": "Cell",
@@ -432,6 +438,12 @@
       "title": "Single-sequence, structure-free allosteric residue prediction with protein language models",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S2405471226002668"
     },
+    "doi:10.1016/j.checat.2026.101902": {
+      "first_seen": "2026-12-24",
+      "source": "Chem Catalysis",
+      "title": "Harnessing artificial intelligence in enzyme engineering for efficient biomanufacturing",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S266710932600254X"
+    },
     "doi:10.1016/j.chroma.2026.467271": {
       "first_seen": "2026-07-18",
       "source": "PubMed",
@@ -738,6 +750,12 @@
       "title": "Antibody CDR-H3 loop flexibility: Insights from X-ray crystallography, structural bioinformatics, and the limits of current deep learning methods",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1047847726000845"
     },
+    "doi:10.1016/j.lddd.2026.100724": {
+      "first_seen": "2026-12-24",
+      "source": "Letters in Drug Design & Discovery",
+      "title": "Corrigendum to “Advances in stem cell therapy, nanomedicine, multi-omics, and artificial intelligence–assisted strategies for the treatment of lung injury and pulmonary fibrosis” [Lett Drug Des Discov 23 (2026) 100370]",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S1570180826004549"
+    },
     "doi:10.1016/j.molcel.2026.08.028": {
       "first_seen": "2026-09-25",
       "source": "PubMed",
@@ -767,6 +785,12 @@
       "source": "Molecular Therapy Nucleic Acids",
       "title": "Aptamers without SELEX: de novo design from protein structure in hours",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S2162253126003045"
+    },
+    "doi:10.1016/j.rechem.2026.104203": {
+      "first_seen": "2026-12-24",
+      "source": "Results in Chemistry",
+      "title": "Joint optimisation of amino acid and coding sequence for de novo designed proteins",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S221171562601177X"
     },
     "doi:10.1016/j.sbi.2026.103326": {
       "first_seen": "2026-10-01",
@@ -1031,6 +1055,12 @@
       "source": "Journal of Chemical Information and Modeling",
       "title": "Systematic Profiling of Encoder Architectures and Multimodal Embeddings in Protein Foundation Models Reveals Data Set-Driven Separability Regimes in Prediction of Allosteric and Orthosteric Binding Sites",
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03114/5458018/Systematic-Profiling-of-Encoder-Architectures-and"
+    },
+    "doi:10.1021/acs.jcim.6c03124": {
+      "first_seen": "2026-12-24",
+      "source": "Journal of Chemical Information and Modeling",
+      "title": "Ligand–Protein Specificity Predictions Using Physics-Based Ligand Docking Scoring Features in a Graph Neural Network",
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03124/5499537/Ligand-Protein-Specificity-Predictions-Using"
     },
     "doi:10.1021/acs.jcim.6c03241": {
       "first_seen": "2026-11-18",
