@@ -180,6 +180,12 @@
       "title": "Designed multiple sequence alignments guide AlphaFold for improved modeling of loop‐mediated protein–protein interactions",
       "url": "https://onlinelibrary.wiley.com/doi/10.1002/pro.70882"
     },
+    "doi:10.1002/pro.70925": {
+      "first_seen": "2026-12-25",
+      "source": "Protein Science",
+      "title": "Mechanistic insights into protein domain folding from AlphaFold ‐predicted intermediates",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/pro.70925"
+    },
     "doi:10.1002/prot.70147": {
       "first_seen": "2026-12-01",
       "source": "PubMed",
@@ -3173,6 +3179,12 @@
       "source": "bioRxiv",
       "title": "Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models",
       "url": "https://doi.org/10.64898/2026.12.18.775253"
+    },
+    "doi:10.64898/2026.12.21.775951": {
+      "first_seen": "2026-12-25",
+      "source": "bioRxiv",
+      "title": "Structure-Informed Scoring Bridges the Generation-Selection Gap in Antibody-Antigen Structure Prediction",
+      "url": "https://doi.org/10.64898/2026.12.21.775951"
     }
   }
 }

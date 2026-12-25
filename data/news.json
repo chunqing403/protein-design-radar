@@ -714,7 +714,7 @@
     "2febf580702ec37e7ceaba2b5964cf3ae01afc41": {
       "category": "产业动态",
       "first_seen": "2026-12-11",
-      "published": "2026-12-18",
+      "published": "2026-12-24",
       "source": "Gadget Flow",
       "summary": "VERTU AlphaFold Luxury AI Foldable Phone Gadget Flow",
       "title": "VERTU AlphaFold Luxury AI Foldable Phone",
@@ -1038,7 +1038,7 @@
     "47f7cd3508b6c76d2dfe1e3e8935848441ecba9d": {
       "category": "产业动态",
       "first_seen": "2026-12-13",
-      "published": "2026-12-12",
+      "published": "2026-12-11",
       "source": "36Kr",
       "summary": "Google Unveils Groundbreaking New AlphaFold Model: 50-Year Nobel Laureate Yeast Research Breakthrough Transforms AI Protein Structure Prediction Testbed 36Kr",
       "title": "Google Unveils Groundbreaking New AlphaFold Model: 50-Year Nobel Laureate Yeast Research Breakthrough Transforms AI Protein Structure Prediction Testbed",
@@ -1965,7 +1965,7 @@
     "8d26e4ab519e9f299aef09f89000a1baa05aa845": {
       "category": "产业动态",
       "first_seen": "2026-12-14",
-      "published": "2026-12-08",
+      "published": "2026-12-07",
       "source": "Il Sole 24 ORE",
       "summary": "Genetic diseases: how AI designs proteins to find new treatments Il Sole 24 ORE",
       "title": "Genetic diseases: how AI designs proteins to find new treatments",
@@ -3546,15 +3546,6 @@
       "title": "A New Era for Protein Design in Oncology: Dr. Ahn Joins the IPD",
       "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/"
     },
-    "f967df2bd232f8a438fd94e55e54ffde5417db95": {
-      "category": "研究机构",
-      "first_seen": "2026-09-29",
-      "published": "2025-12-03",
-      "source": "Institute for Protein Design",
-      "summary": "This foundation model for biodesign can generate proteins that interact with any type of molecule commonly found inside cells. The post RFdiffusion3 now available first appeared on Institute for Protein Design .",
-      "title": "RFdiffusion3 now available",
-      "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/"
-    },
     "fb9c9b4681e8c88012500b00044645ba76235a15": {
       "category": "产业动态",
       "first_seen": "2026-09-29",
@@ -3591,6 +3582,15 @@
       "title": "Nvidia-backed Terray raises $157M Series C for AI drug discovery",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWtyakVZQTljNXZVdVplX09mbXQxTDB0MnRsd0NjU1UzQ1Zmb21SRWZINTV5VGdfN1UtTThQUGtXaWRtZHRJRGVXVWNaemx1bHZTRXdCaExNZF82Z1dKYWs5MW4zX05Sa2ZKZnZzWWhtaUNEVlg2cDFFTWphZm9wb3psOUhTNV84MnpKag?oc=5"
     },
+    "fe444ff8d97f390915a4277708c0e48242b60413": {
+      "category": "研究机构",
+      "first_seen": "2026-12-25",
+      "published": "2025-12-03",
+      "source": "Institute for Protein Design",
+      "summary": "AI model that creates catalysts in weeks instead of years opens the door to degrading pollutants and building new medicines. The post RFdiffusion2: efficient enzymes from prompts first appeared on Institute for Protein Design .",
+      "title": "RFdiffusion2: efficient enzymes from prompts",
+      "url": "https://www.ipd.uw.edu/2025/12/rfdiffusion2-efficient-enzymes-from-prompts/"
+    },
     "feff75fea9c98e95e87109be519e7b8e3d49d9c1": {
       "category": "产业动态",
       "first_seen": "2026-10-31",
@@ -3601,5 +3601,5 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXdsUE9IOUVHR3pxWm50WFBub2tTTGlSd2pjTjRUUVdCVjNuUHNiX2ZVamlOUUl0WTNIajNxLUJXXzluY3lZekxMbHpWaG1aRzRkSk54c3BaQnU3cEREa0JuYmI2Z2hBNGJkcEFQREMxRk1SYXVaVjJxdm8wTjZDaWhIcnlLd3U1RU5WMThKZzFtZ3Z5YjBTRWhaQzNqQWdSZjUyZFJZNEttYmNzLUpqOTJkWnk3SlE?oc=5"
     }
   },
-  "updated_at": "2026-12-24T06:23:22+00:00"
+  "updated_at": "2026-12-25T06:26:03+00:00"
 }

@@ -7,23 +7,20 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-24** (`2026-12-24T06:23:16Z`)
+Updated: **2026-12-25** (`2026-12-25T06:26:01Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Joint optimisation of amino acid and coding sequence for de novo designed proteins](https://linkinghub.elsevier.com/retrieve/pii/S221171562601177X)<br><sub>Anees Ahmed Mahaboob Ali, Radhakrishnan Delhibabu, Everette Jacob Remington Nelson</sub> | Results in Chemistry<br>2027-01 | General |
-| 2 | [What Does Domain Knowledge Add to a Small Protein Language Model?](http://arxiv.org/abs/2612.39698v1)<br><sub>Ramayanam Naga Achyuth, Hitaeshi Sehgal, Tirtharaj Dash et al.</sub> | arXiv<br>2026-12-23 | Protein language models, Enzymes and function |
-| 3 | [Ligand–Protein Specificity Predictions Using Physics-Based Ligand Docking Scoring Features in a Graph Neural Network](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03124/5499537/Ligand-Protein-Specificity-Predictions-Using)<br><sub>Wenbo Yu, David J. Weber, Alexander D. MacKerell</sub> | Journal of Chemical Information and Modeling<br>2026-12-23 | Binders and therapeutics, Enzymes and function, Experimental validation |
-| 4 | [Harnessing artificial intelligence in enzyme engineering for efficient biomanufacturing](https://linkinghub.elsevier.com/retrieve/pii/S266710932600254X)<br><sub>Jinha Kim, Sion Lee, Jungeun Oh et al.</sub> | Chem Catalysis<br>2026-12 | Enzymes and function |
-| 5 | [Corrigendum to “Advances in stem cell therapy, nanomedicine, multi-omics, and artificial intelligence–assisted strategies for the treatment of lung injury and pulmonary fibrosis” [Lett Drug Des Discov 23 (2026) 100370]](https://linkinghub.elsevier.com/retrieve/pii/S1570180826004549)<br><sub>Dingyun Song, Yi Yang, Zhongwen Li et al.</sub> | Letters in Drug Design & Discovery<br>2026-12 | Binders and therapeutics |
+| 1 | [Mechanistic insights into protein domain folding from AlphaFold ‐predicted intermediates](https://onlinelibrary.wiley.com/doi/10.1002/pro.70925)<br><sub>Enrico Ferrari</sub> | Protein Science<br>2027-01 | Structure generation, Experimental validation |
+| 2 | [Structure-Informed Scoring Bridges the Generation-Selection Gap in Antibody-Antigen Structure Prediction](https://doi.org/10.64898/2026.12.21.775951)<br><sub>Kim, Y., Ku, B., Kim, S. et al.</sub> | bioRxiv<br>2026-12-23 | Structure generation, Binders and therapeutics |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 122 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 124 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 54 |
 | [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 151 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 94 |
@@ -34,8 +31,10 @@ Updated: **2026-12-24** (`2026-12-24T06:23:16Z`)
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (122)
+#### Structure Generation / 结构生成 (124)
 
+- [Mechanistic insights into protein domain folding from AlphaFold ‐predicted intermediates](https://onlinelibrary.wiley.com/doi/10.1002/pro.70925) (Protein Science, 2027-01; first seen 2026-12-25; Structure generation, Experimental validation)
+- [Structure-Informed Scoring Bridges the Generation-Selection Gap in Antibody-Antigen Structure Prediction](https://doi.org/10.64898/2026.12.21.775951) (bioRxiv, 2026-12-23; first seen 2026-12-25; Structure generation, Binders and therapeutics)
 - [All-atom biomolecular foundation models learn biological handedness, not 3D chirality](https://doi.org/10.64898/2026.12.14.773885) (bioRxiv, 2026-12-21; first seen 2026-12-22; Structure generation, Protein language models)
 - [TEDlm: domain-centric protein language models for homology, contact, and function prediction](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag948/9258625) (Bioinformatics, 2026-12-17; first seen 2026-12-18; Structure generation, Protein language models, Enzymes and function)
 - [STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion](https://doi.org/10.1101/2025.11.20.689577) (bioRxiv, 2026-12-17; first seen 2026-12-18; Structure generation, Protein language models, Binders and therapeutics, Enzymes and function)
@@ -575,7 +574,7 @@ Updated: **2026-12-24** (`2026-12-24T06:23:16Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-24](outputs/daily/2026-12-24.md)
+- [Daily report for 2026-12-25](outputs/daily/2026-12-25.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

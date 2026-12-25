@@ -796,6 +796,29 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43032903/"
     },
+    "doi:10.1002/pro.70925": {
+      "abstract": "Abstract Co‐translational folding occurs as nascent polypeptides emerge from the ribosome, allowing N‐terminal segments to fold before protein synthesis is complete. This stepwise process can influence folding pathways, promote native‐state formation, or generate non‐native intermediates that may contribute to misfolding and aggregation. Typical approaches to investigate co‐translational folding include biophysical methods to determine the secondary or tertiary structure of transient intermediates, complemented by molecular dynamics simulations that map folding pathways of simple domains. Here, AlphaFold3 was used to predict the tertiary structures of successive N‐terminal intermediates of three representative protein domains: the human peptidyl‐prolyl cis‐trans isomerase NIMA‐interacting 1 (hPin1) tryptophan–tryptophan domain, a β‐sheet model, the bacteriophage λ repressor N‐terminal domain (NTD), an α‐helical protein, and the knotted protein MJ0366 from Methanocaldococcus jannaschii . Structural alignment of predicted intermediates enabled the reconstruction of co‐translational folding trajectories, which were analyzed and compared with available experimental evidence. For hPin1, predictions reproduce the experimentally observed helix‐to‐strand transition and resolve intermediate structures residue‐by‐residue, revealing key elongation steps and hydrogen bonds driving formation of the first β‐hairpin. For the λ repressor NTD, detailed contact maps reveal early helix formation, with H1–H3 adopting a non‐native, molten‐globule‐like arrangement until residue 50, before subsequent elongation promotes native‐like organization. For MJ0366, the analysis provides the first evidence of co‐translational knot formation, identifying residue 78 of 92 as the point at which the trefoil topology emerges. Together, these findings show that AlphaFold's ability to resolve transient intermediates and bridge gaps in experimentally determined folding trajectories can support and complement current methods for investigating co‐translational folding.",
+      "authors": [
+        "Enrico Ferrari"
+      ],
+      "doi": "10.1002/pro.70925",
+      "first_seen": "2026-12-25",
+      "published": "2027-01",
+      "reasons": [
+        "AlphaFold",
+        "folding",
+        "protein",
+        "structure"
+      ],
+      "source": "Protein Science",
+      "source_id": "10.1002/pro.70925",
+      "title": "Mechanistic insights into protein domain folding from AlphaFold ‐predicted intermediates",
+      "topics": [
+        "Structure generation",
+        "Experimental validation"
+      ],
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/pro.70925"
+    },
     "doi:10.1002/prot.70147": {
       "abstract": "Computational protein design (CPD) aims to conceive new proteins or modify existing ones to achieve a functional or structural goal, using numerical methods. Among the various branches of CPD, one consists in predicting sequences given a protein backbone. This is known as the inverse folding problem. It has been particularly fruitful over the last 40 years, has given rise to numerous methodological approaches, and has obtained experimental successes, such as the design of new folds and new enzymatic functions. One criterion for distinguishing between the methods proposed to tackle this problem is the scoring or energy function, which enables different possible sequences and conformations to be compared quantitatively. A traditional classification of scoring functions distinguishes between statistical, empirical, and physics-based approaches. Recent developments in CPD have brought to the fore new approaches based on deep learning. Improvements in prediction performance are undeniable. However, physics-based methods retain advantages due to their greater explanatory power and independence from a training dataset. We review here CPD works that have been using physics-based energy functions and discuss their interests and perspectives.",
       "authors": [
@@ -14609,6 +14632,36 @@
         "Enzymes and function"
       ],
       "url": "https://doi.org/10.64898/2026.12.18.775253"
+    },
+    "doi:10.64898/2026.12.21.775951": {
+      "abstract": "Protein co-folding models often sample accurate antibody-antigen complex structures, yet their confidence scores fail to reliably identify them, exposing a gap between structure generation and candidate selection. In particular, original confidence is more sensitive to variation across seeds than to structural differences among diffusion samples within a seed. Extending prior work on structure-informed rescoring, we introduce ReCon, which reconstructs a candidate-specific representation from each full-complex structure while preserving its interchain geometry for confidence evaluation. By scoring candidates with separately reconstructed representations, ReCon improves overall ranking and exhibits stronger discrimination among samples generated within the same seed. Uncertainty in the original pair representations further identifies targets likely to benefit from rescoring, enabling selective application at reduced computational cost. Together, these results establish full-complex, candidate-conditioned representation reconstruction as a practical, uncertainty-guided approach to improving antibody-antigen structure selection.",
+      "authors": [
+        "Kim, Y.",
+        "Ku, B.",
+        "Kim, S.",
+        "Park, J.",
+        "Park, H.",
+        "Seok, C."
+      ],
+      "doi": "10.64898/2026.12.21.775951",
+      "first_seen": "2026-12-25",
+      "published": "2026-12-23",
+      "reasons": [
+        "structure prediction",
+        "structure generation",
+        "folding",
+        "protein",
+        "antibody",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.21.775951",
+      "title": "Structure-Informed Scoring Bridges the Generation-Selection Gap in Antibody-Antigen Structure Prediction",
+      "topics": [
+        "Structure generation",
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.21.775951"
     }
   }
 }
