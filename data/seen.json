@@ -360,6 +360,12 @@
       "title": "Protein language model-assisted engineering of a high-performance polyethylene terephthalate hydrolase for enhanced biorecycling.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43008862/"
     },
+    "doi:10.1016/j.biortech.2026.136553": {
+      "first_seen": "2026-12-26",
+      "source": "Bioresource Technology",
+      "title": "Development of a deep learning-guided dual-enzyme system for efficient glutathione synthesis",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0960852426026350"
+    },
     "doi:10.1016/j.biotechadv.2026.108850": {
       "first_seen": "2026-07-02",
       "source": "PubMed",
@@ -1025,6 +1031,12 @@
       "source": "Journal of Chemical Information and Modeling",
       "title": "Machine Learning Predictions of Experimental Mössbauer Properties of Fe-Containing Molecular Complexes and Protein Models",
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02183/5460523/Machine-Learning-Predictions-of-Experimental-Mo"
+    },
+    "doi:10.1021/acs.jcim.6c02299": {
+      "first_seen": "2026-12-26",
+      "source": "Journal of Chemical Information and Modeling",
+      "title": "DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning",
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02299/5500854/DynaAllo-Allosteric-Site-Prediction-Using-Protein"
     },
     "doi:10.1021/acs.jcim.6c02706": {
       "first_seen": "2026-09-17",
@@ -3161,6 +3173,18 @@
       "source": "bioRxiv",
       "title": "De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses",
       "url": "https://doi.org/10.64898/2026.12.17.774659"
+    },
+    "doi:10.64898/2026.12.17.774799": {
+      "first_seen": "2026-12-26",
+      "source": "bioRxiv",
+      "title": "CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance",
+      "url": "https://doi.org/10.64898/2026.12.17.774799"
+    },
+    "doi:10.64898/2026.12.18.775061": {
+      "first_seen": "2026-12-26",
+      "source": "bioRxiv",
+      "title": "PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models",
+      "url": "https://doi.org/10.64898/2026.12.18.775061"
     },
     "doi:10.64898/2026.12.18.775093": {
       "first_seen": "2026-12-21",

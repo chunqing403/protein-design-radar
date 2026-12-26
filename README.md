@@ -7,32 +7,35 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-25** (`2026-12-25T06:26:01Z`)
+Updated: **2026-12-26** (`2026-12-26T06:11:57Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Mechanistic insights into protein domain folding from AlphaFold ‐predicted intermediates](https://onlinelibrary.wiley.com/doi/10.1002/pro.70925)<br><sub>Enrico Ferrari</sub> | Protein Science<br>2027-01 | Structure generation, Experimental validation |
-| 2 | [Structure-Informed Scoring Bridges the Generation-Selection Gap in Antibody-Antigen Structure Prediction](https://doi.org/10.64898/2026.12.21.775951)<br><sub>Kim, Y., Ku, B., Kim, S. et al.</sub> | bioRxiv<br>2026-12-23 | Structure generation, Binders and therapeutics |
+| 1 | [DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02299/5500854/DynaAllo-Allosteric-Site-Prediction-Using-Protein)<br><sub>Yapeng Liu, Shaojie Chen, Dongliang Guo et al.</sub> | Journal of Chemical Information and Modeling<br>2026-12-26 | Protein language models |
+| 2 | [PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models](https://doi.org/10.64898/2026.12.18.775061)<br><sub>Liu, M., Chen, Z.</sub> | bioRxiv<br>2026-12-25 | Structure generation, Protein language models |
+| 3 | [CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance](https://doi.org/10.64898/2026.12.17.774799)<br><sub>Xu, X., Wang, Y., Shen, Y. et al.</sub> | bioRxiv<br>2026-12-25 | Sequence design, Protein language models, Binders and therapeutics |
+| 4 | [Development of a deep learning-guided dual-enzyme system for efficient glutathione synthesis](https://linkinghub.elsevier.com/retrieve/pii/S0960852426026350)<br><sub>Fan Ji, Xiaowei Shen, Ziheng Cui et al.</sub> | Bioresource Technology<br>2026-12 | Enzymes and function |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 124 |
-| [Sequence Design / 序列设计](#paper-category-sequence-design) | 54 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 151 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 125 |
+| [Sequence Design / 序列设计](#paper-category-sequence-design) | 55 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 152 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 94 |
-| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 24 |
+| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 25 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 10 |
 | [General / 综合](#paper-category-general) | 57 |
 
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (124)
+#### Structure Generation / 结构生成 (125)
 
+- [PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models](https://doi.org/10.64898/2026.12.18.775061) (bioRxiv, 2026-12-25; first seen 2026-12-26; Structure generation, Protein language models)
 - [Mechanistic insights into protein domain folding from AlphaFold ‐predicted intermediates](https://onlinelibrary.wiley.com/doi/10.1002/pro.70925) (Protein Science, 2027-01; first seen 2026-12-25; Structure generation, Experimental validation)
 - [Structure-Informed Scoring Bridges the Generation-Selection Gap in Antibody-Antigen Structure Prediction](https://doi.org/10.64898/2026.12.21.775951) (bioRxiv, 2026-12-23; first seen 2026-12-25; Structure generation, Binders and therapeutics)
 - [All-atom biomolecular foundation models learn biological handedness, not 3D chirality](https://doi.org/10.64898/2026.12.14.773885) (bioRxiv, 2026-12-21; first seen 2026-12-22; Structure generation, Protein language models)
@@ -159,8 +162,9 @@ Updated: **2026-12-25** (`2026-12-25T06:26:01Z`)
 - [CFlowAMP: Property controllable De Novo AMP design via integrating ESM-2 with conditional flow matching.](https://pubmed.ncbi.nlm.nih.gov/41941849/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Structure generation, Protein language models, Binders and therapeutics, Experimental validation)
 
 <a id="paper-category-sequence-design"></a>
-#### Sequence Design / 序列设计 (54)
+#### Sequence Design / 序列设计 (55)
 
+- [CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance](https://doi.org/10.64898/2026.12.17.774799) (bioRxiv, 2026-12-25; first seen 2026-12-26; Sequence design, Protein language models, Binders and therapeutics)
 - [De novo designed protein induces p53-mediated anticancer activity](https://doi.org/10.64898/2026.12.18.775093) (bioRxiv, 2026-12-20; first seen 2026-12-21; Sequence design, Binders and therapeutics, Experimental validation)
 - [De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses](https://doi.org/10.64898/2026.12.17.774659) (bioRxiv, 2026-12-19; first seen 2026-12-21; Sequence design, Binders and therapeutics)
 - [The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.](https://doi.org/10.64898/2026.12.16.774716) (bioRxiv, 2026-12-18; first seen 2026-12-18; Sequence design, Binders and therapeutics, Experimental validation)
@@ -217,8 +221,9 @@ Updated: **2026-12-25** (`2026-12-25T06:26:01Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (151)
+#### Protein Language Models / 蛋白质语言模型 (152)
 
+- [DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02299/5500854/DynaAllo-Allosteric-Site-Prediction-Using-Protein) (Journal of Chemical Information and Modeling, 2026-12-26; first seen 2026-12-26; Protein language models)
 - [What Does Domain Knowledge Add to a Small Protein Language Model?](http://arxiv.org/abs/2612.39698v1) (arXiv, 2026-12-23; first seen 2026-12-24; Protein language models, Enzymes and function)
 - [Protein Language Models: Learning From Evolution, Designing Beyond It](https://doi.org/10.64898/2026.09.23.753106) (bioRxiv, 2026-12-22; first seen 2026-12-23; Protein language models, Enzymes and function, Experimental validation)
 - [Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models](https://doi.org/10.64898/2026.12.18.775253) (bioRxiv, 2026-12-21; first seen 2026-12-22; Protein language models, Enzymes and function)
@@ -470,8 +475,9 @@ Updated: **2026-12-25** (`2026-12-25T06:26:01Z`)
 - [Structural feature-based machine learning benchmarking for protein interface prediction.](https://pubmed.ncbi.nlm.nih.gov/42365029/) (PubMed, 2026 Jun 27; first seen 2026-06-30; Binders and therapeutics)
 
 <a id="paper-category-enzymes-and-function"></a>
-#### Enzymes & Function / 酶与功能 (24)
+#### Enzymes & Function / 酶与功能 (25)
 
+- [Development of a deep learning-guided dual-enzyme system for efficient glutathione synthesis](https://linkinghub.elsevier.com/retrieve/pii/S0960852426026350) (Bioresource Technology, 2026-12; first seen 2026-12-26; Enzymes and function)
 - [Harnessing artificial intelligence in enzyme engineering for efficient biomanufacturing](https://linkinghub.elsevier.com/retrieve/pii/S266710932600254X) (Chem Catalysis, 2026-12; first seen 2026-12-24; Enzymes and function)
 - [Retraction notice to "PFmulDL: a novel strategy enabling multi-class and multi-label protein function annotation by integrating diverse deep learning methods" [Computers in Biology and Medicine 145 (2022) 105465]](https://linkinghub.elsevier.com/retrieve/pii/S0010482526007146) (Computers in Biology and Medicine, 2026-12; first seen 2026-12-15; Enzymes and function)
 - [Integrating artificial intelligence and physics for protein structure, dynamics, and function](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002265) (Current Opinion in Structural Biology, 2027-02; first seen 2026-12-05; Enzymes and function)
@@ -574,7 +580,7 @@ Updated: **2026-12-25** (`2026-12-25T06:26:01Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-25](outputs/daily/2026-12-25.md)
+- [Daily report for 2026-12-26](outputs/daily/2026-12-26.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

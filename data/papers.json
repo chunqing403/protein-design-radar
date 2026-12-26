@@ -1585,6 +1585,31 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43008862/"
     },
+    "doi:10.1016/j.biortech.2026.136553": {
+      "abstract": "",
+      "authors": [
+        "Fan Ji",
+        "Xiaowei Shen",
+        "Ziheng Cui",
+        "Biqiang Chen",
+        "Jigang Yang",
+        "Tianwei Tan"
+      ],
+      "doi": "10.1016/j.biortech.2026.136553",
+      "first_seen": "2026-12-26",
+      "published": "2026-12",
+      "reasons": [
+        "deep learning",
+        "enzyme"
+      ],
+      "source": "Bioresource Technology",
+      "source_id": "10.1016/j.biortech.2026.136553",
+      "title": "Development of a deep learning-guided dual-enzyme system for efficient glutathione synthesis",
+      "topics": [
+        "Enzymes and function"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0960852426026350"
+    },
     "doi:10.1016/j.biotechadv.2026.108901": {
       "abstract": "As a representative area of industrial biocatalysis, food enzyme engineering plays a critical role in advancing the food industry. Recently, bioinformatics, molecular simulations, and artificial intelligence (AI) have converged into a powerful toolkit for the full spectrum of computational design, from the modification of existing enzymes to the de novo creation of novel biocatalysts. Moving beyond isolated discussions of individual tools, this review synthesizes key strategies across this landscape, from sequence-based methods that leverage evolutionary information to structure-based approaches for engineering food enzyme stability and catalytic function. A central focus is the transformative impact of AI, which not only guides molecular modification but also drives enzyme design through generative models. In addition, the safety and regulatory challenges posed by designed food enzymes are highlighted. Methods for evaluating allergenicity, potential toxicity, and the genetic safety of production strains are presented, and the future development trends of AI-driven safety assessment are discussed. By integrating computational design with experimental validation and safety evaluation, this review provides a cohesive framework to accelerate the development of high-performance, application-oriented, and safe food enzymes.",
       "authors": [
@@ -4487,6 +4512,31 @@
         "Experimental validation"
       ],
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02183/5460523/Machine-Learning-Predictions-of-Experimental-Mo"
+    },
+    "doi:10.1021/acs.jcim.6c02299": {
+      "abstract": "Abstract Allosteric sites are key protein regions that mediate long-range functional regulation and serve as important targets for allosteric drug discovery. Accurate identification of these sites is important for understanding protein conformational changes and signaling mechanisms, and for guiding the discovery of potential allosteric modulators. However, many existing computational methods rely on static structures or predefined geometric pockets. This reliance can underuse protein dynamics and limit the detection of transient, cryptic, or atypical allosteric sites. Here, we present DynaAllo, a dynamics-enhanced graph learning framework for residue-level allosteric-site prediction. For each candidate residue, DynaAllo constructs a residue-centered local graph that combines sequence-derived representations from a low-rank adaptation (LoRA)-adapted pretrained language model, local structural context, and multilevel dynamic coupling features from normal-mode analysis (NMA). A Graph Attention Network v2 (GATv2) architecture then classifies each candidate residue as allosteric or nonallosteric. Ablation experiments show that combining sequence, structural, and dynamic information improves predictive performance. On the D24 independent test set, DynaAllo outperforms representative baseline methods across most core metrics, achieving a sensitivity (SEN) of 0.682, an F1-score of 0.528, and a Matthews correlation coefficient (MCC) of 0.513. Distance-to-center (DCC) analysis also shows strong spatial localization performance. These results suggest that DynaAllo reduces reliance on predefined geometric pockets and can identify cryptic or transient allosteric regions that lack prominent static cavities. DynaAllo therefore provides a scalable multimodal tool for analyzing allosteric mechanisms and screening allosteric drug targets.",
+      "authors": [
+        "Yapeng Liu",
+        "Shaojie Chen",
+        "Dongliang Guo",
+        "Yujia Liu",
+        "Mengya Lv"
+      ],
+      "doi": "10.1021/acs.jcim.6c02299",
+      "first_seen": "2026-12-26",
+      "published": "2026-12-26",
+      "reasons": [
+        "protein language model",
+        "protein",
+        "sequence"
+      ],
+      "source": "Journal of Chemical Information and Modeling",
+      "source_id": "10.1021/acs.jcim.6c02299",
+      "title": "DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02299/5500854/DynaAllo-Allosteric-Site-Prediction-Using-Protein"
     },
     "doi:10.1021/acs.jcim.6c02706": {
       "abstract": "Abstract Polyketides are a major class of bioactive natural products whose activities are often determined by the stereochemistry of β-hydroxyl groups. In type I polyketide synthases (PKSs), ketoreductase (KR) domains establish these stereocenters, making accurate prediction of KR stereochemistry important for natural product discovery and PKS engineering. Existing rule-based methods rely on a limited set of sequence motifs and often perform poorly across phylogenetically diverse taxa. Here, we present KRstereo, a machine learning framework that predicts KR stereochemistry directly from sequence. Analysis of β-modular KR domains from MIBiG 3.1 identified informative sequence features beyond canonical motifs, motivating the use of protein language model embeddings. KRstereo achieved accuracies of up to 95.7% across taxa and 93.0% for non-Streptomyces KRs, consistently outperforming existing rule-based approaches. Validation using newly characterized KR domains from MIBiG 4.0 confirmed strong generalizability, including cases misclassified by current methods. Application of KRstereo to 20,840 β-modular KR domains from antiSMASH enabled large-scale stereochemical annotation of previously uncharacterized PKS systems. By linking sequence to stereochemical function, KRstereo improves reconstruction of polyketide structures from biosynthetic gene clusters and facilitates stereochemistry-aware genome mining and engineering of PKS assembly lines.",
@@ -14544,6 +14594,65 @@
         "Binders and therapeutics"
       ],
       "url": "https://doi.org/10.64898/2026.12.17.774659"
+    },
+    "doi:10.64898/2026.12.17.774799": {
+      "abstract": "Genomic surveillance of fast-evolving viruses generates sequences far faster than their functional consequences can be interpreted. Surveillance claims often lack traceable numerical support: protein language models (PLMs) predict mutation effects without report-level auditability, and reporting systems retrieve evidence without auditing numerical claims. We therefore propose CoVEvoAgent, a surveillance system for SARS-CoV-2 with three components: CoVEvo, a sequence-only PLM; an external evaluation layer; and a traceable reporting layer. Built on ESM2-650M, CoVEvo is trained in two stages: domain-adaptive pretraining (DAPT), then supervised fine-tuning (SFT). We collected 17.4 million spike sequences and 29,051 deep mutational scanning (DMS) labels. After DAPT, zero-shot ProteinGym binding correlation rose from -0.018 to 0.440. After SFT, CoVEvo achieved within-target Spearman correlations of 0.666 for receptor binding, 0.671 for protein expression and 0.165 for antibody escape. At the external evaluation layer, embedding distances correlated with titer-derived serological distances at 0.575 after SFT. At the reporting layer, the single agent retrieves numerical evidence and abstains when support is absent; 99.8% of numerical claims were tool-traced in the tool-guarded condition, and all 12 guarded briefs stated required abstentions. CoVEvoAgent is a trustworthy AI system and evaluation framework grounded in real-world genomic surveillance: it integrates sequence-based prediction, independent external validation and claim-level traceability into one workflow, and delivers a ranked, source-linked shortlist for phenotypic follow-up.",
+      "authors": [
+        "Xu, X.",
+        "Wang, Y.",
+        "Shen, Y.",
+        "Yang, S.",
+        "Chen, Y.",
+        "Zhang, X.",
+        "Zhao, W.",
+        "Zhou, B.",
+        "Cao, J.",
+        "Lou, Y.",
+        "He, Q.",
+        "Zhou, Z."
+      ],
+      "doi": "10.64898/2026.12.17.774799",
+      "first_seen": "2026-12-26",
+      "published": "2026-12-25",
+      "reasons": [
+        "protein language model",
+        "protein",
+        "antibody",
+        "binding",
+        "mutation",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.17.774799",
+      "title": "CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance",
+      "topics": [
+        "Sequence design",
+        "Protein language models",
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.17.774799"
+    },
+    "doi:10.64898/2026.12.18.775061": {
+      "abstract": "A large language model (LLM) can choose which parameters of a protein language model to edit and how to update them. We introduce PLM-EditBench to measure the contribution of each decision across four protein language models and 20 non-generative prediction tasks comprising 25,236 test items. We compare updates at matched locations and vary location while holding the update rule fixed. Across 18 primary tasks, LLM-designed updates followed by 32 gradient steps improved the mean score by 2.248 percentage points over a fixed gradient protocol. Task-level differences were positive on all 18 tasks. Without gradients, the mean advantage was 1.582 points. On nine tasks, LLM selection changed mean scores by at most 0.214 points relative to always editing the output layer (readout). Keeping the readout location fixed and changing the update protocol yielded gains of 1.225 points without gradients and 2.724 points with gradients. On the same subset, updating the final attention layer and readout together outperformed 32-step full fine-tuning by 0.539 points but trailed ridge regression on frozen features by 0.785 points. The largest deficit occurred in fold classification. For the LLM and training budget tested here, the update protocol had a larger effect than the choice of edit location.",
+      "authors": [
+        "Liu, M.",
+        "Chen, Z."
+      ],
+      "doi": "10.64898/2026.12.18.775061",
+      "first_seen": "2026-12-26",
+      "published": "2026-12-25",
+      "reasons": [
+        "protein language model",
+        "protein"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.18.775061",
+      "title": "PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models",
+      "topics": [
+        "Structure generation",
+        "Protein language models"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.18.775061"
     },
     "doi:10.64898/2026.12.18.775093": {
       "abstract": "The tumor suppressor p53 is frequently inactivated in tumors through mechanisms such as mutation or through suppression of wild-type (WT) p53 by its negative regulator MDM2. Restoring WT p53 activity by inhibiting the MDM2-p53 interaction is therefore a promising therapeutic strategy. However, current approaches rely on small-molecule and peptide antagonists of MDM2, and none has resulted in an approved therapy. An alternative is to target the p53 transactivation domain (TAD) itself. Because the TAD is intrinsically disordered, it has remained undruggable by traditional structure-based approaches. Here, we use de novo protein design to generate binders of the MDM2-binding region of the p53 TAD. The designed binders induce diverse non-canonical conformations in the TAD, and the lead candidate binds with nanomolar affinity. The crystal structure of the complex confirms the design, in which the TAD adopts an extended conformation, unlike the helical conformation of its native binding partners. When delivered intracellularly, mediated by HP peptide coacervates, the binder induces p53-mediated cell death in cancer cells. Our findings show that de novo designed proteins can target the disordered p53 TAD and produce p53-dependent anticancer activity.",
