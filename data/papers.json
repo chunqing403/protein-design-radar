@@ -3839,6 +3839,29 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42675858/"
     },
+    "doi:10.1016/j.ymben.2026.102605": {
+      "abstract": "",
+      "authors": [
+        "Hyeongseop Kim",
+        "Geunyeong Lee",
+        "Donghyo Kim",
+        "Sanguk Kim"
+      ],
+      "doi": "10.1016/j.ymben.2026.102605",
+      "first_seen": "2026-12-27",
+      "published": "2026-12",
+      "reasons": [
+        "deep learning",
+        "transformer"
+      ],
+      "source": "Metabolic Engineering",
+      "source_id": "10.1016/j.ymben.2026.102605",
+      "title": "Engineering highly active enzymes with a transformer-based deep learning",
+      "topics": [
+        "Protein language models"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S1096717626002004"
+    },
     "doi:10.1016/s2152-2650(26)03674-8": {
       "abstract": "",
       "authors": [
@@ -4514,29 +4537,29 @@
       "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02183/5460523/Machine-Learning-Predictions-of-Experimental-Mo"
     },
     "doi:10.1021/acs.jcim.6c02299": {
-      "abstract": "Abstract Allosteric sites are key protein regions that mediate long-range functional regulation and serve as important targets for allosteric drug discovery. Accurate identification of these sites is important for understanding protein conformational changes and signaling mechanisms, and for guiding the discovery of potential allosteric modulators. However, many existing computational methods rely on static structures or predefined geometric pockets. This reliance can underuse protein dynamics and limit the detection of transient, cryptic, or atypical allosteric sites. Here, we present DynaAllo, a dynamics-enhanced graph learning framework for residue-level allosteric-site prediction. For each candidate residue, DynaAllo constructs a residue-centered local graph that combines sequence-derived representations from a low-rank adaptation (LoRA)-adapted pretrained language model, local structural context, and multilevel dynamic coupling features from normal-mode analysis (NMA). A Graph Attention Network v2 (GATv2) architecture then classifies each candidate residue as allosteric or nonallosteric. Ablation experiments show that combining sequence, structural, and dynamic information improves predictive performance. On the D24 independent test set, DynaAllo outperforms representative baseline methods across most core metrics, achieving a sensitivity (SEN) of 0.682, an F1-score of 0.528, and a Matthews correlation coefficient (MCC) of 0.513. Distance-to-center (DCC) analysis also shows strong spatial localization performance. These results suggest that DynaAllo reduces reliance on predefined geometric pockets and can identify cryptic or transient allosteric regions that lack prominent static cavities. DynaAllo therefore provides a scalable multimodal tool for analyzing allosteric mechanisms and screening allosteric drug targets.",
+      "abstract": "Allosteric sites are key protein regions that mediate long-range functional regulation and serve as important targets for allosteric drug discovery. Accurate identification of these sites is important for understanding protein conformational changes and signaling mechanisms, and for guiding the discovery of potential allosteric modulators. However, many existing computational methods rely on static structures or predefined geometric pockets. This reliance can underuse protein dynamics and limit the detection of transient, cryptic, or atypical allosteric sites. Here, we present DynaAllo, a dynamics-enhanced graph learning framework for residue-level allosteric-site prediction. For each candidate residue, DynaAllo constructs a residue-centered local graph that combines sequence-derived representations from a low-rank adaptation (LoRA)-adapted pretrained language model, local structural context, and multilevel dynamic coupling features from normal-mode analysis (NMA). A Graph Attention Network v2 (GATv2) architecture then classifies each candidate residue as allosteric or nonallosteric. Ablation experiments show that combining sequence, structural, and dynamic information improves predictive performance. On the D24 independent test set, DynaAllo outperforms representative baseline methods across most core metrics, achieving a sensitivity (SEN) of 0.682, an F1-score of 0.528, and a Matthews correlation coefficient (MCC) of 0.513. Distance-to-center (DCC) analysis also shows strong spatial localization performance. These results suggest that DynaAllo reduces reliance on predefined geometric pockets and can identify cryptic or transient allosteric regions that lack prominent static cavities. DynaAllo therefore provides a scalable multimodal tool for analyzing allosteric mechanisms and screening allosteric drug targets.",
       "authors": [
-        "Yapeng Liu",
-        "Shaojie Chen",
-        "Dongliang Guo",
-        "Yujia Liu",
-        "Mengya Lv"
+        "Liu Y",
+        "Chen S",
+        "Guo D",
+        "Liu Y",
+        "Lv M"
       ],
       "doi": "10.1021/acs.jcim.6c02299",
       "first_seen": "2026-12-26",
-      "published": "2026-12-26",
+      "published": "2026 Dec 26",
       "reasons": [
         "protein language model",
         "protein",
         "sequence"
       ],
-      "source": "Journal of Chemical Information and Modeling",
-      "source_id": "10.1021/acs.jcim.6c02299",
-      "title": "DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning",
+      "source": "PubMed",
+      "source_id": "43242101",
+      "title": "DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning.",
       "topics": [
         "Protein language models"
       ],
-      "url": "https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02299/5500854/DynaAllo-Allosteric-Site-Prediction-Using-Protein"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242101/"
     },
     "doi:10.1021/acs.jcim.6c02706": {
       "abstract": "Abstract Polyketides are a major class of bioactive natural products whose activities are often determined by the stereochemistry of β-hydroxyl groups. In type I polyketide synthases (PKSs), ketoreductase (KR) domains establish these stereocenters, making accurate prediction of KR stereochemistry important for natural product discovery and PKS engineering. Existing rule-based methods rely on a limited set of sequence motifs and often perform poorly across phylogenetically diverse taxa. Here, we present KRstereo, a machine learning framework that predicts KR stereochemistry directly from sequence. Analysis of β-modular KR domains from MIBiG 3.1 identified informative sequence features beyond canonical motifs, motivating the use of protein language model embeddings. KRstereo achieved accuracies of up to 95.7% across taxa and 93.0% for non-Streptomyces KRs, consistently outperforming existing rule-based approaches. Validation using newly characterized KR domains from MIBiG 4.0 confirmed strong generalizability, including cases misclassified by current methods. Application of KRstereo to 20,840 β-modular KR domains from antiSMASH enabled large-scale stereochemical annotation of previously uncharacterized PKS systems. By linking sequence to stereochemical function, KRstereo improves reconstruction of polyketide structures from biosynthetic gene clusters and facilitates stereochemistry-aware genome mining and engineering of PKS assembly lines.",
@@ -7696,6 +7719,35 @@
         "Enzymes and function"
       ],
       "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag948/9258625"
+    },
+    "doi:10.1093/bioinformatics/btag960": {
+      "abstract": "Accurate prediction of protein-ligand binding poses is crucial for structure-based drug design, yet existing methods struggle to balance speed, accuracy, and physical plausibility. We introduce Matcha, a molecular docking method that combines multi-stage flow matching with physically-aware post-processing. The approach consists of three sequential stages applied consecutively to progressively refine docking predictions, each implemented as a flow matching model operating on appropriate geometric spaces (ℝ3, SO(3), and SO(2)). Prediction quality is enhanced through GNINA energy minimization and unsupervised physical validity filters that eliminate unrealistic poses. The final pose is selected by ranking minimized candidates with a composite GNINA score. Compared with various approaches, Matcha demonstrates superior physical plausibility across all considered benchmarks and works approximately 28× faster than modern large-scale co-folding models. The Matcha inference and evaluation code, model checkpoints, processed splits, prepared structures and benchmarking artifacts are available at https://github.com/LigandPro/Matcha. Supplementary methods, mathematical derivations and additional benchmark analyses are available online.",
+      "authors": [
+        "Frolova D",
+        "Daulbaev T",
+        "Sevriugov E",
+        "Nikolenko SA",
+        "Ivankov DN",
+        "Oseledets I",
+        "Pak MA"
+      ],
+      "doi": "10.1093/bioinformatics/btag960",
+      "first_seen": "2026-12-27",
+      "published": "2026 Dec 26",
+      "reasons": [
+        "flow matching",
+        "folding",
+        "protein",
+        "binding",
+        "structure"
+      ],
+      "source": "PubMed",
+      "source_id": "43242729",
+      "title": "Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking.",
+      "topics": [
+        "Structure generation"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242729/"
     },
     "doi:10.1093/gigascience/giag081": {
       "abstract": "The transformer architecture in deep learning has revolutionized protein sequence analysis. Recent advancements in protein language models have paved the way for significant progress across various domains, including protein function and structure prediction, multiple sequence alignments and mutation effect prediction. A protein language model is commonly trained on individual proteins, ignoring the interdependencies between sequences within a genome. However, biological understanding reveals that protein-protein interactions span entire genomic regions, underscoring the limitations of focusing solely on individual proteins. To address these limitations, we propose a novel approach that extends the context size of transformer models across the entire viral genome. By training on large genomic fragments, our method captures putative long-range dependencies consistent with inter-protein relationships and encodes protein sequences with integrated information from distant proteins within the same genome, offering benefits across downstream tasks. Viruses, with their densely packed genomes, minimal intergenic regions, and protein annotation challenges, are ideal candidates for genome-wide learning. We introduce a long-context protein language model, trained on entire viral genomes, leveraging a biologically informed sparse attention mechanism in which inter-protein links are inferred computationally and used as sparsity priors. Our semi-supervised approach supports long sequences of up to 61,000 amino acids (aa). Our evaluations show improved prediction of masked amino acids and improved downstream discrimination relative to single-protein models and long-context baselines, with additional validation that our inferred links correlate with independently curated interaction resources.",

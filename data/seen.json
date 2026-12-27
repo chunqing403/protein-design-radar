@@ -888,6 +888,12 @@
       "title": "A computational framework integrating a protein language model with alchemical simulation for gain-of-function enzyme design",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S2590346226003962"
     },
+    "doi:10.1016/j.ymben.2026.102605": {
+      "first_seen": "2026-12-27",
+      "source": "Metabolic Engineering",
+      "title": "Engineering highly active enzymes with a transformer-based deep learning",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S1096717626002004"
+    },
     "doi:10.1016/s2152-2650(26)03674-8": {
       "first_seen": "2026-09-22",
       "source": "Clinical Lymphoma Myeloma and Leukemia",
@@ -1745,6 +1751,12 @@
       "source": "Bioinformatics",
       "title": "TEDlm: domain-centric protein language models for homology, contact, and function prediction",
       "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag948/9258625"
+    },
+    "doi:10.1093/bioinformatics/btag960": {
+      "first_seen": "2026-12-27",
+      "source": "PubMed",
+      "title": "Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242729/"
     },
     "doi:10.1093/gigascience/giag081": {
       "first_seen": "2026-07-22",

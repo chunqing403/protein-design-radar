@@ -1641,7 +1641,7 @@
     "777dd157384077f316e3bb92c3d1331f4f6313ad": {
       "category": "产业动态",
       "first_seen": "2026-12-17",
-      "published": "2026-12-17",
+      "published": "2026-12-16",
       "source": "BigGo Finance",
       "summary": "JW Pharmaceutical Taps Space Microgravity Protein Structure Data for AI Drug Discovery BigGo Finance",
       "title": "JW Pharmaceutical Taps Space Microgravity Protein Structure Data for AI Drug Discovery",
@@ -2718,6 +2718,15 @@
       "title": "esm · v3.4.3",
       "url": "https://github.com/Biohub/esm/releases/tag/v3.4.3"
     },
+    "bc87fc931d931141ebe5e9537bccb36e2db8b468": {
+      "category": "产业动态",
+      "first_seen": "2026-12-27",
+      "published": "2026-12-17",
+      "source": "TradingView",
+      "summary": "AI drug discovery puts premium on proprietary data TradingView",
+      "title": "AI drug discovery puts premium on proprietary data",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNUZnMjhmQmEyTUJaeC16aHpQWFNTSWllT1ZMOFd4MUhFMnE0LWNCUFhTSzRKTEVMVDBKeDhRTzUyTDlTMHFNQmUxb3NPekY2MldOY1BlaHdSVnFVVDBRNGtJalR6UDA4S0NDTG9TVXByOW40QzNCWGNrdDhKbTV2d2pfcE9YbGJWdDUzMWVjOHFldVlzbEJtZC1mVTY0WnI1dG9QMG9mSzd4b3JTenhsSXhPbw?oc=5"
+    },
     "bceb0c3cf0beb886505c76bf399270f4c4a871e8": {
       "category": "产业动态",
       "first_seen": "2026-10-05",
@@ -3348,15 +3357,6 @@
       "title": "Protein language model annotates 99.99% of chestnut proteome with taxonomic trade-offs",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN284eWVIMFRMOVdSZXgyMHFZb29nQTBUcjAwUW5lYVBjZS1JcURBQ1Z2dW9qQ2dUSTNhRjVHZkhIV2tsczFjdWV4OGVfVTV5SGJyNHZSNXlOeHBjbEZnM1RkSFB6QjRVazZvRHc3dnAzdnk0aXFsU2lTbFVSMnZ5TVdBZXNlT3Y4ZjY4cWk5NTQ0MTZXUExvQjIzc1pkTVM5TTRVQm5Bb0NZMEVITGxB?oc=5"
     },
-    "ee4d6d8c6079ec5e34d74858c80e687c5cf5b6c5": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2026-03-17",
-      "source": "GitHub · bytedance/Protenix",
-      "summary": "What's changed Add a include_discont_poly_poly_bonds switch for protenix json command",
-      "title": "Protenix · v1.0.9: Add a include_discont_poly_poly_bonds switch for 'protenix json' command",
-      "url": "https://github.com/bytedance/Protenix/releases/tag/v1.0.9"
-    },
     "ef8483df548a65620f936043bb6df6ba1b79d5c6": {
       "category": "产业动态",
       "first_seen": "2026-10-15",
@@ -3601,5 +3601,5 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXdsUE9IOUVHR3pxWm50WFBub2tTTGlSd2pjTjRUUVdCVjNuUHNiX2ZVamlOUUl0WTNIajNxLUJXXzluY3lZekxMbHpWaG1aRzRkSk54c3BaQnU3cEREa0JuYmI2Z2hBNGJkcEFQREMxRk1SYXVaVjJxdm8wTjZDaWhIcnlLd3U1RU5WMThKZzFtZ3Z5YjBTRWhaQzNqQWdSZjUyZFJZNEttYmNzLUpqOTJkWnk3SlE?oc=5"
     }
   },
-  "updated_at": "2026-12-26T06:11:59+00:00"
+  "updated_at": "2026-12-27T05:59:13+00:00"
 }

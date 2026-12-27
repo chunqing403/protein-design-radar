@@ -7,24 +7,22 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-26** (`2026-12-26T06:11:57Z`)
+Updated: **2026-12-27** (`2026-12-27T05:59:11Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02299/5500854/DynaAllo-Allosteric-Site-Prediction-Using-Protein)<br><sub>Yapeng Liu, Shaojie Chen, Dongliang Guo et al.</sub> | Journal of Chemical Information and Modeling<br>2026-12-26 | Protein language models |
-| 2 | [PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models](https://doi.org/10.64898/2026.12.18.775061)<br><sub>Liu, M., Chen, Z.</sub> | bioRxiv<br>2026-12-25 | Structure generation, Protein language models |
-| 3 | [CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance](https://doi.org/10.64898/2026.12.17.774799)<br><sub>Xu, X., Wang, Y., Shen, Y. et al.</sub> | bioRxiv<br>2026-12-25 | Sequence design, Protein language models, Binders and therapeutics |
-| 4 | [Development of a deep learning-guided dual-enzyme system for efficient glutathione synthesis](https://linkinghub.elsevier.com/retrieve/pii/S0960852426026350)<br><sub>Fan Ji, Xiaowei Shen, Ziheng Cui et al.</sub> | Bioresource Technology<br>2026-12 | Enzymes and function |
+| 1 | [Engineering highly active enzymes with a transformer-based deep learning](https://linkinghub.elsevier.com/retrieve/pii/S1096717626002004)<br><sub>Hyeongseop Kim, Geunyeong Lee, Donghyo Kim et al.</sub> | Metabolic Engineering<br>2026-12 | Protein language models |
+| 2 | [Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking.](https://pubmed.ncbi.nlm.nih.gov/43242729/)<br><sub>Frolova D, Daulbaev T, Sevriugov E et al.</sub> | PubMed<br>2026 Dec 26 | Structure generation |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 125 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 126 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 55 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 152 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 153 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 94 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 25 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 10 |
@@ -33,8 +31,9 @@ Updated: **2026-12-26** (`2026-12-26T06:11:57Z`)
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (125)
+#### Structure Generation / 结构生成 (126)
 
+- [Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking.](https://pubmed.ncbi.nlm.nih.gov/43242729/) (PubMed, 2026 Dec 26; first seen 2026-12-27; Structure generation)
 - [PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models](https://doi.org/10.64898/2026.12.18.775061) (bioRxiv, 2026-12-25; first seen 2026-12-26; Structure generation, Protein language models)
 - [Mechanistic insights into protein domain folding from AlphaFold ‐predicted intermediates](https://onlinelibrary.wiley.com/doi/10.1002/pro.70925) (Protein Science, 2027-01; first seen 2026-12-25; Structure generation, Experimental validation)
 - [Structure-Informed Scoring Bridges the Generation-Selection Gap in Antibody-Antigen Structure Prediction](https://doi.org/10.64898/2026.12.21.775951) (bioRxiv, 2026-12-23; first seen 2026-12-25; Structure generation, Binders and therapeutics)
@@ -221,9 +220,10 @@ Updated: **2026-12-26** (`2026-12-26T06:11:57Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (152)
+#### Protein Language Models / 蛋白质语言模型 (153)
 
-- [DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning](https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02299/5500854/DynaAllo-Allosteric-Site-Prediction-Using-Protein) (Journal of Chemical Information and Modeling, 2026-12-26; first seen 2026-12-26; Protein language models)
+- [Engineering highly active enzymes with a transformer-based deep learning](https://linkinghub.elsevier.com/retrieve/pii/S1096717626002004) (Metabolic Engineering, 2026-12; first seen 2026-12-27; Protein language models)
+- [DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning.](https://pubmed.ncbi.nlm.nih.gov/43242101/) (PubMed, 2026 Dec 26; first seen 2026-12-26; Protein language models)
 - [What Does Domain Knowledge Add to a Small Protein Language Model?](http://arxiv.org/abs/2612.39698v1) (arXiv, 2026-12-23; first seen 2026-12-24; Protein language models, Enzymes and function)
 - [Protein Language Models: Learning From Evolution, Designing Beyond It](https://doi.org/10.64898/2026.09.23.753106) (bioRxiv, 2026-12-22; first seen 2026-12-23; Protein language models, Enzymes and function, Experimental validation)
 - [Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models](https://doi.org/10.64898/2026.12.18.775253) (bioRxiv, 2026-12-21; first seen 2026-12-22; Protein language models, Enzymes and function)
@@ -580,7 +580,7 @@ Updated: **2026-12-26** (`2026-12-26T06:11:57Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-26](outputs/daily/2026-12-26.md)
+- [Daily report for 2026-12-27](outputs/daily/2026-12-27.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->
