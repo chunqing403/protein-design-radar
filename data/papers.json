@@ -5199,6 +5199,40 @@
       ],
       "url": "https://pubs.acs.org/accacs/article/doi/10.1021/acscatal.6c07060/5446335/Machine-Learning-Empowers-Enzyme-Discovery"
     },
+    "doi:10.1021/acschembio.6c00917": {
+      "abstract": "The de novo design of proteins that bind chemically complex small molecules has broad chemical and biological implications, but strategies typically rely on a small set of protein scaffolds and require extensive experimental screening. Here, we computationally designed proteins around a minimal aromatic π-stacking motif to bind the anthracycline anticancer drug doxorubicin. Experimental characterization of twelve proteins revealed a μM doxorubicin binder; two additional design cycles improved scaffold stability and binding affinity to yield an 85-residue protein that binds doxorubicin with a dissociation constant of 85 nM. An X-ray crystal structure of the protein-drug complex confirmed the accuracy of the designed π-π stacking interactions. The designed protein could act to protect cultured cells from doxorubicin-induced cytotoxicity. Unlike previous ligand-binding protein designs based on repeat proteins or naturally occurring folds, the designed protein adopts a previously unobserved five-helix globular fold, indicating that a broader space of folded, functional proteins exists even for compact tertiary structures smaller than 100 residues. These results demonstrate that motif-guided generative protein design can discover compact de novo protein folds capable of high-affinity recognition of chemically complex small molecules.",
+      "authors": [
+        "Ouchida ST",
+        "Horst M",
+        "Gou X",
+        "Bakanas I",
+        "Hatstat AK",
+        "Schnaider L",
+        "Diolaiti ME",
+        "Ashworth A",
+        "DeGrado WF"
+      ],
+      "doi": "10.1021/acschembio.6c00917",
+      "first_seen": "2026-12-28",
+      "published": "2026 Dec 28",
+      "reasons": [
+        "protein design",
+        "de novo protein",
+        "de novo design",
+        "stability",
+        "protein",
+        "binding"
+      ],
+      "source": "PubMed",
+      "source_id": "43242326",
+      "title": "De Novo Design of a Protein Fold for Small-Molecule Binding through Aromatic π Stacking.",
+      "topics": [
+        "Structure generation",
+        "Binders and therapeutics",
+        "Experimental validation"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242326/"
+    },
     "doi:10.1021/acsnano.6c14783": {
       "abstract": "Protein design has made it possible to generate stable structures with high accuracy, but the principles that determine how designed proteins fold and respond to force remain less understood. Repeat proteins provide a powerful test case because their stability is distributed across modular structural units and nearest-neighbor interfaces rather than concentrated in a single hydrophobic core. Here, we used single-molecule optical tweezers, intramolecular cross-linking, and molecular dynamics simulations to dissect the folding landscape of DHR14R, a de novo designed helical repeat protein with a deep-learning-redesigned sequence. By introducing site-specific intramolecular cross-links, we imposed defined boundary conditions on the repeat array and directly manipulated its mechanical folding pathway. DHR14R unfolds reversibly from its mechanically weakest boundary, the N-terminus, through a series of discrete intermediates. Refolding begins with the formation of a three-helix seed rather than a complete two-helix repeat, showing that the structural repeat is not the elementary cooperative folding unit. Preformed terminal interfaces accelerate folding, indicating that seed formation is rate-limiting. Stabilizing both termini eliminates the low-force terminal-fraying pathway and forces disruption of internal interfaces, increasing mechanical stability more than 2-fold. Together, these results show that mechanical stability in a modular repeat protein is pathway-limited rather than simply determined by local structure stability. Eliminating weak boundary pathways can reroute the pathway and expose a much higher mechanical rupture barrier. This establishes intramolecular cross-linking as a strategy for rationally reshaping folding landscapes in designed proteins.",
       "authors": [
@@ -8103,6 +8137,35 @@
       ],
       "url": "https://doi.org/10.1101/2025.03.12.642937"
     },
+    "doi:10.1101/2025.04.21.649820": {
+      "abstract": "The function of proteins and other biological macromolecules is regulated by conformational dynamics. Many functional changes take place on millisecond timescales which cannot be experimentally captured by manual sample preparation for cryo-EM. Here we introduce Chronobot, a robust, data-driven platform enabling reproducible, time-resolved cryo-EM sample preparation to visualise these transient intermediates. We estimate ice thickness, a reliable predictor of cryo-EM sample quality, using two complementary methods: a deep learning model that predicts ice coverage and thickness distributions from high-speed camera videos acquired before vitrification, and analytical per-hole measurements from standard TEM screening atlases. These complementary estimates guide optimisation of grid preparation, for which we show an 11-fold increase in holes with ice below 60 nm compared to our previously reported workflow. To demonstrate the ability of Chronobot to capture transient reaction intermediates for cryo-EM and single-particle analysis, we focused on RecA homology search. The RecA family of recombinases performs the essential task of rapidly scanning for homologous dsDNA sequences to initiate homologous recombination. Rapid and transient RecA-DNA interactions limit structural insights. We capture time-resolved homology search intermediates at 250 milliseconds. These structures suggest a role for the secondary DNA binding site in early dsDNA capture and reveal conformations associated with homology sampling. We also observe three-strand homology sampling intermediates, where the homologous strand is not fully displaced, and homology is not stably bound. Our results suggest a model of how RecA-family recombinases function in early homologous recombination, by coordinating the incoming DNA between RecA's various DNA binding sites depending on the stage of homology search and the presence of sufficient homology. We anticipate the Chronobot method to be broadly applicable to processes which cannot be captured by manual sample preparation methods. Camera-based estimates provide feedback before TEM screening, complementing analytical measurements used to optimise preparation conditions for each sample.",
+      "authors": [
+        "Mäeots, M.-E.",
+        "Tupin, S.",
+        "Esfahani, M. M. N.",
+        "Rodriguez-Molina, J. B.",
+        "Clapperton, J. A.",
+        "Amin, A.",
+        "Imbert, A.",
+        "Enchev, R. I."
+      ],
+      "doi": "10.1101/2025.04.21.649820",
+      "first_seen": "2026-12-28",
+      "published": "2026-12-27",
+      "reasons": [
+        "deep learning",
+        "binding"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.1101/2025.04.21.649820",
+      "title": "Chronobot: Deep learning-guided time-resolved cryo-EM captures molecular choreography of RecA in homology search",
+      "topics": [
+        "Structure generation",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.1101/2025.04.21.649820"
+    },
     "doi:10.1101/2025.06.09.658393": {
       "abstract": "A significant portion of disease-causing mutations occur at protein-protein interfaces however, the number of structurally resolved multi-protein complexes is extremely small. Here we present a computational pipeline, PIONEER2, that integrates 3D structural similarity with geometric deep learning to accurately predict protein binding partner-specific interfacial residues. We compare the performance of PIONEER2 to that of AlphaFold3 and found, using a test set of PDB structures, that their performance is quite similar. However, about 20% of AlphaFold3 predictions for protein-protein complexes in the PDB have AlphaFold3 ranking scores below 0.5, which indicates an uncertain model. For these structures, PIONEER2 outperforms AlphaFold3 at discriminating interfacial from non-interfacial residues. Further, about half of the AlphaFold3 ranking scores on high confidence protein-protein interactions (PPIs) not associated with a PDB structure are below 0.5 indicating that PIONEER2 offers superior interface prediction for a large number of PPIs for which structures are not available. We created a comprehensive 3D structurally informed interactome encompassing all 352,124 experimentally detected binary human PPIs in the current literature and made PIONEER2 interface predictions for each. We experimentally validated these predictions by generating 1,866 mutations and testing their disruptive impact on 5,010 mutation-interaction pairs. PIONEER2-predicted interfaces are found to be comparable to PDB structures in their ability to predict disruptive mutations while AlphaFold3 performance is reduced. Similarly, PIONEER2-predicted interfaces outperform AlphaFold3 in accounting for the depletion of non-deleterious common population variants and the enrichment of disease-related mutations on protein surfaces. Overall, our results suggest that PIONEER2-predicted interfaces provide a valuable tool for studying disease etiology, advancing personalized medicine and for fundamental research. We further implemented PIONEER2 as a user-friendly web server (https://pioneer2.yulab.org) platform for users to explore our 3D interactome models and conduct genome-wide functional genomics studies.",
       "authors": [
@@ -9542,6 +9605,30 @@
         "Binders and therapeutics"
       ],
       "url": "https://doi.org/10.64898/2026.07.01.733993"
+    },
+    "doi:10.64898/2026.07.02.736034": {
+      "abstract": "Physical interactions among proteins, RNAs, and small molecules underpin cellular function, yet experimental interactome mapping remains costly, incomplete, and biased toward model organisms. Sequence-based deep learning helps prioritize candidate interactions without resolved structures, but existing web tools expose fixed, single-task architectures that prevent redesign, species-specific retraining, or uncertainty assessment. We present Deep-Interact Studio, a unified web platform shifting sequence-based interaction prediction to a modular, comparative, and interpretable workflow. Spanning protein-protein, RNA-protein, and drug-target interactions, it pairs pretrained biomolecular language models with user-defined neural architectures and optional low-rank adaptation (LoRA) for layer-by-layer model design, hyperparameter tuning, and custom training across model and non-model organisms. The platform automatically audits datasets for duplicate, symmetric, and entity-overlapping pairs, supports entity-disjoint and homology-clustered validation, and compares models across training and inference using per-pair disagreement, modality attribution, latent-space visualization, and interaction hub analysis. Under cross-validation, platform-built models match published benchmarks, achieving AUROCs of 0.993 for protein-protein, 0.978 for RNA-protein, and 0.906 for drug-target interactions while enabling rigorous generalization testing and consensus candidate prioritization. Deep-Interact Studio is freely available at https://deepinteract.compbiosysnbu.in/ under the Apache 2.0 license, requiring neither registration nor local installation.",
+      "authors": [
+        "Sarkar, D.",
+        "Bardhan, K.",
+        "Sarkar, C."
+      ],
+      "doi": "10.64898/2026.07.02.736034",
+      "first_seen": "2026-12-28",
+      "published": "2026-12-27",
+      "reasons": [
+        "deep learning",
+        "protein",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.07.02.736034",
+      "title": "Deep-Interact Studio: Adaptable Deep Learning Architectures for Biomolecular Interactions Across Diverse Proteomes",
+      "topics": [
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.07.02.736034"
     },
     "doi:10.64898/2026.07.06.736753": {
       "abstract": "Protein language models (PLMs) score the effects of amino acid replacements as pseudo-probabilities, which are widely utilised to map protein fitness landscapes. However, because their training data relies on natural amino acid sequences, these models conflate protein structural constraints with nucleotide mutation biases and codon accessibility. Using the rapid emergence of the divergent influenza A H3N2 K lineage as a stress test, we investigate how base PLMs (ESM-2 and ESM-C) versus fine-tuned versions of these models capture mutational processes. We systematically implement a parameter sweep to explicitly couple (or decouple) empirical nucleotide mutational supply from PLM-assessed amino acid substitution pseudo-probabilities across evolutionary forecasting tasks. We find that base PLMs implicitly learn generic nucleotide-level mutational constraints, an effect strongly amplified by virus-specific fine-tuning. Incorporating explicit mutational accessibility significantly improves the binary prediction of observed amino acid changes. Conversely, when predicting the final circulating frequency of variants that have already emerged, adding mutational supply degrades performance, confirming that selection dominates post-emergence dynamics. Additionally, we perform amino-acid-level epistatic scanning to investigate protein structural constraints in the context of genetic background. This indicates the improbable antigenic substitution I160K is dependent on co-occurring S144N and N158D mutations in the H3N2 K lineage. Ultimately, current PLM pseudo-probabilities are a composite metric that conflates protein structural fitness with historical biases in mutational supply. Explicitly decoupling these independent evolutionary processes optimises predictive accuracy for real-world pathogen forecasting and isolates pure protein fitness for synthetic design pipelines.",

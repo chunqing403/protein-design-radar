@@ -1182,6 +1182,12 @@
       "title": "Machine Learning Empowers Enzyme Discovery, Structure Prediction, Engineering, and Design",
       "url": "https://pubs.acs.org/accacs/article/doi/10.1021/acscatal.6c07060/5446335/Machine-Learning-Empowers-Enzyme-Discovery"
     },
+    "doi:10.1021/acschembio.6c00917": {
+      "first_seen": "2026-12-28",
+      "source": "PubMed",
+      "title": "De Novo Design of a Protein Fold for Small-Molecule Binding through Aromatic π Stacking.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242326/"
+    },
     "doi:10.1021/acsnano.6c14783": {
       "first_seen": "2026-12-15",
       "source": "PubMed",
@@ -1830,6 +1836,12 @@
       "title": "Codon language model scores provide information beyond protein language models for missense variant interpretation",
       "url": "https://doi.org/10.1101/2025.03.12.642937"
     },
+    "doi:10.1101/2025.04.21.649820": {
+      "first_seen": "2026-12-28",
+      "source": "bioRxiv",
+      "title": "Chronobot: Deep learning-guided time-resolved cryo-EM captures molecular choreography of RecA in homology search",
+      "url": "https://doi.org/10.1101/2025.04.21.649820"
+    },
     "doi:10.1101/2025.06.09.658393": {
       "first_seen": "2026-09-22",
       "source": "bioRxiv",
@@ -2129,6 +2141,12 @@
       "source": "biorxiv",
       "title": "A High-Confidence Atlas of Protein Methylation Enables AI-Driven Detection of Methylated Peptides",
       "url": "https://doi.org/10.64898/2026.07.01.733993"
+    },
+    "doi:10.64898/2026.07.02.736034": {
+      "first_seen": "2026-12-28",
+      "source": "bioRxiv",
+      "title": "Deep-Interact Studio: Adaptable Deep Learning Architectures for Biomolecular Interactions Across Diverse Proteomes",
+      "url": "https://doi.org/10.64898/2026.07.02.736034"
     },
     "doi:10.64898/2026.07.06.736753": {
       "first_seen": "2026-11-05",

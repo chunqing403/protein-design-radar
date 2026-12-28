@@ -7,32 +7,35 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-27** (`2026-12-27T05:59:11Z`)
+Updated: **2026-12-28** (`2026-12-28T06:56:33Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Engineering highly active enzymes with a transformer-based deep learning](https://linkinghub.elsevier.com/retrieve/pii/S1096717626002004)<br><sub>Hyeongseop Kim, Geunyeong Lee, Donghyo Kim et al.</sub> | Metabolic Engineering<br>2026-12 | Protein language models |
-| 2 | [Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking.](https://pubmed.ncbi.nlm.nih.gov/43242729/)<br><sub>Frolova D, Daulbaev T, Sevriugov E et al.</sub> | PubMed<br>2026 Dec 26 | Structure generation |
+| 1 | [Chronobot: Deep learning-guided time-resolved cryo-EM captures molecular choreography of RecA in homology search](https://doi.org/10.1101/2025.04.21.649820)<br><sub>Mäeots, M.-E., Tupin, S., Esfahani, M. M. N. et al.</sub> | bioRxiv<br>2026-12-27 | Structure generation, Enzymes and function, Experimental validation |
+| 2 | [Deep-Interact Studio: Adaptable Deep Learning Architectures for Biomolecular Interactions Across Diverse Proteomes](https://doi.org/10.64898/2026.07.02.736034)<br><sub>Sarkar, D., Bardhan, K., Sarkar, C.</sub> | bioRxiv<br>2026-12-27 | Enzymes and function, Experimental validation |
+| 3 | [De Novo Design of a Protein Fold for Small-Molecule Binding through Aromatic π Stacking.](https://pubmed.ncbi.nlm.nih.gov/43242326/)<br><sub>Ouchida ST, Horst M, Gou X et al.</sub> | PubMed<br>2026 Dec 28 | Structure generation, Binders and therapeutics, Experimental validation |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
-| [Structure Generation / 结构生成](#paper-category-structure-generation) | 126 |
+| [Structure Generation / 结构生成](#paper-category-structure-generation) | 128 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 55 |
 | [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 153 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 94 |
-| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 25 |
+| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 26 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 10 |
 | [General / 综合](#paper-category-general) | 57 |
 
 ### Categorized Paper Library / 分类文献库
 
 <a id="paper-category-structure-generation"></a>
-#### Structure Generation / 结构生成 (126)
+#### Structure Generation / 结构生成 (128)
 
+- [Chronobot: Deep learning-guided time-resolved cryo-EM captures molecular choreography of RecA in homology search](https://doi.org/10.1101/2025.04.21.649820) (bioRxiv, 2026-12-27; first seen 2026-12-28; Structure generation, Enzymes and function, Experimental validation)
+- [De Novo Design of a Protein Fold for Small-Molecule Binding through Aromatic π Stacking.](https://pubmed.ncbi.nlm.nih.gov/43242326/) (PubMed, 2026 Dec 28; first seen 2026-12-28; Structure generation, Binders and therapeutics, Experimental validation)
 - [Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking.](https://pubmed.ncbi.nlm.nih.gov/43242729/) (PubMed, 2026 Dec 26; first seen 2026-12-27; Structure generation)
 - [PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models](https://doi.org/10.64898/2026.12.18.775061) (bioRxiv, 2026-12-25; first seen 2026-12-26; Structure generation, Protein language models)
 - [Mechanistic insights into protein domain folding from AlphaFold ‐predicted intermediates](https://onlinelibrary.wiley.com/doi/10.1002/pro.70925) (Protein Science, 2027-01; first seen 2026-12-25; Structure generation, Experimental validation)
@@ -475,8 +478,9 @@ Updated: **2026-12-27** (`2026-12-27T05:59:11Z`)
 - [Structural feature-based machine learning benchmarking for protein interface prediction.](https://pubmed.ncbi.nlm.nih.gov/42365029/) (PubMed, 2026 Jun 27; first seen 2026-06-30; Binders and therapeutics)
 
 <a id="paper-category-enzymes-and-function"></a>
-#### Enzymes & Function / 酶与功能 (25)
+#### Enzymes & Function / 酶与功能 (26)
 
+- [Deep-Interact Studio: Adaptable Deep Learning Architectures for Biomolecular Interactions Across Diverse Proteomes](https://doi.org/10.64898/2026.07.02.736034) (bioRxiv, 2026-12-27; first seen 2026-12-28; Enzymes and function, Experimental validation)
 - [Development of a deep learning-guided dual-enzyme system for efficient glutathione synthesis](https://linkinghub.elsevier.com/retrieve/pii/S0960852426026350) (Bioresource Technology, 2026-12; first seen 2026-12-26; Enzymes and function)
 - [Harnessing artificial intelligence in enzyme engineering for efficient biomanufacturing](https://linkinghub.elsevier.com/retrieve/pii/S266710932600254X) (Chem Catalysis, 2026-12; first seen 2026-12-24; Enzymes and function)
 - [Retraction notice to "PFmulDL: a novel strategy enabling multi-class and multi-label protein function annotation by integrating diverse deep learning methods" [Computers in Biology and Medicine 145 (2022) 105465]](https://linkinghub.elsevier.com/retrieve/pii/S0010482526007146) (Computers in Biology and Medicine, 2026-12; first seen 2026-12-15; Enzymes and function)
@@ -580,7 +584,7 @@ Updated: **2026-12-27** (`2026-12-27T05:59:11Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-27](outputs/daily/2026-12-27.md)
+- [Daily report for 2026-12-28](outputs/daily/2026-12-28.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->
