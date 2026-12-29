@@ -588,6 +588,12 @@
       "title": "Intelligent De novo Design of Multifunctional Taste Peptides via an integrated deep learning, conditional diffusion, and reinforcement learning platform",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0308814626034072"
     },
+    "doi:10.1016/j.foodchem.2026.152868": {
+      "first_seen": "2026-12-29",
+      "source": "Food Chemistry",
+      "title": "Umami-Multi: An interpretable multimodal deep learning framework for umami peptide identification from Pixian Douban via integrated peptidomics and molecular simulation",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0308814626050284"
+    },
     "doi:10.1016/j.foodres.2026.120951": {
       "first_seen": "2026-10-02",
       "source": "Food Research International",
@@ -3239,6 +3245,30 @@
       "source": "bioRxiv",
       "title": "Structure-Informed Scoring Bridges the Generation-Selection Gap in Antibody-Antigen Structure Prediction",
       "url": "https://doi.org/10.64898/2026.12.21.775951"
+    },
+    "doi:10.64898/2026.12.23.776524": {
+      "first_seen": "2026-12-29",
+      "source": "bioRxiv",
+      "title": "Promera-2: few-shot antibody design with an open-source generative model",
+      "url": "https://doi.org/10.64898/2026.12.23.776524"
+    },
+    "doi:10.64898/2026.12.26.776900": {
+      "first_seen": "2026-12-29",
+      "source": "bioRxiv",
+      "title": "Deep learning-based de novo peptide sequencing enables discrimination of isoleucine and leucine from conventional tandem mass spectra",
+      "url": "https://doi.org/10.64898/2026.12.26.776900"
+    },
+    "doi:10.64898/2026.12.27.777000": {
+      "first_seen": "2026-12-29",
+      "source": "bioRxiv",
+      "title": "Enhanced Binding Affinity Prediction via Transformer-Based Protein Embeddings and Ensemble Learning",
+      "url": "https://doi.org/10.64898/2026.12.27.777000"
+    },
+    "doi:10.64898/2026.12.28.777043": {
+      "first_seen": "2026-12-29",
+      "source": "bioRxiv",
+      "title": "Generative modeling of microscopy reveals sequence determinants of protein localization",
+      "url": "https://doi.org/10.64898/2026.12.28.777043"
     }
   }
 }

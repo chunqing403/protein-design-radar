@@ -63,15 +63,6 @@
       "title": "Biology to Spec: How AI and Medicine Are Learning to Design Proteins and Edit Genes",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT1hyb0pHTmRpemRKaXFjNWpSZ1BvLUdMMVc4bmZRaDRTTUxnMUE3bm9sMTNaUWFFeW1YSmJlRGEzYldLbVJKYTdHQ2NwNnE1TmRKX2NjUVE5VWF0NnBxVDlKa0w5LXpZTnkwclNZR3ktUjFmV2tUR2RtdkxURXNCSEx2RWxCOGZ6bmtLSzlZYmtpaTdqb3pmRkFJX1hPYnFwcHRrcXI1Qm5odw?oc=5"
     },
-    "05b7f9783ee9b14345f93fc4b78cc9c4088a5ca1": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2026-05-11",
-      "source": "GitHub · EvolutionaryScale/esm",
-      "summary": "mga esm v3.2.4.a2",
-      "title": "esm · v3.2.4.a2-mga-folding-bridge",
-      "url": "https://github.com/Biohub/esm/releases/tag/v3.2.4.a2-mga-folding-bridge"
-    },
     "0605d9acb0ee95c6efb162514af474eb0f76702f": {
       "category": "产业动态",
       "first_seen": "2026-12-04",
@@ -161,15 +152,6 @@
       "summary": "AI Drug Discovery Startup Tacit Labs Raises $48 Million Series A Co-Led by a16z and Sequoia BigGo Finance",
       "title": "AI Drug Discovery Startup Tacit Labs Raises $48 Million Series A Co-Led by a16z and Sequoia",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XSkE3dHJEcWNUbE9IdTJBaW5tb1Rud0dEbWFPak5BeURQelNuam9qRGZEU2hxWkhaRFEzZWxUeEpJODhCY1dDNk9CTjl6TTJCVXhKeEczbXh6S25peTlKM0Y0TzFGNUJRazg2Y3JJcVk2MElIZXc?oc=5"
-    },
-    "0c36298288e5c9676ef6c0788b9dde05d1e4c077": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2026-03-23",
-      "source": "GitHub · bytedance/Protenix",
-      "summary": "What's changed Check if current directory is writable before compiling layer_norm cuda extension Fallback to torch cache directory if not writable",
-      "title": "Protenix · v1.1.0: Support fallback to torch cache dir for layer_norm",
-      "url": "https://github.com/bytedance/Protenix/releases/tag/v1.1.0"
     },
     "0cf7abc78c99171cdc3430d02c8709d376111394": {
       "category": "产业动态",
@@ -891,15 +873,6 @@
       "title": "AlphaFold Structural Models Reveal How Pathogens Mimic Human Protein Interactions",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOUpFMUtEeUdScFJhSFNxREVMSE9wTU0wazFMWXQwOXBNME5sTllLbDlRYTR3b2E2aTBUdW42YWV1NEQ2bW5nWlJIS05WMklYd3NBZHFSSnluZ3A0aEtSOW5jSEdBNWtlXzhFcm1kdTNRVTJ5U3FZQ3hlNnA1amJSLUVpbGdOWGRsb1FoVDlicHdXakYxWllJSERHVllPODhrRHVCcVpvSXB6UQ?oc=5"
     },
-    "3c91f9e28480350540d0c6320d219ffcf9214061": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2026-06-09",
-      "source": "GitHub · google-deepmind/alphafold3",
-      "summary": "Version 3.0.3 changes the AlphaFold 3 code license from CC BY-NC-SA 4.0 to Apache 2.0. Moreover, it provides bug fixes and a performance improvement for large inputs. We thank everyone who reported issues, proposed new features, and submit…",
-      "title": "alphafold3 · AlphaFold v3.0.3",
-      "url": "https://github.com/google-deepmind/alphafold3/releases/tag/v3.0.3"
-    },
     "3df6b188424c4090462c481a95e8b901fd80250b": {
       "category": "产业动态",
       "first_seen": "2026-09-29",
@@ -926,15 +899,6 @@
       "summary": "AI Protein Watermarks Preserve Function in New Study Technology Networks",
       "title": "AI Protein Watermarks Preserve Function in New Study",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU3N6Z1lsZDAzNXRFUHFwQlpOaUN0SWx0UjNGb1ctbWVhLWpObXZ0UzdVcnhGYVctWmZibDRKTU9Tc1VSeVY4N0ZTc2ZZdHF1MzNjRlVEVkwxYlRuUE0xdVlLMmszTzR5bUZzb2JadUk3ZlkxNkFPZTBETGU5YVZxQWF2MUl1QWJiMVNuTHpUZ00xQlV6Zzh1b0I1dXBnWUszdTE5X2dzSWtreW9IUjdtbnFNWFMzUmgtVHJTZkJwSQ?oc=5"
-    },
-    "406147def0aeea6525f2d974f2bc0317ecbae138": {
-      "category": "研究机构",
-      "first_seen": "2026-09-29",
-      "published": "2026-06-23",
-      "source": "Institute for Protein Design",
-      "summary": "The IPD is collaborating with NVIDIA to deliver the accelerations necessary for protein design pipelines to meet global grand challenges The post Custom computing for the next generation of protein design first appeared on Institute for Pr…",
-      "title": "Custom computing for the next generation of protein design",
-      "url": "https://www.ipd.uw.edu/2026/06/custom-computing-for-the-next-generation-of-protein-design/"
     },
     "40bf7276b4b8f3c63e360c5e0f3a050e5da11550": {
       "category": "产业动态",
@@ -1179,6 +1143,15 @@
       "title": "Boltz Raises $110 Million to Scale AI Drug Design",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNkljUm9OZWdFcjlRX0dza0I2UlQzajBVR1dGblA0R3Bha0J0R1Q5UEo0RmVYQ2hXNzJRalIzT0EyTU16TTczWUktMlVkei0tLUJFRXowX0l0WXJaXzc4TFVlczFDMUhWdXpFSTRyNk5xdmI0aDUwMVh2aVNUbnZsUDdZd1ozNGdK?oc=5"
     },
+    "4f842a4ace3089f6f41aff7f8273c0cbf0e6d83a": {
+      "category": "产业动态",
+      "first_seen": "2026-12-29",
+      "published": "2026-12-28",
+      "source": "The Malaysian Reserve",
+      "summary": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge The Malaysian Reserve",
+      "title": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQXZKZTR2T1c3N2Y3d1JqSWZwZENTZE94a0lJeE5RdlJ1S3JFOGxWSE1wZ3RlTURWZVNOdEotU3JqNEI1QXRrSU5MYms3ejVzc3pqRmk2alpvVWwxaXdVWU5sV1FneG1uSFNHcUp6eVFlbDJBU2dKTV9RN3BKSzlUaldNZmg5MDJNRFlIRWwzazdYYlRzV0hjcldtVGo2QW1rQWxNeW4ySmhWTjA3UTg0VGNvRnhnLUdtaTZKYUpNVXRxR1ZnSHpQY01XNzZWVlhRYjNwU3B6YlJXNXl4dzJF?oc=5"
+    },
     "4f933a3d467a3aeebc1a898c0a73214f29818f90": {
       "category": "模型与工具",
       "first_seen": "2026-09-29",
@@ -1332,6 +1305,15 @@
       "title": "AlphaFold ‘goes viral’: database adds protein complexes of common viruses",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04S3h1b1BKdDNSRkpVQ3lHSXVVVEkwODNEakhranozb2hEMnhITnJfU0Z2ZWg0X1I5VXhHUjJ6enRFeVFsVllBOW1rMHZDVTk2Wm1nZE5fd3JFYWlPeHRZ?oc=5"
     },
+    "5c1f1047c501753d88f68ac85c915f1d17efb20a": {
+      "category": "产业动态",
+      "first_seen": "2026-12-29",
+      "published": "2026-12-02",
+      "source": "Unite.AI",
+      "summary": "AI Drug Discovery in 2027: Clinical Results Will Reset the Leaderboard Unite.AI",
+      "title": "AI Drug Discovery in 2027: Clinical Results Will Reset the Leaderboard",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUnAxM2hVMVJkbGxoc3BaVWZpZ0d3eDVicWlHaXFUcmxFZzR4QVhPaDgwTEtjckFYWnlWbkpRS3djY2dtT3dJcjZhd0w1UGNBSTc4ei1YUWhCaG9rbDJuRm5oS1ZKSElTMVNqOUpkdFBNOFJ2RjFPSXVvU1N0Mkk1RnBlQlVZTWQxQ2o5MC13MVdzTWpaMkE?oc=5"
+    },
     "5c448b6d32a50962ffbb1b343bf558abf7e3b0c6": {
       "category": "产业动态",
       "first_seen": "2026-10-11",
@@ -1358,15 +1340,6 @@
       "summary": "Generative Biology Institute announces research group leaders IndyStar",
       "title": "Generative Biology Institute announces research group leaders",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUdTVF9weENIRGNlYmE1OUxoQzNZV19FTDkzcTVDbWhGMjlHUlRiQWt5YVdiX19Ba0hCOTU1ZmVxSklEa1EyMjFnMXZCQU43YUxBbl94Vi0tUzRmamdPbjdqTjEyOTlpVW5PdDcwbUlzN3NyUmc3V05Gb2xOSzhjTDJ1VG5OTjFHVDNfTzNhSTExR0YxLUlLNkg5VXltdzVYbFEwOVJsTE4yaGRTTkVidkUxaUw?oc=5"
-    },
-    "5ff5ddf6c73b39be3aac352bdf1e6e9dd7ebc9fc": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2026-04-07",
-      "source": "GitHub · bytedance/Protenix",
-      "summary": "What's changed 🚀 Key Highlights • Protenix-v2 Model Released: Introduced protenix-v2, an enhanced-capacity model (464M parameters). It delivers significant accuracy improvements in predicting challenging antibody-antigen complex structures…",
-      "title": "Protenix · v2.0.0: Protenix-v2 Model Released",
-      "url": "https://github.com/bytedance/Protenix/releases/tag/v2.0.0"
     },
     "61a466260cce23d980a480e89f320dd4821013b5": {
       "category": "产业动态",
@@ -1547,15 +1520,6 @@
       "summary": "GPT-6 Now Capable of De Novo Protein Design: Advanced AI-Powered Protein Engineering Breakthrough 36Kr",
       "title": "GPT-6 Now Capable of De Novo Protein Design: Advanced AI-Powered Protein Engineering Breakthrough",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55NV9TNU5DTlkzb2MteERHNHR6TS1jTWJETWxILUxFT2E0cnpfV1JlTjJXNTlWWElfdU5uSGptMGZUSGtBcVBFUmRYdXZ5T2k2bGlv?oc=5"
-    },
-    "70c87c39138b25c411fdf5cce666f3ead87cc98e": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2026-04-20",
-      "source": "GitHub · google-deepmind/alphafold3",
-      "summary": "Version 3.0.2 provides new features, improves performance, improves documentation, and fixes bugs. AlphaFold v3.0.2 supports NVIDIA Blackwell GPUs out of the box. We thank everyone who reported issues, proposed new features, and submitted…",
-      "title": "alphafold3 · AlphaFold v3.0.2",
-      "url": "https://github.com/google-deepmind/alphafold3/releases/tag/v3.0.2"
     },
     "70d8b3ec7e1efc1234f905f302f4db3440956787": {
       "category": "产业动态",
@@ -1790,6 +1754,15 @@
       "summary": "AlphaFold Kinome kinase predictions, explained NeoTeo",
       "title": "AlphaFold Kinome kinase predictions, explained",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHA3T3FUdFYxSVJkV3FyNUlka1ZJWngwSzctRXVES2FZRHpLMkp2bVJhaTJ2RmxNV1pEbnh0SG1pRkc1RE1UWUJLMTlsaXVVZDRfSDZTaXgwR3BkNDVvdFVoVlVFSGFLVFZvamllWjN2RGZ3SVBFeVlvWU4zTERVQW54eTI?oc=5"
+    },
+    "85a0735bf92e52a5d9496d837004bcd2271909b5": {
+      "category": "产业动态",
+      "first_seen": "2026-12-29",
+      "published": "2026-12-10",
+      "source": "Seoul Economic Daily",
+      "summary": "AI Drug Discovery Race Pits Google Against OpenAI and Anthropic Seoul Economic Daily",
+      "title": "AI Drug Discovery Race Pits Google Against OpenAI and Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbXNoelFRb3VSaVdFZW9oaVhkdWZRSXlUTi1UVXV0dU9VNnVmM293X1lLekx4UHRKYXd4bUNJYVZkTHBmM3ZOcDJycGxHYjFGQzk5c3ZXNFlpMVJoanh5UmhVaV9fU3c0WlhvQjFHbEhTWXZDTURCQjR4eDN3aXAtRW9ObVlnci0tQ0EzTXNJQUEzSy13TkV2a0lzYw?oc=5"
     },
     "860db636fb2e50304ce8b0a7b4a227ce512390a7": {
       "category": "产业动态",
@@ -2394,6 +2367,15 @@
       "title": "Google DeepMind's AlphaFold Kinome Maps How Cells Switch Proteins",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON3NSQ1pCSlZ6Y0sxY2hYZjUtY3VZcTdIa2d2SEZocmVab2VqOEtxQU83elB2V3JuMlZoZzRINGFZbjlJM2xsVkZZNHVDYXVoZDk4ckxZNFM5Y3FZTXNIUl9CM0FOZGhDV1c0SnNESkNZQ3RMSFdmSmU3U25yM1JqdjUxdTE?oc=5"
     },
+    "a9560fb65b094696a4e7abdfbe6217b4d1733d17": {
+      "category": "产业动态",
+      "first_seen": "2026-12-29",
+      "published": "2026-12-21",
+      "source": "Wowtale",
+      "summary": "Terray Raises $157M Series C Led by Apandion, With NVIDIA and Jane Street, for Agentic AI Drug Discovery Wowtale",
+      "title": "Terray Raises $157M Series C Led by Apandion, With NVIDIA and Jane Street, for Agentic AI Drug Discovery",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNVFNBcDh6R0thZWpjSWR2dEJOb3hQeW4zUXBoNzRITms0MnZCOURSWFhGc1JiQWNyUXRIV3RjQXkydnR3dHV6eVoxU2NlRk9xdGxr?oc=5"
+    },
     "a9b0ea200048bd708018e8f3a68958e60fd3613a": {
       "category": "产业动态",
       "first_seen": "2026-12-05",
@@ -2799,6 +2781,15 @@
       "title": "AlphaFold 3 Advances Plant Protein Modeling but Faces Structural and Dynamic Limits",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPckpWWnR5eEhwV2dKdTdNNF9kUUp2UGxtU1VWSjRLbjdyRFpUemdfenFvMHpXM0VKMl91cVNWb3E1OE0xOVU0U0pjQjR2cFJhanZDb25UTzMzZHJOUDhkeWZBVVN2eTNEc3lfbVJrRTNWSGwwTERzQ082VWtSbU5hR05jX3BqeTU3b3F1VzBaaGdFZWNqdUZJTmJRVkkzRjItNFdpZ1pBVElwcVhn?oc=5"
     },
+    "c284bce6329c098dda3af744cb0cd14e59b95752": {
+      "category": "产业动态",
+      "first_seen": "2026-12-29",
+      "published": "2026-12-03",
+      "source": "EurekAlert!",
+      "summary": "New free tool opens the ‘black box’ of AI protein modelling EurekAlert!",
+      "title": "New free tool opens the ‘black box’ of AI protein modelling",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LeE5KZDRHb0Vmd3pqQnh0ekpTdDNRVjJjY2cwVFBHV0ZOR0FLbGZlWC1RYUtYRmNvaUpTUURRYVRPV19kRDc3SloydFF1RmZUejg3cHZ1ME5NMlgy?oc=5"
+    },
     "c29739e89318ef5ffc84074b3e8c5598fb3a079a": {
       "category": "产业动态",
       "first_seen": "2026-12-11",
@@ -2942,6 +2933,15 @@
       "summary": "Protein Language Model Matches Classical Profile Hidden Markov Models in Domain Annotation Bioengineer.org",
       "title": "Protein Language Model Matches Classical Profile Hidden Markov Models in Domain Annotation",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXJtX0FBN2RjaVZneUhiTk1MbC1uektadlZlVVBqc0o1VDE4d1hHS1c3R1h4LXhsVGk2YndrMjQzbEFFUlhYWHZCOGtVS2diMzU4aldjQlFkVlY3bmtPb20yNF9CN0haMHVlZ3lnZ2xfX1ZiWDJXWC15NWhwalJnU05qRWx4blEtXy1HNk5XVjlyallpZ0Y1RE5ZcWFWcWRXbnFHS18xcWFtdkZORUgydDFENVg0UQ?oc=5"
+    },
+    "cd00abb542c08edce3db04df362f2111583ab0a5": {
+      "category": "产业动态",
+      "first_seen": "2026-12-29",
+      "published": "2026-12-17",
+      "source": "Digg",
+      "summary": "Lisa Wehden announces Field Notes, with AI drug discovery up first Digg",
+      "title": "Lisa Wehden announces Field Notes, with AI drug discovery up first",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9lQ2hsaDJCUVFhWHE1NzN5c1dtamxMV2pacWFsTjJHcTJna3hiaEUyaEtmaW9sRWpmdEdOUG11QVVEdw?oc=5"
     },
     "cd3b185e76f12202b5839c77e0cf70392236d083": {
       "category": "产业动态",
@@ -3330,12 +3330,21 @@
       "title": "Rivercell Secures €22 Million for AI Drug Discovery Engine",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkstQXZZVDVfaHZZQU5UWTFGOXN1UkVDMXFoSk9pejZNU0RyR002ZDk5ZTliQlpjOEpkb3ZGYjR6OUxoLTN3NXNqOGhGdGoxMktTSDBjR1k4Y0NMOGxfZ0Y3WThUWlpXOEIxZWUxVzNlSXBQSmVydWJYdWM2cldNU2FVY1Y1V29zblN2cF9GTTlqcWJ4cV85WGd3?oc=5"
     },
+    "ebdbed4fe91931898f5064d31d6105b0ca1feacc": {
+      "category": "产业动态",
+      "first_seen": "2026-12-29",
+      "published": "2026-12-02",
+      "source": "GeekWire",
+      "summary": "Seattle startup Talus Bio lands $14M for AI that targets floppy, hard-to-drug proteins GeekWire",
+      "title": "Seattle startup Talus Bio lands $14M for AI that targets floppy, hard-to-drug proteins",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcTNkZnNwQV9MamNaekZhY2NZSG5pQVNoNVlvX0FZZFRWVENOMm1QZnNueEgzNVh6R2dHWDVpZk9FVE1XaEhXOVNRQ2dEazNHWEIzb2dlSWYzZ1N5NVl1QkY0RTlkX1doOEtOYlQwNHIwVkFVeEVnd2UzR3kxLWZ3OFkzRWZaTEJDTHBsdHVoQVBSTUplLXFwS0RPQ1NFMUx4REhzazFLZEJMUjExclpCcTlmbEFZUQ?oc=5"
+    },
     "ec4b88f37fc0c8eeecf94a83cd7fe5da8a952b7f": {
       "category": "产业动态",
       "first_seen": "2026-12-26",
       "published": "2026-12-25",
-      "source": "36Kr",
-      "summary": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold? 36Kr",
+      "source": "eu.36kr.com",
+      "summary": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold? eu.36kr.com",
       "title": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold?",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81NEk4cHRuMllMdUZfTC1rUG1FMXJILUtLQV9oLXlscEJ1N2pRbkRzTTZ2eVZ2T05meGwyWWdya0pOV2lNa25CZ1dFX0I0Q2hWdWtr?oc=5"
     },
@@ -3546,15 +3555,6 @@
       "title": "AI Can Predict Protein Structures Brilliantly, But a New Review Asks Whether Biology Can Trust It",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbE95azE2Y3JjNUprYWw5Z0hram1TU1NTOWNIbVRyUVhIcDRjbFFWQXJ5U1FmSXdWSmh4RU94a2FsTTJaQzhRSnJ2WlhFemxqRE9JMVhzMGNvUVlLNG1rTmF2cHZMTXp3MmZvMnUzcmVvbllvaTdCemFVMzRZdTNxaVNlSHdRQ19lT0EtTTcxWjN4Tzh3MjRici1yNVhtaHV1ejlLc0lQVnFqOFdfaElidzFac0RXR1BKcjRkaG5R?oc=5"
     },
-    "f900ad2b97287c1f94e2ed6cae892f44e30de17f": {
-      "category": "研究机构",
-      "first_seen": "2026-09-29",
-      "published": "2026-05-28",
-      "source": "Institute for Protein Design",
-      "summary": "Dr. Green Ahn joins the University of Washington Department of Biochemistry and the Institute for Protein Design as an Assistant Professor. The post A New Era for Protein Design in Oncology: Dr. Ahn Joins the IPD first appeared on Institut…",
-      "title": "A New Era for Protein Design in Oncology: Dr. Ahn Joins the IPD",
-      "url": "https://www.ipd.uw.edu/2026/05/a-new-era-for-protein-design-in-oncology-dr-ahn-joins-the-ipd/"
-    },
     "fb9c9b4681e8c88012500b00044645ba76235a15": {
       "category": "产业动态",
       "first_seen": "2026-09-29",
@@ -3601,5 +3601,5 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXdsUE9IOUVHR3pxWm50WFBub2tTTGlSd2pjTjRUUVdCVjNuUHNiX2ZVamlOUUl0WTNIajNxLUJXXzluY3lZekxMbHpWaG1aRzRkSk54c3BaQnU3cEREa0JuYmI2Z2hBNGJkcEFQREMxRk1SYXVaVjJxdm8wTjZDaWhIcnlLd3U1RU5WMThKZzFtZ3Z5YjBTRWhaQzNqQWdSZjUyZFJZNEttYmNzLUpqOTJkWnk3SlE?oc=5"
     }
   },
-  "updated_at": "2026-12-28T06:56:35+00:00"
+  "updated_at": "2026-12-29T07:23:23+00:00"
 }
