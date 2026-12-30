@@ -588,6 +588,12 @@
       "title": "Intelligent De novo Design of Multifunctional Taste Peptides via an integrated deep learning, conditional diffusion, and reinforcement learning platform",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0308814626034072"
     },
+    "doi:10.1016/j.foodchem.2026.151971": {
+      "first_seen": "2026-12-30",
+      "source": "PubMed",
+      "title": "Integrating multi-modal language models with graph structural learning for bioactive peptide prediction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43002939/"
+    },
     "doi:10.1016/j.foodchem.2026.152868": {
       "first_seen": "2026-12-29",
       "source": "Food Chemistry",
@@ -858,11 +864,23 @@
       "title": "Protein disorder prediction in the post-AlphaFold and protein language models era",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002277"
     },
+    "doi:10.1016/j.sbi.2026.103452": {
+      "first_seen": "2026-12-30",
+      "source": "PubMed",
+      "title": "Recent developments in protein language model training.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253807/"
+    },
     "doi:10.1016/j.sbi.2026.103453": {
       "first_seen": "2026-12-20",
       "source": "Current Opinion in Structural Biology",
       "title": "Artificial intelligence for protein conformational modeling: States, ensembles, and dynamics",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002356"
+    },
+    "doi:10.1016/j.sbi.2026.103467": {
+      "first_seen": "2026-12-30",
+      "source": "Current Opinion in Structural Biology",
+      "title": "Can artificial intelligence-based structure prediction identify direct protein–protein interactions?",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002496"
     },
     "doi:10.1016/j.str.2026.10.012": {
       "first_seen": "2026-11-19",
@@ -3245,6 +3263,12 @@
       "source": "bioRxiv",
       "title": "Structure-Informed Scoring Bridges the Generation-Selection Gap in Antibody-Antigen Structure Prediction",
       "url": "https://doi.org/10.64898/2026.12.21.775951"
+    },
+    "doi:10.64898/2026.12.23.776266": {
+      "first_seen": "2026-12-30",
+      "source": "bioRxiv",
+      "title": "De Novo Ice-Binding Protein Design with Generative Deep Learning",
+      "url": "https://doi.org/10.64898/2026.12.23.776266"
     },
     "doi:10.64898/2026.12.23.776524": {
       "first_seen": "2026-12-29",

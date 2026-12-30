@@ -7,29 +7,28 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-29** (`2026-12-29T07:23:19Z`)
+Updated: **2026-12-30** (`2026-12-30T06:49:33Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [Generative modeling of microscopy reveals sequence determinants of protein localization](https://doi.org/10.64898/2026.12.28.777043)<br><sub>Kambhampati, S., Lin, D., Yang, K. K. et al.</sub> | bioRxiv<br>2026-12-28 | General |
-| 2 | [Promera-2: few-shot antibody design with an open-source generative model](https://doi.org/10.64898/2026.12.23.776524)<br><sub>Jing, B., Erives, E., Ismoldayeva, A. et al.</sub> | bioRxiv<br>2026-12-28 | Binders and therapeutics, Experimental validation |
-| 3 | [Deep learning-based de novo peptide sequencing enables discrimination of isoleucine and leucine from conventional tandem mass spectra](https://doi.org/10.64898/2026.12.26.776900)<br><sub>Bittremieux, W., Straub, G., Sanders, J. et al.</sub> | bioRxiv<br>2026-12-28 | Structure generation, Protein language models, Binders and therapeutics, Experimental validation |
-| 4 | [Enhanced Binding Affinity Prediction via Transformer-Based Protein Embeddings and Ensemble Learning](https://doi.org/10.64898/2026.12.27.777000)<br><sub>Ismail, M., Ismail{superscript 1}, M., Majid{superscript 1}, A. et al.</sub> | bioRxiv<br>2026-12-28 | Protein language models, Binders and therapeutics |
-| 5 | [Umami-Multi: An interpretable multimodal deep learning framework for umami peptide identification from Pixian Douban via integrated peptidomics and molecular simulation](https://linkinghub.elsevier.com/retrieve/pii/S0308814626050284)<br><sub>Xinyu Li, Haixia Zhang, Mengmeng Li et al.</sub> | Food Chemistry<br>2026-12 | Binders and therapeutics |
+| 1 | [Can artificial intelligence-based structure prediction identify direct protein–protein interactions?](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002496)<br><sub>Pasquale Miglionico, Marin Matic, Mirko Ruscio et al.</sub> | Current Opinion in Structural Biology<br>2027-02 | General |
+| 2 | [De Novo Ice-Binding Protein Design with Generative Deep Learning](https://doi.org/10.64898/2026.12.23.776266)<br><sub>Calia, C. N., Eufemio, R. J., Baclig, A. J. et al.</sub> | bioRxiv<br>2026-12-29 | Sequence design, Binders and therapeutics |
+| 3 | [Integrating multi-modal language models with graph structural learning for bioactive peptide prediction.](https://pubmed.ncbi.nlm.nih.gov/43002939/)<br><sub>Wang S, Guan T, Zhang Z et al.</sub> | PubMed<br>2026 Dec 30 | Protein language models, Binders and therapeutics, Enzymes and function |
+| 4 | [Recent developments in protein language model training.](https://pubmed.ncbi.nlm.nih.gov/43253807/)<br><sub>Dai F, Yuan F</sub> | PubMed<br>2026 Dec 29 | Protein language models, Experimental validation |
 
 ### Paper Directory / 文献目录
 
 | Category | Papers |
 |---|---:|
 | [Structure Generation / 结构生成](#paper-category-structure-generation) | 129 |
-| [Sequence Design / 序列设计](#paper-category-sequence-design) | 55 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 154 |
+| [Sequence Design / 序列设计](#paper-category-sequence-design) | 56 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 156 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 96 |
 | [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 26 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 10 |
-| [General / 综合](#paper-category-general) | 58 |
+| [General / 综合](#paper-category-general) | 59 |
 
 ### Categorized Paper Library / 分类文献库
 
@@ -50,7 +49,7 @@ Updated: **2026-12-29** (`2026-12-29T07:23:19Z`)
 - [Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design.](https://pubmed.ncbi.nlm.nih.gov/43203699/) (PubMed, 2026 Dec 22; first seen 2026-12-18; Structure generation, Sequence design, Enzymes and function)
 - [Calibrated Drug - Target Interaction Prediction via Frozen Chemical and Protein Foundation Models](https://doi.org/10.64898/2026.12.14.773747) (bioRxiv, 2026-12-15; first seen 2026-12-16; Structure generation, Sequence design, Protein language models, Experimental validation)
 - [Inverse Folding with Assignment Flow Matching](http://arxiv.org/abs/2612.22708v1) (arXiv, 2026-12-14; first seen 2026-12-15; Structure generation, Sequence design, Enzymes and function)
-- [Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.](https://pubmed.ncbi.nlm.nih.gov/43187596/) (PubMed, 2026 Dec 15; first seen 2026-12-15; Structure generation)
+- [Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein.](https://pubmed.ncbi.nlm.nih.gov/43187596/) (PubMed, 2026 Dec 29; first seen 2026-12-15; Structure generation)
 - [Protein language models reveal a conserved evolutionary mechanism of thermal adaptation in TIM-barrel glycoside hydrolases](https://www.nature.com/articles/s41598-026-83998-y) (Sci Rep, 2026-12-12; first seen 2026-12-13; Structure generation, Protein language models, Enzymes and function, Experimental validation)
 - [Steering protein language models at single-residue resolution accelerates low-N protein engineering](https://doi.org/10.64898/2026.12.11.773280) (bioRxiv, 2026-12-12; first seen 2026-12-12; Structure generation, Protein language models, Enzymes and function, Experimental validation)
 - [PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction](https://www.nature.com/articles/s41467-026-80211-6) (Nat Commun, 2026-12-10; first seen 2026-12-11; Structure generation, Binders and therapeutics, Experimental validation)
@@ -167,8 +166,9 @@ Updated: **2026-12-29** (`2026-12-29T07:23:19Z`)
 - [CFlowAMP: Property controllable De Novo AMP design via integrating ESM-2 with conditional flow matching.](https://pubmed.ncbi.nlm.nih.gov/41941849/) (PubMed, 2026 Jul 01; first seen 2026-07-01; Structure generation, Protein language models, Binders and therapeutics, Experimental validation)
 
 <a id="paper-category-sequence-design"></a>
-#### Sequence Design / 序列设计 (55)
+#### Sequence Design / 序列设计 (56)
 
+- [De Novo Ice-Binding Protein Design with Generative Deep Learning](https://doi.org/10.64898/2026.12.23.776266) (bioRxiv, 2026-12-29; first seen 2026-12-30; Sequence design, Binders and therapeutics)
 - [CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance](https://doi.org/10.64898/2026.12.17.774799) (bioRxiv, 2026-12-25; first seen 2026-12-26; Sequence design, Protein language models, Binders and therapeutics)
 - [De novo designed protein induces p53-mediated anticancer activity](https://doi.org/10.64898/2026.12.18.775093) (bioRxiv, 2026-12-20; first seen 2026-12-21; Sequence design, Binders and therapeutics, Experimental validation)
 - [De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses](https://doi.org/10.64898/2026.12.17.774659) (bioRxiv, 2026-12-19; first seen 2026-12-21; Sequence design, Binders and therapeutics)
@@ -226,8 +226,10 @@ Updated: **2026-12-29** (`2026-12-29T07:23:19Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (154)
+#### Protein Language Models / 蛋白质语言模型 (156)
 
+- [Integrating multi-modal language models with graph structural learning for bioactive peptide prediction.](https://pubmed.ncbi.nlm.nih.gov/43002939/) (PubMed, 2026 Dec 30; first seen 2026-12-30; Protein language models, Binders and therapeutics, Enzymes and function)
+- [Recent developments in protein language model training.](https://pubmed.ncbi.nlm.nih.gov/43253807/) (PubMed, 2026 Dec 29; first seen 2026-12-30; Protein language models, Experimental validation)
 - [Enhanced Binding Affinity Prediction via Transformer-Based Protein Embeddings and Ensemble Learning](https://doi.org/10.64898/2026.12.27.777000) (bioRxiv, 2026-12-28; first seen 2026-12-29; Protein language models, Binders and therapeutics)
 - [Engineering highly active enzymes with a transformer-based deep learning](https://linkinghub.elsevier.com/retrieve/pii/S1096717626002004) (Metabolic Engineering, 2026-12; first seen 2026-12-27; Protein language models)
 - [DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning.](https://pubmed.ncbi.nlm.nih.gov/43242101/) (PubMed, 2026 Dec 26; first seen 2026-12-26; Protein language models)
@@ -528,8 +530,9 @@ Updated: **2026-12-29** (`2026-12-29T07:23:19Z`)
 - [Transferable Implicit Solvent Machine Learning Potential for Drugs and Proteins Approaching Ab Initio Accuracy](http://arxiv.org/abs/2607.10887v1) (arXiv, 2026-07-12; first seen 2026-07-14; Experimental validation)
 
 <a id="paper-category-general"></a>
-#### General / 综合 (58)
+#### General / 综合 (59)
 
+- [Can artificial intelligence-based structure prediction identify direct protein–protein interactions?](https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002496) (Current Opinion in Structural Biology, 2027-02; first seen 2026-12-30; General)
 - [Generative modeling of microscopy reveals sequence determinants of protein localization](https://doi.org/10.64898/2026.12.28.777043) (bioRxiv, 2026-12-28; first seen 2026-12-29; General)
 - [Joint optimisation of amino acid and coding sequence for de novo designed proteins](https://linkinghub.elsevier.com/retrieve/pii/S221171562601177X) (Results in Chemistry, 2027-01; first seen 2026-12-24; General)
 - [In silico selection of enzymatic targets and chimeric protein design for gliotoxin inactivation](https://linkinghub.elsevier.com/retrieve/pii/S0045206826014872) (Bioorganic Chemistry, 2027-02; first seen 2026-12-22; General)
@@ -591,7 +594,7 @@ Updated: **2026-12-29** (`2026-12-29T07:23:19Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-29](outputs/daily/2026-12-29.md)
+- [Daily report for 2026-12-30](outputs/daily/2026-12-30.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

@@ -153,6 +153,24 @@
       "title": "AI Drug Discovery Startup Tacit Labs Raises $48 Million Series A Co-Led by a16z and Sequoia",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XSkE3dHJEcWNUbE9IdTJBaW5tb1Rud0dEbWFPak5BeURQelNuam9qRGZEU2hxWkhaRFEzZWxUeEpJODhCY1dDNk9CTjl6TTJCVXhKeEczbXh6S25peTlKM0Y0TzFGNUJRazg2Y3JJcVk2MElIZXc?oc=5"
     },
+    "0c531b8ce7b7ea921d2c1296d3d9f0b0e0c62ac4": {
+      "category": "产业动态",
+      "first_seen": "2026-12-30",
+      "published": "2026-12-23",
+      "source": "Nature",
+      "summary": "Beyond the training distribution: domain shift in protein machine learning Nature",
+      "title": "Beyond the training distribution: domain shift in protein machine learning",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5POENqQ0JZRnRGZGNIUHczT1BZdjNtVV9tdlU2YS1IcXBZbHd6d3c4bzMzMkJqQWJBaGxnV1FTNGhFUXVmX2xZazFGWmhuMU5OQWstOWY5WXJNQkJmdGRB?oc=5"
+    },
+    "0c9fde59da61ffa39491f69c1a63782015b973a7": {
+      "category": "产业动态",
+      "first_seen": "2026-12-30",
+      "published": "2026-12-29",
+      "source": "Carbon Herald",
+      "summary": "Carbix.Bio Raises $500K To Scale AI Protein-Design Carbon Storage Carbon Herald",
+      "title": "Carbix.Bio Raises $500K To Scale AI Protein-Design Carbon Storage",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbXF5NVl1UFJyekFGQjJPb3k2WDF4cndBVXVIb0ZwUkpnZERnY1drM1ZTejNmYnNxakdmVk5ZNnhuOHZLSjAxbzZHRXY2Y2pHOFVNY3pTd25oVk81Ym5HNVNqV1IyZkdQM1dOZV9leW12cy1yeFM0cC1CQ0Z0VllhUFg5dV9rLXc0M3pjY25KYmU4QTZl?oc=5"
+    },
     "0cf7abc78c99171cdc3430d02c8709d376111394": {
       "category": "产业动态",
       "first_seen": "2026-10-28",
@@ -314,15 +332,6 @@
       "summary": "Mandrake Bio builds 15.83 trillion-base Genome data foundation to advance AI-driven protein engineering AgroSpectrum India",
       "title": "Mandrake Bio builds 15.83 trillion-base Genome data foundation to advance AI-driven protein engineering",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYTF0NnJaeGtSNVE0X1BmR1RPN1YwQU9yanNXT2N3b2dQM1N4LUk3R2VQQk1YcDZtaVhqUTlIMUFiblo2bjhlbWhaSFdQaThob0dOT0J2WWhNMXNXa0ZVelVtZkREakYtaTlEN0RxQmJkdGEtNnAyVEhzMnNFSzRFai1OeGJua3VOcHRWdlhFTldwd2VxMk9XaXNsZmx4ZHNvNmdxaHc1RXo4cFdLXzN1V3MxcEVtSDdoZzZrZklqYW11MFJYWkQzbWN1clhOa0RTMWdRdXlwclhMM0huUGVtUExMbTUzVUU?oc=5"
-    },
-    "1495944a140c2e655ca0c6440a2f28888d2c85a6": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2026-06-24",
-      "source": "GitHub · NVIDIA/bionemo-framework",
-      "summary": "This marks the first release from BioNeMo Recipes, a lighter-weight version of the BioNeMo model training framework which demonstrates NVIDIA-optimized reference architectures for biological foundation models. This release drops support fo…",
-      "title": "bionemo-framework · v3.0.0 - BioNeMo Recipes",
-      "url": "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/releases/tag/v3.0.0"
     },
     "15f727e68e7e5054547015f8208e3c37e9e733cf": {
       "category": "产业动态",
@@ -1012,8 +1021,8 @@
       "category": "产业动态",
       "first_seen": "2026-12-13",
       "published": "2026-12-11",
-      "source": "36Kr",
-      "summary": "Google Unveils Groundbreaking New AlphaFold Model: 50-Year Nobel Laureate Yeast Research Breakthrough Transforms AI Protein Structure Prediction Testbed 36Kr",
+      "source": "eu.36kr.com",
+      "summary": "Google Unveils Groundbreaking New AlphaFold Model: 50-Year Nobel Laureate Yeast Research Breakthrough Transforms AI Protein Structure Prediction Testbed eu.36kr.com",
       "title": "Google Unveils Groundbreaking New AlphaFold Model: 50-Year Nobel Laureate Yeast Research Breakthrough Transforms AI Protein Structure Prediction Testbed",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95OEQtaXZITVRuc0tjeWktN2dQTmhFMUxic1N3cE1lN2lQT2dnU3VMSlp0eE1TM0MyMl9ER2N3RGpsMjZTQ1VPTGQtVlZpRWZCaGx3?oc=5"
     },
@@ -1147,10 +1156,10 @@
       "category": "产业动态",
       "first_seen": "2026-12-29",
       "published": "2026-12-28",
-      "source": "The Malaysian Reserve",
-      "summary": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge The Malaysian Reserve",
+      "source": "StreetInsider",
+      "summary": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge StreetInsider",
       "title": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQXZKZTR2T1c3N2Y3d1JqSWZwZENTZE94a0lJeE5RdlJ1S3JFOGxWSE1wZ3RlTURWZVNOdEotU3JqNEI1QXRrSU5MYms3ejVzc3pqRmk2alpvVWwxaXdVWU5sV1FneG1uSFNHcUp6eVFlbDJBU2dKTV9RN3BKSzlUaldNZmg5MDJNRFlIRWwzazdYYlRzV0hjcldtVGo2QW1rQWxNeW4ySmhWTjA3UTg0VGNvRnhnLUdtaTZKYUpNVXRxR1ZnSHpQY01XNzZWVlhRYjNwU3B6YlJXNXl4dzJF?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZzQtRzZNN1dVSHFKdFB2eXlybTAyTmJuelItaTZ2bTg0Q21iTWo1cHlzTVVVZHg5dVM2TmN6LWNISTdEX1p3UHdhcURuenpxVTRWcW5CamxsUmtoMmVHa0h5akRSaWN0QXl4bU1BampPVDdlN1ZEZ1kwdFQ3Y1p6aE1LTUJ1cjY1NHBCZEhLUkhQTzVtM1h5S2xudGUzYzJjMi14eGpkM1V6a3AxWWh2ZWdqNDNmS3VXTFkwb1Izd3ctMUFzbW5FRUxkSTIwQkJrSnYyNGtUcEpzRWt1Z2pHXzhwZU1NNGdpVGpid1NVUFh4RTNtRWF4bGc2VF9Ic2hIMU1ZRzVrX0dIWEND?oc=5"
     },
     "4f933a3d467a3aeebc1a898c0a73214f29818f90": {
       "category": "模型与工具",
@@ -2745,15 +2754,6 @@
       "title": "Insilico Medicine and Hansa Biopharma Partner to Design Novel Therapeutic Enzymes With Generative AI",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa3B5LUJGSFlidUo4dV9lZ2Q4NlF6Y0NyczZsc1RyNHAyNmZKbzhiQVdLYzRucGM4Vnh4SGdVeEhrdXVyR08zUVp5Nk16eF9DTzk3WE9hRTVMVXNmeE4xMUR4ZmdDZDVZMWFRMGpLRTk2MEtxc3J6VFBPdTVVcGNqX2Y4NXI5dmd5cG1qb2hVcDUwX1djV3BVMG1rM2xwZ29vSTVuZGF6U3A0WWRsSFJaU2RTV0xBMjRpQW0tTWNsaUxyQ2gzdEEwYW5ZLVBXRmltaWdSQnpTMHpZUWs?oc=5"
     },
-    "c031cc89226a97d7cde5020099ce9cf1f6634907": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2026-07-28",
-      "source": "GitHub · google-deepmind/alphafold3",
-      "summary": "Version 3.0.4 makes AlphaFold 3 runnable on CPU-only machines and on Apple Silicon. Moreover, there are some performance improvements and small bug fixes. We thank everyone who reported issues, proposed new features, and submitted PRs! Cha…",
-      "title": "alphafold3 · AlphaFold v3.0.4",
-      "url": "https://github.com/google-deepmind/alphafold3/releases/tag/v3.0.4"
-    },
     "c1225520edf20968bb234d93c0d29c1cc8b6bd35": {
       "category": "产业动态",
       "first_seen": "2026-12-14",
@@ -3343,8 +3343,8 @@
       "category": "产业动态",
       "first_seen": "2026-12-26",
       "published": "2026-12-25",
-      "source": "eu.36kr.com",
-      "summary": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold? eu.36kr.com",
+      "source": "36Kr",
+      "summary": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold? 36Kr",
       "title": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold?",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81NEk4cHRuMllMdUZfTC1rUG1FMXJILUtLQV9oLXlscEJ1N2pRbkRzTTZ2eVZ2T05meGwyWWdya0pOV2lNa25CZ1dFX0I0Q2hWdWtr?oc=5"
     },
@@ -3601,5 +3601,5 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXdsUE9IOUVHR3pxWm50WFBub2tTTGlSd2pjTjRUUVdCVjNuUHNiX2ZVamlOUUl0WTNIajNxLUJXXzluY3lZekxMbHpWaG1aRzRkSk54c3BaQnU3cEREa0JuYmI2Z2hBNGJkcEFQREMxRk1SYXVaVjJxdm8wTjZDaWhIcnlLd3U1RU5WMThKZzFtZ3Z5YjBTRWhaQzNqQWdSZjUyZFJZNEttYmNzLUpqOTJkWnk3SlE?oc=5"
     }
   },
-  "updated_at": "2026-12-29T07:23:23+00:00"
+  "updated_at": "2026-12-30T06:49:34+00:00"
 }

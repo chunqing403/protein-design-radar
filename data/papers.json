@@ -2539,6 +2539,35 @@
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42800094/"
     },
+    "doi:10.1016/j.foodchem.2026.151971": {
+      "abstract": "Bioactive peptides are important targets in functional food development, biomedicine and molecular design because of their potential antimicrobial, anticancer, antihypertensive, antioxidant and immunomodulatory activities. Accurate prediction of peptide function is essential for rapid candidate prioritization and for understanding sequence-structure-function relationships, yet many protein language model-based methods treat pretrained embeddings as fixed inputs and do not explicitly couple complementary residue states with adaptive residue-relation learning. Here, we present MFGCN-Pep, a multimodal graph learning framework that integrates pretrained protein language models with adaptive graph learning. From a unified amino acid sequence input, the model integrates ProtT5, ESM-2 and AAindex representations into a task-adaptive weighted sequence graph, and combines graph convolution, convolutional refinement and multi-head attention to capture non-local residue dependencies, local sequence patterns and sequence-level evidence. Across seven bioactive peptide tasks, MFGCN-Pep achieves competitive and generally balanced performance. Ablation analyses support the complementary contributions of multimodal representation and adaptive relational learning, while residue-level attribution and structural mapping provide interpretable evidence for model predictions.",
+      "authors": [
+        "Wang S",
+        "Guan T",
+        "Zhang Z",
+        "Hu W"
+      ],
+      "doi": "10.1016/j.foodchem.2026.151971",
+      "first_seen": "2026-12-30",
+      "published": "2026 Dec 30",
+      "reasons": [
+        "protein language model",
+        "ESM",
+        "protein",
+        "peptide",
+        "sequence",
+        "structure"
+      ],
+      "source": "PubMed",
+      "source_id": "43002939",
+      "title": "Integrating multi-modal language models with graph structural learning for bioactive peptide prediction.",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics",
+        "Enzymes and function"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43002939/"
+    },
     "doi:10.1016/j.foodchem.2026.152868": {
       "abstract": "",
       "authors": [
@@ -3710,6 +3739,32 @@
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002277"
     },
+    "doi:10.1016/j.sbi.2026.103452": {
+      "abstract": "Proteins perform essential molecular functions, but deciphering how amino-acid sequences give rise to structure, molecular interactions, and biological activity remains challenging across the vast protein sequence space. Protein language models (PLMs) address this challenge by learning statistical regularities from large-scale protein data, providing reusable representations for prediction and sequence priors for generation. Recent progress has broadened PLM training beyond sequence-only scaling, with models increasingly incorporating structural tokens, functional annotations, natural-language descriptions, and homologous context. Here, we review how developments in scaling, protein representation, pretraining objectives, and model adaptation have reshaped PLM capabilities. We further connect these training paradigms to computational benchmarks, wet-lab validation, and closed-loop protein engineering, and discuss when advances in training translate into experimentally reliable protein prediction and design.",
+      "authors": [
+        "Dai F",
+        "Yuan F"
+      ],
+      "doi": "10.1016/j.sbi.2026.103452",
+      "first_seen": "2026-12-30",
+      "published": "2026 Dec 29",
+      "reasons": [
+        "protein engineering",
+        "protein language model",
+        "wet-lab",
+        "protein",
+        "sequence",
+        "structure"
+      ],
+      "source": "PubMed",
+      "source_id": "43253807",
+      "title": "Recent developments in protein language model training.",
+      "topics": [
+        "Protein language models",
+        "Experimental validation"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253807/"
+    },
     "doi:10.1016/j.sbi.2026.103453": {
       "abstract": "",
       "authors": [
@@ -3731,6 +3786,32 @@
         "General"
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002356"
+    },
+    "doi:10.1016/j.sbi.2026.103467": {
+      "abstract": "",
+      "authors": [
+        "Pasquale Miglionico",
+        "Marin Matic",
+        "Mirko Ruscio",
+        "Raffaele Passannanti",
+        "Francesco Raimondi"
+      ],
+      "doi": "10.1016/j.sbi.2026.103467",
+      "first_seen": "2026-12-30",
+      "published": "2027-02",
+      "reasons": [
+        "structure prediction",
+        "artificial intelligence",
+        "protein",
+        "structure"
+      ],
+      "source": "Current Opinion in Structural Biology",
+      "source_id": "10.1016/j.sbi.2026.103467",
+      "title": "Can artificial intelligence-based structure prediction identify direct protein–protein interactions?",
+      "topics": [
+        "General"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959440X26002496"
     },
     "doi:10.1016/j.str.2026.10.012": {
       "abstract": "",
@@ -5274,7 +5355,7 @@
       ],
       "doi": "10.1021/acsnano.6c14783",
       "first_seen": "2026-12-15",
-      "published": "2026 Dec 15",
+      "published": "2026 Dec 29",
       "reasons": [
         "protein design",
         "de novo design",
@@ -14940,6 +15021,37 @@
         "Binders and therapeutics"
       ],
       "url": "https://doi.org/10.64898/2026.12.21.775951"
+    },
+    "doi:10.64898/2026.12.23.776266": {
+      "abstract": "Designing de novo proteins that recognize inorganic solids represents a significant challenge for current deep learning-based protein design methods. We reasoned that a protein surface that mimics an inorganic crystal could serve as a surrogate target for generating candidate solid binders, enabling the use of binder design models that have proven highly effective for protein targets. Insect antifreeze proteins with large ice-binding surfaces, such as RiAFP from Rhagium inquisitor, provide an ideal testing ground for this approach, as their regular threonine arrays contain oxygen spacings closely resembling those in hexagonal ice. We generated binders on the ice-binding surface of RiAFP using RFdiffusion and ProteinMPNN and evaluated 12 designs for ice shaping with nanoliter cryoscopy. One design, a helix bundle labeled h8, variably produced faceted ice crystal shapes including hexagons and bipyramids. Extending h8's structure yielded a larger design, h8-extN3, that consistently showed thin bipyramidal ice crystals in citrate. This work establishes the feasibility of generating entirely de novo functional ice-binding proteins from scratch with structure-based deep learning, with implications for further innovation in protein-inorganic interface design more broadly.",
+      "authors": [
+        "Calia, C. N.",
+        "Eufemio, R. J.",
+        "Baclig, A. J.",
+        "Huynh, J. D.",
+        "Meister, K.",
+        "Paesani, F.",
+        "Lab, P."
+      ],
+      "doi": "10.64898/2026.12.23.776266",
+      "first_seen": "2026-12-30",
+      "published": "2026-12-29",
+      "reasons": [
+        "protein design",
+        "de novo protein",
+        "deep learning",
+        "binder design",
+        "RFdiffusion",
+        "ProteinMPNN"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.23.776266",
+      "title": "De Novo Ice-Binding Protein Design with Generative Deep Learning",
+      "topics": [
+        "Sequence design",
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.23.776266"
     },
     "doi:10.64898/2026.12.23.776524": {
       "abstract": "Generative antibody design promises to enable the rapid exploration of therapeutic ideas, but open-source tools have trailed proprietary models in terms of experimental validation, capabilities, and reliability. We release Promera-2, a nanobody design pipeline that aims to substantially close this gap. Promera-2 consists of a co-folding model tailored for backprop-based design, inference scaling algorithms for sequence refinement, and techniques that optimize a principled tradeoff between design quality and diversity. In a broad experimental validation on therapeutically relevant targets, Promera-2 yielded hits on nearly all targets (15/17) with panels of only 24 designs, with a double-digit (13%) per-design hit rate. We demonstrate applicability to functional design objectives beyond binding by designing and validating a candidate partial agonist of the apelin receptor (APJ), a G protein-coupled receptor (GPCR).",
