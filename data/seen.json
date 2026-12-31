@@ -780,6 +780,12 @@
       "title": "Corrigendum to “Advances in stem cell therapy, nanomedicine, multi-omics, and artificial intelligence–assisted strategies for the treatment of lung injury and pulmonary fibrosis” [Lett Drug Des Discov 23 (2026) 100370]",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1570180826004549"
     },
+    "doi:10.1016/j.microc.2026.120812": {
+      "first_seen": "2026-12-31",
+      "source": "Microchemical Journal",
+      "title": "Near-infrared spectroscopy coupled with explainable deep learning for grading Antarctic krill protein hydrolysates",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0026265X26040208"
+    },
     "doi:10.1016/j.molcel.2026.08.028": {
       "first_seen": "2026-09-25",
       "source": "PubMed",
@@ -1230,6 +1236,12 @@
       "title": "Effective Sequence-to-Expression Prediction for a Model Membrane Protein Using Machine Learning and Computational Protein Design",
       "url": "https://pubs.acs.org/asbcd6/article/doi/10.1021/acssynbio.6c00206/5436745/Effective-Sequence-to-Expression-Prediction-for-a"
     },
+    "doi:10.1021/acssynbio.6c00368": {
+      "first_seen": "2026-12-31",
+      "source": "PubMed",
+      "title": "AI-Assisted Improvement of Aspergillus oryzae β-Galactosidase Using an Ensemble of Protein Language Models.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257571/"
+    },
     "doi:10.1021/acssynbio.6c00633": {
       "first_seen": "2026-09-05",
       "source": "ACS Synthetic Biology",
@@ -1631,6 +1643,12 @@
       "source": "PubMed",
       "title": "Integrating deep learning model for precision design of MERS antibodies with augmented affinity against SARS-CoV-2.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42836566/"
+    },
+    "doi:10.1080/19420862.2026.2646361": {
+      "first_seen": "2026-12-31",
+      "source": "PubMed",
+      "title": "Deep learning assessment of nativeness and pairing likelihood for antibody and nanobody design with AbNatiV2.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41947016/"
     },
     "doi:10.1080/19420862.2026.2743404": {
       "first_seen": "2026-10-11",
@@ -2093,6 +2111,12 @@
       "source": "bioRxiv",
       "title": "ProteinSage: From implicit learning to explicit structural constraints for efficient protein language modeling",
       "url": "https://doi.org/10.64898/2026.03.17.712034"
+    },
+    "doi:10.64898/2026.03.30.715414": {
+      "first_seen": "2026-12-31",
+      "source": "bioRxiv",
+      "title": "emb2dis: a novel protein disorder prediction tool based on ResNets, dilated convolutions & protein language models",
+      "url": "https://doi.org/10.64898/2026.03.30.715414"
     },
     "doi:10.64898/2026.04.03.716278": {
       "first_seen": "2026-09-09",
@@ -3168,6 +3192,12 @@
       "title": "In Silico Profiling of Pollutant Interactions with Mitochondrial Proteins and a Graphene Oxide-Based Carbonaceous Surface Model",
       "url": "https://doi.org/10.64898/2026.12.14.774087"
     },
+    "doi:10.64898/2026.12.15.765766": {
+      "first_seen": "2026-12-31",
+      "source": "bioRxiv",
+      "title": "Assessing protein redesign by general-purpose language models to inform biosecurity",
+      "url": "https://doi.org/10.64898/2026.12.15.765766"
+    },
     "doi:10.64898/2026.12.15.773676": {
       "first_seen": "2026-12-22",
       "source": "bioRxiv",
@@ -3257,6 +3287,24 @@
       "source": "bioRxiv",
       "title": "Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models",
       "url": "https://doi.org/10.64898/2026.12.18.775253"
+    },
+    "doi:10.64898/2026.12.19.775475": {
+      "first_seen": "2026-12-31",
+      "source": "bioRxiv",
+      "title": "Pretrained protein representations encode signals of structural model quality",
+      "url": "https://doi.org/10.64898/2026.12.19.775475"
+    },
+    "doi:10.64898/2026.12.20.775403": {
+      "first_seen": "2026-12-31",
+      "source": "bioRxiv",
+      "title": "CycloLM: A Cyclic Peptide Language Model for Sequence Generation and Optimization",
+      "url": "https://doi.org/10.64898/2026.12.20.775403"
+    },
+    "doi:10.64898/2026.12.20.775594": {
+      "first_seen": "2026-12-31",
+      "source": "bioRxiv",
+      "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+      "url": "https://doi.org/10.64898/2026.12.20.775594"
     },
     "doi:10.64898/2026.12.21.775951": {
       "first_seen": "2026-12-25",

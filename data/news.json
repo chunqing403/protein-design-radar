@@ -444,9 +444,9 @@
     "1b3980d6b27927dfe060c15ee85dd749721650b1": {
       "category": "产业动态",
       "first_seen": "2026-12-26",
-      "published": "2026-12-11",
-      "source": "ETPharma",
-      "summary": "AI is accelerating drug discovery, but clinical translation remains biotech’s biggest challenge, say Exper.. ETPharma",
+      "published": "2026-12-12",
+      "source": "pharma.economictimes.indiatimes.com",
+      "summary": "AI is accelerating drug discovery, but clinical translation remains biotech’s biggest challenge, say Exper.. pharma.economictimes.indiatimes.com",
       "title": "AI is accelerating drug discovery, but clinical translation remains biotech’s biggest challenge, say Exper..",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOQjA5Ylk2RjdDcHRfSUlqWmcxSkE3M0FPWlhFTE5rV1BoWDhsbHZFZGwwVzFQODJqQTNUeFNQb2NCZmtLc2xrVHROSzN3dFZaOUw1NDZQUXE1VEo0bnIwYnRKQTZtWDVLU0tZdXBvTXlOZE1YWmh5VFRxT1VBZmhBdU5OamdMeDM5Z2Z6S01xZVhvWVBkUm5fTktjYWpMdFNnT0xnVUx2Zld0aFkySmhOdkR6LTgwVWNwSFloY1BSaXI5V1pKWmhIVW5ES3VmeXE2LUlVWTZwS0dNenNVWWRlR0hmRVRuTEZHWEdiMU9CT0xlRlJ1Ri1tSkg0UzAxWjFUQ2wwYnVhMEJWSUMx0gGSAkFVX3lxTE9rVEFzT3ZlVDVpSnhYcTc0RXZtbjBqaVVWbjQ1RXBjeUhUb0NTRjNvXzBCbGZNb2MzSl9jR1lzaVc2dDA4WUlfNkVIOUtNUk9ZcnJtdmlrMURZSmxsOFd4bU9JRm9kRnFidThYT1oyTEtMYnF4dFhhRW5xaEJpbGlNdTYxSmhhVXI2aU1lN2hYd2tjVXhvYjRzMUx2bmlpSjlCRllQNFRIMTFHbUgzUFI3OG12YUQtX3FSTnpPQUZ2QzZCQVBMX2tkV3Z6U2lpVWc5c2l2d2xpa2pNZXRMUHY5WW9veWFBWVBIWUhWRV81UlJJX2JfMTFIcVFHTkVGalRXakhvdHpYekFHSFNSVGpialE?oc=5"
     },
@@ -1791,15 +1791,6 @@
       "title": "Boltz: building towards programmable molecular design",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSU9Bd1RwTVhldm1vSE8wQ0J4OXVxUURDX1FqNUZOSmxkVUJSVlJydDdhMU5FU0lLLUpuREFKS1I2bGQ1TFdCOFM5OTJmbjkydFBKSVJhSXdKY05ib05JNWFyUzRPVmpWSGhWTG9kSmRHa204cHFsTTl4RE5RVWpNVzlvOA?oc=5"
     },
-    "86908561935fbbb63abfd6851401db5720ae7cff": {
-      "category": "模型与工具",
-      "first_seen": "2026-09-29",
-      "published": "2026-08-27",
-      "source": "GitHub · EvolutionaryScale/esm",
-      "summary": "Added full support for ESMC and ESMFold2 Added test suite for both ESMC and ESMFold2 Added compatibility layer for huggingface port of ESMC and ESMFold2 Maintained back compatibility with legacy models such as ESMC and support legacy model…",
-      "title": "esm · v3.4.0",
-      "url": "https://github.com/Biohub/esm/releases/tag/v3.4.0"
-    },
     "8706a6f499d84f28f050f00a37511804e27435dc": {
       "category": "产业动态",
       "first_seen": "2026-10-02",
@@ -1871,6 +1862,15 @@
       "summary": "AlphaFold Didn't Solve Protein Dynamics, DeepMind's Pushmeet Kohli Says BigGo Finance",
       "title": "AlphaFold Didn't Solve Protein Dynamics, DeepMind's Pushmeet Kohli Says",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95Q3ZGUi0zZDVvR0N4ZVJ1Yl9lY2RNMHl5WmZRWlBkcFJBLVZDS3V3cXFzdXIyQU5CRzQ0T25wX0xCWEk2VjZFU0JYNVdIdXJSQmVIQzFUYUhHUWs?oc=5"
+    },
+    "89a11c7d5786c2ebc4518452cc860f563c3841eb": {
+      "category": "产业动态",
+      "first_seen": "2026-12-31",
+      "published": "2026-12-30",
+      "source": "HealthTechZone",
+      "summary": "9 Best Computational Antibody Design Platforms for Pharma R&D Teams HealthTechZone",
+      "title": "9 Best Computational Antibody Design Platforms for Pharma R&D Teams",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdTFhck1QbVZNYkVsR2I2cW40WHYwYXZieHIxNTl2UEJPYnB1RktzbDVzcGxKMTlSYWdjX1ZjMlVHWkoxTjhWVnFUOTN2eHlDc19rVHdEVG5CUWRFR3BEbnNsS2JFQ0ozLWZsV1ZDUk1uM1daTkVjRlJxNWhOYjJ1MVRlbTRqWXZJUktOclVCLXpqVDJXTGw2WjExMGRfMkZlMTFSQUZNNFl1VUd5azFBTE1rSjZKUS1zSm5vRXJnd2RCYjJJNk9SOEpRLXNKMWtqa0E?oc=5"
     },
     "8a03e749092d2ef40c075e93b3d50faed31881bc": {
       "category": "产业动态",
@@ -2484,15 +2484,6 @@
       "title": "Watch out, AlphaFold: Claude’s and ChatGPT’s new biology skills wow scientists",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56M3ctd1hnemNzRWR2dGpselpLc2hQZ19mdWVuYS1vUkZtR0VPNFRfYjJjaHktZTBzalFkYzR1UHk4akd1NHNPX1lLZEV3Q2JqLTZIRk9xQ1BjOUhpTEI0?oc=5"
     },
-    "b1103fb8a33a31dd46f3acae0b9f72ed7b8fbd1b": {
-      "category": "产业动态",
-      "first_seen": "2026-09-29",
-      "published": "2026-08-30",
-      "source": "eu.36kr.com",
-      "summary": "Swiss Biotech Nerai Bioscience Develops AI-Powered High-Throughput Protein Engineering for Novel CRISPR Gene Editing Tools | Top 100 Swiss Innovations eu.36kr.com",
-      "title": "Swiss Biotech Nerai Bioscience Develops AI-Powered High-Throughput Protein Engineering for Novel CRISPR Gene Editing Tools | Top 100 Swiss Innovations",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mcUVJTmlfVFpqQ3pQUXVmd2JmRFFLN2Z0c0llYTR6VVBYaktZV2VGc2tMTjRyazJGVW1iT056Um5WaVFlZ0ZTYzlza291cTA4OFpR?oc=5"
-    },
     "b141324465a823df5376362553cf5703f11dadd4": {
       "category": "产业动态",
       "first_seen": "2026-12-17",
@@ -2870,6 +2861,15 @@
       "summary": "A More Efficient Approach to Cancer-Fighting Protein Design Harvard School of Engineering and Applied Sciences",
       "title": "A More Efficient Approach to Cancer-Fighting Protein Design",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa09mdVl5UUZOQm5MREtCNXlWRldzWjNXU1dGaW9yNUtEUHh6a25xN2lNU1liMUVfWXE0OWQzQ3dEMEJqVmpIMDV3c1dRaVA0bE55dks5aGNTTXFJZzJLeFAycUhvdEpCMlIxaTNBM2dDVl8xNXNGc2s4LUY4V3I1UTFnODc0WU8xT0dKSA?oc=5"
+    },
+    "c8257e0ec6a2ebedbf6129ff42e350d93926a711": {
+      "category": "产业动态",
+      "first_seen": "2026-12-31",
+      "published": "2026-12-30",
+      "source": "Howl.Link",
+      "summary": "Demis Hassabis Soviet-DNA Citation Audit: 0 / 8,694 (0.000%) Across AlphaFold, AlphaGo, DQN & Gemini Howl.Link",
+      "title": "Demis Hassabis Soviet-DNA Citation Audit: 0 / 8,694 (0.000%) Across AlphaFold, AlphaGo, DQN & Gemini",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA5dXhnVlhPc1ZQYkVxdG5sdS1OR1BxMGh1S3dwVkxrdndQUkt2ZlJ4X3VDSUZMM0JQeUFV?oc=5"
     },
     "c87f7394c8f91d367475911b5ae195f3dfcbb58e": {
       "category": "产业动态",
@@ -3601,5 +3601,5 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXdsUE9IOUVHR3pxWm50WFBub2tTTGlSd2pjTjRUUVdCVjNuUHNiX2ZVamlOUUl0WTNIajNxLUJXXzluY3lZekxMbHpWaG1aRzRkSk54c3BaQnU3cEREa0JuYmI2Z2hBNGJkcEFQREMxRk1SYXVaVjJxdm8wTjZDaWhIcnlLd3U1RU5WMThKZzFtZ3Z5YjBTRWhaQzNqQWdSZjUyZFJZNEttYmNzLUpqOTJkWnk3SlE?oc=5"
     }
   },
-  "updated_at": "2026-12-30T06:49:34+00:00"
+  "updated_at": "2026-12-31T06:45:47+00:00"
 }

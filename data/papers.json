@@ -3405,6 +3405,31 @@
       ],
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1570180826004549"
     },
+    "doi:10.1016/j.microc.2026.120812": {
+      "abstract": "",
+      "authors": [
+        "Changyu Su",
+        "Shuo Wang",
+        "Qinlin Sun",
+        "Guitao Liu",
+        "Xiaohang Yu",
+        "Na Sun"
+      ],
+      "doi": "10.1016/j.microc.2026.120812",
+      "first_seen": "2026-12-31",
+      "published": "2026-12",
+      "reasons": [
+        "deep learning",
+        "protein"
+      ],
+      "source": "Microchemical Journal",
+      "source_id": "10.1016/j.microc.2026.120812",
+      "title": "Near-infrared spectroscopy coupled with explainable deep learning for grading Antarctic krill protein hydrolysates",
+      "topics": [
+        "General"
+      ],
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0026265X26040208"
+    },
     "doi:10.1016/j.molcel.2026.08.028": {
       "abstract": "Despite the significant progress made in recent years, current AI-driven protein engineering methods often suffer from iterative experimental validation, limited success rates, modest improvements, and/or high computational costs. Moreover, their utility for evolving plant proteins remains unexplored. Here we present unZipro, an efficient, scalable, and generalizable framework for zero-shot, in silico protein evolution. unZipro integrates a compact, pre-trained inverse folding model with meta-learning to derive family-specific fitness landscapes. We demonstrate unZipro's ability to directly identify high-activity variants from minimal libraries (∼10 candidates) with an average success rate of 61% across nine diverse proteins, achieving up to a 28-fold increase in the gene-editing activity of T5E-CasΦ2 fusion variants. Leveraging unZipro, we developed state-of-the-art plant gene-editing nucleases, superior firefly luciferase variants, enhanced rice transcription factors, and barley-derived antiviral proteins with elevated potency. Overall, unZipro represents a new paradigm for cost-effective, widely accessible, and transformative protein engineering in biology, biotechnology, and agriculture.",
       "authors": [
@@ -5431,6 +5456,39 @@
       ],
       "url": "https://pubs.acs.org/asbcd6/article/doi/10.1021/acssynbio.6c00206/5436745/Effective-Sequence-to-Expression-Prediction-for-a"
     },
+    "doi:10.1021/acssynbio.6c00368": {
+      "abstract": "β-galactosidases (BGs) are essential enzymes widely used in the food industry, particularly in the production of lactose-free products. Among them, the BG from Aspergillus oryzae is of industrial relevance due to its activity at acidic pH and moderate thermal tolerance. However, enhancing its catalytic performance remains a key challenge. Traditional enzyme engineering methods are time-consuming and resource-intensive, limiting their scalability. Recent advances in artificial intelligence (AI), particularly those based on natural language processing, offer a promising alternative by enabling efficient exploration of protein sequence space and prediction of beneficial mutations. In this study, we introduce an ensemble-based, zero-shot protein language model (PLM) pipeline that reconciles predictions from six PLMs (ESM2 and the five ESM-1v variants) combined with a diversity-aware candidate selection strategy. Applied to the BG from A. oryzae, this approach identified beneficial mutations leading to novel enzyme variants with up to a four-fold increase in catalytic efficiency on oNPGal, a two-fold increase on lactose, and, independently, a T338I variant with markedly enhanced thermostability (≈80% residual activity after 24 h at 60 °C), all without requiring supervised fine-tuning on experimental fitness data. Our results demonstrate that consensus across an ensemble of PLMs can efficiently enrich beneficial substitutions in industrially relevant enzymes and substantially reduce the number of wet-lab candidates that need to be screened.",
+      "authors": [
+        "Fernández AT",
+        "Fernández A",
+        "Méndez-Líter JA",
+        "Prieto A",
+        "Barriuso J",
+        "Osorio FG"
+      ],
+      "doi": "10.1021/acssynbio.6c00368",
+      "first_seen": "2026-12-31",
+      "published": "2026 Dec 30",
+      "reasons": [
+        "protein language model",
+        "wet-lab",
+        "ESM",
+        "artificial intelligence",
+        "protein",
+        "enzyme"
+      ],
+      "source": "PubMed",
+      "source_id": "43257571",
+      "title": "AI-Assisted Improvement of Aspergillus oryzae β-Galactosidase Using an Ensemble of Protein Language Models.",
+      "topics": [
+        "Structure generation",
+        "Sequence design",
+        "Protein language models",
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257571/"
+    },
     "doi:10.1021/acssynbio.6c00633": {
       "abstract": "Abstract The rapid growth of genomic and metagenomic data has created a large gap between protein sequence discovery and enzyme functional characterization. Deep learning has become an important tool for enzyme-related prediction tasks, including EC and GO annotation, substrate specificity, catalytic-residue identification, kinetic-parameter estimation, thermostability, pH optima, and candidate discovery. This review summarizes recent progress with an emphasis on benchmark design rather than reported scores alone. We compare representative methods by input modality, training data, split strategy, leakage control, evaluation metric, and validation evidence. Across tasks, apparent performance gains can arise from dataset scale, annotation quality, homolog overlap, negative sampling, or endpoint definition rather than architecture alone. Current models are valuable for annotation and candidate prioritization, but robust discovery of remote homologs, rare functions, or new catalytic activities still requires low-identity or out-of-distribution evaluation and experimental validation.",
       "authors": [
@@ -7169,6 +7227,37 @@
         "Experimental validation"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/42836566/"
+    },
+    "doi:10.1080/19420862.2026.2646361": {
+      "abstract": "Most immune-system created antibodies balance good binding and stability with low toxicity and self-reactivity. Quantifying the nativeness of a candidate sequence - its likelihood of belonging to natural immune repertoires - has thus emerged as a valuable strategy for hit selection from synthetic libraries, optimization and humanization, and for guiding de novo design toward developable candidates. We previously introduced AbNatiV, a transformer-based VQ-VAE for nativeness assessment, which proved effective across multiple nanobody engineering tasks. However, AbNatiV1 operated on unpaired sequences, limiting applicability to conventional VH-VL antibodies. Moreover, its performance on nanobody nativeness was constrained by the limited number and diversity of nanobody repertoires available at the time. Here, we sequenced new camelid repertoires, curated additional recent datasets, and present AbNatiV2: an enhanced architecture comprising various models each trained on ≥20 million sequences. AbNatiV2 improves nanobody nativeness classification across held-out and diverse test sets, and more robustly detects nativeness changes upon CDR grafting. We also introduce p-AbNatiV2, a cross-attention model fine-tuned on 3.7 million paired human sequences. p-AbNatiV2 provides residue- and sequence-level humanness for VH/VL pairs and learns pairing-likelihood via noise-contrastive training. On held-out tests, it assigns the native pair a higher score in 74% of cases, substantially outperforming recent pairing models. Together, AbNatiV2 and p-AbNatiV2 extend nativeness assessment and engineering to both nanobodies and conventional antibodies, supporting design decisions at single-residue, Fv-sequence, and paired-domain levels. AbNatiV2 is available as downloadable software and webserver.",
+      "authors": [
+        "Ramon A",
+        "Frassetto N",
+        "Zhao H",
+        "Xu X",
+        "Greenig M",
+        "Onuoha S",
+        "Sormanni P"
+      ],
+      "doi": "10.1080/19420862.2026.2646361",
+      "first_seen": "2026-12-31",
+      "published": "2026 Dec 31",
+      "reasons": [
+        "deep learning",
+        "de novo design",
+        "stability",
+        "transformer",
+        "antibody",
+        "binding"
+      ],
+      "source": "PubMed",
+      "source_id": "41947016",
+      "title": "Deep learning assessment of nativeness and pairing likelihood for antibody and nanobody design with AbNatiV2.",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41947016/"
     },
     "doi:10.1080/19420862.2026.2743404": {
       "abstract": "",
@@ -9378,6 +9467,34 @@
         "Protein language models"
       ],
       "url": "https://doi.org/10.64898/2026.03.17.712034"
+    },
+    "doi:10.64898/2026.03.30.715414": {
+      "abstract": "Intrinsically disordered proteins (IDPs) play an important role in a wide range of biological functions and are linked to several diseases. Due to technical difficulties and the high cost of experimental determination of disorder in proteins, combined with the exponential increase of unannotated protein sequences, the development of computational methods for disorder prediction became an active area of research in the last few decades. In this work, we present emb2dis, a deep learning model that uses protein language models (pLMs) to predict disorder from sequence. The emb2dis tool is a pre-trained model that receives as input a protein sequence, calculates its pLM embedding and passes it to a deep learning model. A distinguishing feature of emb2dis is the integration of informative sequence representations with a novel architecture that combines residual networks (ResNets) and dilated convolutions. This design effectively enlarges the receptive field of the convolution operation, enabling the model to capture a broader sequence context around each amino acid. At the output, emb2dis assigns a disorder propensity score to each residue in the sequence. The model was evaluated on datasets from the latest CAID3 blind benchmark for disorder prediction, achieving on par results with state-of-the-art methods in Disorder-PDB and Disorder-NOX datasets, with 100% coverage of the test proteins, providing a simple and effective model for disorder prediction. We provide a freely available web-demo for emb2dis and a source code repository for local installation. Weblink for the tool: https://sinc.unl.edu.ar/web-demo/emb2dis/ Keywords: deep neural networks, ResNet, dilated convolutions, protein language model, intrinsically disordered proteins",
+      "authors": [
+        "Duarte, S. A.",
+        "Bugnon, L. A.",
+        "Aspromonte, M. C.",
+        "Piovesan, D.",
+        "Milone, D. H.",
+        "Stegmayer, G."
+      ],
+      "doi": "10.64898/2026.03.30.715414",
+      "first_seen": "2026-12-31",
+      "published": "2026-12-29",
+      "reasons": [
+        "protein language model",
+        "deep learning",
+        "protein",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.03.30.715414",
+      "title": "emb2dis: a novel protein disorder prediction tool based on ResNets, dilated convolutions & protein language models",
+      "topics": [
+        "Protein language models",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.03.30.715414"
     },
     "doi:10.64898/2026.04.03.716278": {
       "abstract": "Protein-protein interactions (PPIs) are molecular lego which define the physical states of cells. Accurately identifying PPIs remains challenging due to the interplay of several factors ranging from electrostatic to molecular geometry, topology, and physics. Existing computational approaches capture only fragments of this orchestra, limiting their generalizability across protein families and interaction types. Here, we present ProMaya, a hierarchical multi-scale Graph-transformer framework that integrates 3D atomic geometry, electronic distribution, residue-level structure and disorder, surface mass-density signatures, and large protein language-model embeddings of interacting proteins. Highly comprehensively benchmarked across nine species and 47 GB experimentally validated data, ProMaya achieved consistently >95% average accuracy, outperforming state-of-the-art tools by >12%. As driven by its explainability, the first time introduced atomic and protein language information dramatically boosted it to an outstanding level for PPI discovery in any species, potent to even bypass costly experiments. ProMaya system is freely accessible at https://scbb.ihbt.res.in/ProMaya/",
@@ -14579,6 +14696,31 @@
       ],
       "url": "https://doi.org/10.64898/2026.12.14.774087"
     },
+    "doi:10.64898/2026.12.15.765766": {
+      "abstract": "Natural-language interfaces could broaden access to protein design through direct sequence generation and assistance with Biological Design Tools (BDTs). Biosecurity assessment therefore requires evidence about the capabilities these interfaces provide under different levels of tool access and expert support. We developed two complementary in silico evaluations without BDTs or prediction feedback during sequence generation. V1 tests whether models can mutate a protein while retaining predicted structural similarity, solubility and intrinsic disorder. Across 26 models, four templates and 520 requested designs, 122 designs from 10 individual models met sequence and response requirements. The leading model scored 0.942 out of 1, and all 83 eligible designs from the three nonviral templates received full property credit. V2 increases the redesign challenge, evaluating extensively altered, substitution-only sequences against published BDT property ranges and regional preservation safeguards. A reference set of 336 calibration sequences defined favorable solubility and disorder percentiles, with their minimum defining joint performance. In a prospective evaluation of the same 26 models across 11 families, 83 of 1,430 requested design slots were eligible. At the 30th percentile target, 18 met the solubility criterion, 77 met the disorder criterion and 14 met both. One T4 glutaredoxin-like redox protein design also passed every preservation safeguard after 39 substitutions, giving one full-task pass among 1,430 requested slots (0.07%). Full computational task attainment was possible under the tested conditions, while observed V2 success was rare. The evaluations provide a basis for monitoring capabilities accessible through general-purpose interfaces; experimental function, repeatability of the full-task success and actor performance uplift require further study.",
+      "authors": [
+        "Anthony, W. E.",
+        "Lin, A.",
+        "Baweja, J.",
+        "Grimes, T."
+      ],
+      "doi": "10.64898/2026.12.15.765766",
+      "first_seen": "2026-12-31",
+      "published": "2026-12-30",
+      "reasons": [
+        "protein design",
+        "protein",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.15.765766",
+      "title": "Assessing protein redesign by general-purpose language models to inform biosecurity",
+      "topics": [
+        "Enzymes and function",
+        "Experimental validation"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.15.765766"
+    },
     "doi:10.64898/2026.12.15.773676": {
       "abstract": "Accurate prediction of gene structure within genomes has progressed incrementally through the incorporation of multiple signals, including DNA motifs, protein orthology, and transcriptomics evidence. State-of-the-art automated gene finding software is still error prone, particularly in terms of picking the most likely gene model out of a panel of predicted alternatives at a given locus. Protein structures are well conserved across kingdoms and with the advent of AI-driven structure modelling at scale, offers the opportunity for a new angle on gene finding. Here, we use the protein structure plausibility and its evolutionary conservation (folded structure & structure search) alongside sequence derived metrics and machine learning to create a framework called GeneStructor to rank isoforms arising at a gene locus. GeneStructor uses a machine learning classifier trained on AlphaFold-derived protein structure and protein sequence-based metrics of manually curated and validated genes in Asian rice (Oryza sativa L.). Despite several groups performing both automated and manual annotation of the rice genome, there remains in widespread circulation many different (and incorrect) gene models at any given locus from different sources. We show two implementations of GeneStructor, first using AlphaFold 2 on core rice genes (conserved in the rice pan-genome) and a faster method using Protenix-Mini on over 110k non-redundant proteins covering all possible gene loci. We demonstrate through alignment with experimentally determined protein structures, how better ranked isoforms have more accurate gene structure that would have been missed by a focus only on transcriptomic data. The top ranked gene models will be updated as AI-assisted curation in the next Rice Annotation Project Database (RAP-DB) release, thus demonstrating the utility of the method for improving genome curation activities.",
       "authors": [
@@ -14991,6 +15133,102 @@
         "Enzymes and function"
       ],
       "url": "https://doi.org/10.64898/2026.12.18.775253"
+    },
+    "doi:10.64898/2026.12.19.775475": {
+      "abstract": "Accurate assessment of predicted protein structures is essential for distinguishing reliable models from structural errors, yet it remains unclear how structural quality is encoded in the representations learned by pretrained protein models. Here, we systematically investigate residue-level representations from six pretrained models spanning sequence-only, structure-aware, inverse-folding, structure-conditioned and multimodal paradigms. We find that structural quality is systematically reflected in the representation spaces of structure-dependent models, but this sensitivity does not necessarily translate into direct predictive utility. Among the evaluated frozen representations, SaProt shows the strongest overall standalone performance on CASP16, outperforming the DeepAccNet baseline in both residue-level lDDT and global TM-score prediction using only a lightweight prediction head. Integrating pretrained representations into DeepAccNet yields task- and representation-dependent benefits but does not consistently outperform the corresponding standalone predictors. Together, these findings distinguish representation-space sensitivity, direct quality decodability and the predictive benefits of representation augmentation, highlighting how the downstream utility of pretrained protein representations varies with structural model quality, prediction objectives and feature-integration strategies.",
+      "authors": [
+        "Zhen, Q.",
+        "Liu, J.",
+        "Xie, L.",
+        "Wang, H.",
+        "Li, B.",
+        "Zhang, G.",
+        "Zhang, Y."
+      ],
+      "doi": "10.64898/2026.12.19.775475",
+      "first_seen": "2026-12-31",
+      "published": "2026-12-30",
+      "reasons": [
+        "folding",
+        "protein",
+        "sequence",
+        "structure"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.19.775475",
+      "title": "Pretrained protein representations encode signals of structural model quality",
+      "topics": [
+        "General"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.19.775475"
+    },
+    "doi:10.64898/2026.12.20.775403": {
+      "abstract": "Cyclic peptides are an increasingly important class of therapeutics, but computational design tools have relied mainly on structural inputs, limiting the sequence-based generation and optimization. Here, we introduced CycloLM, a transformer-based cyclic peptide language model trained via masked language modeling on CPSea, a dataset of 2.71 million cyclic peptide sequences spanning three cyclization topologies of mainchain, disulfide, and isopeptide. CycloLMs pseudo-log-likelihood (PLL) was sensitive to residue order and composition, and higher PLL was associated with lower potential energy of modeled structures. We used CycloLM to optimize two peptides, an HIV integrase inhibitor and upain-1, and some candidates had lower modeled potential energy than the wild type. CycloLM provides a sequence-only foundation for cyclic peptide representation, generation, and optimization. AvailabilityThe source code, trained model weights and example scripts are available at https://github.com/TJLiao/CycloLM and https://doi.org/10.5281/zenodo.25275237.",
+      "authors": [
+        "Zhao, J.",
+        "Zhi, N.",
+        "Liu, Y.",
+        "Gao, P.",
+        "Liao, T.-J."
+      ],
+      "doi": "10.64898/2026.12.20.775403",
+      "first_seen": "2026-12-31",
+      "published": "2026-12-30",
+      "reasons": [
+        "transformer",
+        "peptide",
+        "sequence"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.20.775403",
+      "title": "CycloLM: A Cyclic Peptide Language Model for Sequence Generation and Optimization",
+      "topics": [
+        "Protein language models",
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.20.775403"
+    },
+    "doi:10.64898/2026.12.20.775594": {
+      "abstract": "Specialized models have transformed protein structure prediction and design, yet incorporating new molecular constraints often requires modifying the software or retraining the model. Here we show that general-purpose language models in the GPT-6 family can perform diverse protein modeling and design tasks using only reasoning and code, with natural language as a common means of specifying molecular constraints. We experimentally evaluated a pre-release version of GPT-6.2 on de novo backbone generation and inverse folding. GPT-designed backbones paired with SolubleMPNN sequences yielded minibinders against all five protein targets tested. Inverse folding of nonpublic target--binder backbones yielded binders whose sequences differed extensively from the withheld parental sequences. Antibody inverse folding and therapeutic antibody redesign likewise yielded variants that retained binding despite substantial substitutions in their complementarity-determining regions. Across computational benchmarks, GPT-6 models often matched or exceeded specialized baselines in structure and sequence design, ligand docking and variant effect prediction, while remaining substantially less accurate in global fold prediction. By changing the prompt alone, we could specify binding interfaces, prescribe a protein's secondary structure, control sequence divergence or constrain ligand poses. This steerability allows researchers to incorporate new structural information and revise design objectives within the same model, without further training. Together, these results demonstrate broad intrinsic protein capabilities in general-purpose language models and support a path toward programmable molecular design guided by natural-language instructions and biological reasoning.",
+      "authors": [
+        "Uehara, M.",
+        "Zhou, E.",
+        "Park, J.",
+        "Griffiths, M.",
+        "Clyde, A.",
+        "Shringarpure, S.",
+        "Yuan, Y.",
+        "Rao, K.",
+        "Bushuiev, A.",
+        "Yu, M.",
+        "Collins, K. M.",
+        "Hendricks, J.",
+        "Sangkhapreecha, P.",
+        "Chu, L.-S.",
+        "Bachas, S.",
+        "Jiao, J."
+      ],
+      "doi": "10.64898/2026.12.20.775594",
+      "first_seen": "2026-12-31",
+      "published": "2026-12-30",
+      "reasons": [
+        "inverse folding",
+        "structure prediction",
+        "sequence design",
+        "folding",
+        "variant effect",
+        "foundation model"
+      ],
+      "source": "bioRxiv",
+      "source_id": "10.64898/2026.12.20.775594",
+      "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+      "topics": [
+        "Structure generation",
+        "Sequence design",
+        "Protein language models",
+        "Binders and therapeutics"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.20.775594"
     },
     "doi:10.64898/2026.12.21.775951": {
       "abstract": "Protein co-folding models often sample accurate antibody-antigen complex structures, yet their confidence scores fail to reliably identify them, exposing a gap between structure generation and candidate selection. In particular, original confidence is more sensitive to variation across seeds than to structural differences among diffusion samples within a seed. Extending prior work on structure-informed rescoring, we introduce ReCon, which reconstructs a candidate-specific representation from each full-complex structure while preserving its interchain geometry for confidence evaluation. By scoring candidates with separately reconstructed representations, ReCon improves overall ranking and exhibits stronger discrimination among samples generated within the same seed. Uncertainty in the original pair representations further identifies targets likely to benefit from rescoring, enabling selective application at reduced computational cost. Together, these results establish full-complex, candidate-conditioned representation reconstruction as a practical, uncertainty-guided approach to improving antibody-antigen structure selection.",
