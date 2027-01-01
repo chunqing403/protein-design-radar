@@ -7,20 +7,17 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2026-12-31** (`2026-12-31T06:45:45Z`)
+Updated: **2027-01-01** (`2027-01-01T07:16:58Z`)
 
 ### Today's New Papers
 
 | # | Paper | Source | Topics |
 |---|---|---|---|
-| 1 | [CycloLM: A Cyclic Peptide Language Model for Sequence Generation and Optimization](https://doi.org/10.64898/2026.12.20.775403)<br><sub>Zhao, J., Zhi, N., Liu, Y. et al.</sub> | bioRxiv<br>2026-12-30 | Protein language models, Binders and therapeutics |
-| 2 | [Pretrained protein representations encode signals of structural model quality](https://doi.org/10.64898/2026.12.19.775475)<br><sub>Zhen, Q., Liu, J., Xie, L. et al.</sub> | bioRxiv<br>2026-12-30 | General |
-| 3 | [GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models](https://doi.org/10.64898/2026.12.20.775594)<br><sub>Uehara, M., Zhou, E., Park, J. et al.</sub> | bioRxiv<br>2026-12-30 | Structure generation, Sequence design, Protein language models, Binders and therapeutics |
-| 4 | [Assessing protein redesign by general-purpose language models to inform biosecurity](https://doi.org/10.64898/2026.12.15.765766)<br><sub>Anthony, W. E., Lin, A., Baweja, J. et al.</sub> | bioRxiv<br>2026-12-30 | Enzymes and function, Experimental validation |
-| 5 | [emb2dis: a novel protein disorder prediction tool based on ResNets, dilated convolutions & protein language models](https://doi.org/10.64898/2026.03.30.715414)<br><sub>Duarte, S. A., Bugnon, L. A., Aspromonte, M. C. et al.</sub> | bioRxiv<br>2026-12-29 | Protein language models, Experimental validation |
-| 6 | [Near-infrared spectroscopy coupled with explainable deep learning for grading Antarctic krill protein hydrolysates](https://linkinghub.elsevier.com/retrieve/pii/S0026265X26040208)<br><sub>Changyu Su, Shuo Wang, Qinlin Sun et al.</sub> | Microchemical Journal<br>2026-12 | General |
-| 7 | [Deep learning assessment of nativeness and pairing likelihood for antibody and nanobody design with AbNatiV2.](https://pubmed.ncbi.nlm.nih.gov/41947016/)<br><sub>Ramon A, Frassetto N, Zhao H et al.</sub> | PubMed<br>2026 Dec 31 | Protein language models, Binders and therapeutics |
-| 8 | [AI-Assisted Improvement of Aspergillus oryzae β-Galactosidase Using an Ensemble of Protein Language Models.](https://pubmed.ncbi.nlm.nih.gov/43257571/)<br><sub>Fernández AT, Fernández A, Méndez-Líter JA et al.</sub> | PubMed<br>2026 Dec 30 | Structure generation, Sequence design, Protein language models, Enzymes and function, Experimental validation |
+| 1 | [Employing Protein Language Models to Predict TCR-Peptide-MHC Binding: A Comprehensive Methods Guide.](https://pubmed.ncbi.nlm.nih.gov/42961736/)<br><sub>Yadav S, Vora DS, Dhanjal JK</sub> | PubMed<br>2027 01 01 | Protein language models, Binders and therapeutics |
+| 2 | [Fine-Tuning a Protein Language Model for Epitope Library Generation and Sequence Filtering.](https://pubmed.ncbi.nlm.nih.gov/42961735/)<br><sub>Flechas Manrique N, Martínez Díez A, López-Martínez E et al.</sub> | PubMed<br>2027 01 01 | Protein language models, Binders and therapeutics, Experimental validation |
+| 3 | [Graph Machine Learning for Physiological Role Prediction in Protein Contact Networks: A Large-Scale Comparative Study on the Human Proteome](https://doi.org/10.64898/2026.04.10.717657)<br><sub>Cervellini, M., Martino, A.</sub> | bioRxiv<br>2026-12-31 | Enzymes and function |
+| 4 | [Structure-informed protein language models for generalizable prediction of protein-protein binding affinity](https://doi.org/10.64898/2026.12.30.777537)<br><sub>Ekambaram, S., Abhilash, A. K., Dokholyan, N. V.</sub> | bioRxiv<br>2026-12-31 | Protein language models, Binders and therapeutics |
+| 5 | [CatRes-GraphPLM: Structure-aware catalytic residue prediction in enzymes by integrating protein language models and contact-graph learning](https://linkinghub.elsevier.com/retrieve/pii/S1093326326004304)<br><sub>Taigang Liu, Xuan Liu, Chunhua Wang</sub> | Journal of Molecular Graphics and Modelling<br>2026-12 | Protein language models, Enzymes and function |
 
 ### Paper Directory / 文献目录
 
@@ -28,9 +25,9 @@ Updated: **2026-12-31** (`2026-12-31T06:45:45Z`)
 |---|---:|
 | [Structure Generation / 结构生成](#paper-category-structure-generation) | 131 |
 | [Sequence Design / 序列设计](#paper-category-sequence-design) | 56 |
-| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 159 |
+| [Protein Language Models / 蛋白质语言模型](#paper-category-protein-language-models) | 163 |
 | [Binders & Therapeutics / 结合蛋白与治疗](#paper-category-binders-and-therapeutics) | 96 |
-| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 27 |
+| [Enzymes & Function / 酶与功能](#paper-category-enzymes-and-function) | 28 |
 | [Experimental Validation / 实验验证](#paper-category-experimental-validation) | 10 |
 | [General / 综合](#paper-category-general) | 61 |
 
@@ -232,8 +229,12 @@ Updated: **2026-12-31** (`2026-12-31T06:45:45Z`)
 - [A deep mutational scanning-informed protein language model predicts SARS-CoV-2 evolution dynamics with spatiotemporal resolution.](https://pubmed.ncbi.nlm.nih.gov/42204343/) (PubMed, 2026 Jul 01; first seen 2026-07-02; Sequence design, Protein language models)
 
 <a id="paper-category-protein-language-models"></a>
-#### Protein Language Models / 蛋白质语言模型 (159)
+#### Protein Language Models / 蛋白质语言模型 (163)
 
+- [Employing Protein Language Models to Predict TCR-Peptide-MHC Binding: A Comprehensive Methods Guide.](https://pubmed.ncbi.nlm.nih.gov/42961736/) (PubMed, 2027 01 01; first seen 2027-01-01; Protein language models, Binders and therapeutics)
+- [Fine-Tuning a Protein Language Model for Epitope Library Generation and Sequence Filtering.](https://pubmed.ncbi.nlm.nih.gov/42961735/) (PubMed, 2027 01 01; first seen 2027-01-01; Protein language models, Binders and therapeutics, Experimental validation)
+- [Structure-informed protein language models for generalizable prediction of protein-protein binding affinity](https://doi.org/10.64898/2026.12.30.777537) (bioRxiv, 2026-12-31; first seen 2027-01-01; Protein language models, Binders and therapeutics)
+- [CatRes-GraphPLM: Structure-aware catalytic residue prediction in enzymes by integrating protein language models and contact-graph learning](https://linkinghub.elsevier.com/retrieve/pii/S1093326326004304) (Journal of Molecular Graphics and Modelling, 2026-12; first seen 2027-01-01; Protein language models, Enzymes and function)
 - [CycloLM: A Cyclic Peptide Language Model for Sequence Generation and Optimization](https://doi.org/10.64898/2026.12.20.775403) (bioRxiv, 2026-12-30; first seen 2026-12-31; Protein language models, Binders and therapeutics)
 - [emb2dis: a novel protein disorder prediction tool based on ResNets, dilated convolutions & protein language models](https://doi.org/10.64898/2026.03.30.715414) (bioRxiv, 2026-12-29; first seen 2026-12-31; Protein language models, Experimental validation)
 - [Deep learning assessment of nativeness and pairing likelihood for antibody and nanobody design with AbNatiV2.](https://pubmed.ncbi.nlm.nih.gov/41947016/) (PubMed, 2026 Dec 31; first seen 2026-12-31; Protein language models, Binders and therapeutics)
@@ -495,8 +496,9 @@ Updated: **2026-12-31** (`2026-12-31T06:45:45Z`)
 - [Structural feature-based machine learning benchmarking for protein interface prediction.](https://pubmed.ncbi.nlm.nih.gov/42365029/) (PubMed, 2026 Jun 27; first seen 2026-06-30; Binders and therapeutics)
 
 <a id="paper-category-enzymes-and-function"></a>
-#### Enzymes & Function / 酶与功能 (27)
+#### Enzymes & Function / 酶与功能 (28)
 
+- [Graph Machine Learning for Physiological Role Prediction in Protein Contact Networks: A Large-Scale Comparative Study on the Human Proteome](https://doi.org/10.64898/2026.04.10.717657) (bioRxiv, 2026-12-31; first seen 2027-01-01; Enzymes and function)
 - [Assessing protein redesign by general-purpose language models to inform biosecurity](https://doi.org/10.64898/2026.12.15.765766) (bioRxiv, 2026-12-30; first seen 2026-12-31; Enzymes and function, Experimental validation)
 - [Deep-Interact Studio: Adaptable Deep Learning Architectures for Biomolecular Interactions Across Diverse Proteomes](https://doi.org/10.64898/2026.07.02.736034) (bioRxiv, 2026-12-27; first seen 2026-12-28; Enzymes and function, Experimental validation)
 - [Development of a deep learning-guided dual-enzyme system for efficient glutathione synthesis](https://linkinghub.elsevier.com/retrieve/pii/S0960852426026350) (Bioresource Technology, 2026-12; first seen 2026-12-26; Enzymes and function)
@@ -606,7 +608,7 @@ Updated: **2026-12-31** (`2026-12-31T06:45:45Z`)
 
 ### Archive
 
-- [Daily report for 2026-12-31](outputs/daily/2026-12-31.md)
+- [Daily report for 2027-01-01](outputs/daily/2027-01-01.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->

@@ -204,6 +204,18 @@
       "title": "PNBind: Prediction of Nucleic Acid-Binding Sites Using Protein Structure and Protein Language Models.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42847460/"
     },
+    "doi:10.1007/978-1-0716-5583-2_1": {
+      "first_seen": "2027-01-01",
+      "source": "PubMed",
+      "title": "Fine-Tuning a Protein Language Model for Epitope Library Generation and Sequence Filtering.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42961735/"
+    },
+    "doi:10.1007/978-1-0716-5583-2_2": {
+      "first_seen": "2027-01-01",
+      "source": "PubMed",
+      "title": "Employing Protein Language Models to Predict TCR-Peptide-MHC Binding: A Comprehensive Methods Guide.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42961736/"
+    },
     "doi:10.1007/s00210-026-05732-9": {
       "first_seen": "2026-08-03",
       "source": "PubMed",
@@ -767,6 +779,12 @@
       "source": "Journal of Molecular Graphics and Modelling",
       "title": "Stable-ESMC: A Lightweight Transformer Framework with Protein Language Model for Anticancer Peptide Prediction",
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1093326326004109"
+    },
+    "doi:10.1016/j.jmgm.2026.109704": {
+      "first_seen": "2027-01-01",
+      "source": "Journal of Molecular Graphics and Modelling",
+      "title": "CatRes-GraphPLM: Structure-aware catalytic residue prediction in enzymes by integrating protein language models and contact-graph learning",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S1093326326004304"
     },
     "doi:10.1016/j.jsb.2026.108368": {
       "first_seen": "2026-09-13",
@@ -2130,6 +2148,12 @@
       "title": "A geometry-over-coevolution principle governs protein complex assembly in AlphaFold",
       "url": "https://doi.org/10.64898/2026.04.03.716280"
     },
+    "doi:10.64898/2026.04.10.717657": {
+      "first_seen": "2027-01-01",
+      "source": "bioRxiv",
+      "title": "Graph Machine Learning for Physiological Role Prediction in Protein Contact Networks: A Large-Scale Comparative Study on the Human Proteome",
+      "url": "https://doi.org/10.64898/2026.04.10.717657"
+    },
     "doi:10.64898/2026.04.12.717919": {
       "first_seen": "2026-12-09",
       "source": "bioRxiv",
@@ -3341,6 +3365,12 @@
       "source": "bioRxiv",
       "title": "Generative modeling of microscopy reveals sequence determinants of protein localization",
       "url": "https://doi.org/10.64898/2026.12.28.777043"
+    },
+    "doi:10.64898/2026.12.30.777537": {
+      "first_seen": "2027-01-01",
+      "source": "bioRxiv",
+      "title": "Structure-informed protein language models for generalizable prediction of protein-protein binding affinity",
+      "url": "https://doi.org/10.64898/2026.12.30.777537"
     }
   }
 }

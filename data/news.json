@@ -1156,10 +1156,10 @@
       "category": "产业动态",
       "first_seen": "2026-12-29",
       "published": "2026-12-28",
-      "source": "StreetInsider",
-      "summary": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge StreetInsider",
+      "source": "The Malaysian Reserve",
+      "summary": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge The Malaysian Reserve",
       "title": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZzQtRzZNN1dVSHFKdFB2eXlybTAyTmJuelItaTZ2bTg0Q21iTWo1cHlzTVVVZHg5dVM2TmN6LWNISTdEX1p3UHdhcURuenpxVTRWcW5CamxsUmtoMmVHa0h5akRSaWN0QXl4bU1BampPVDdlN1ZEZ1kwdFQ3Y1p6aE1LTUJ1cjY1NHBCZEhLUkhQTzVtM1h5S2xudGUzYzJjMi14eGpkM1V6a3AxWWh2ZWdqNDNmS3VXTFkwb1Izd3ctMUFzbW5FRUxkSTIwQkJrSnYyNGtUcEpzRWt1Z2pHXzhwZU1NNGdpVGpid1NVUFh4RTNtRWF4bGc2VF9Ic2hIMU1ZRzVrX0dIWEND?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQXZKZTR2T1c3N2Y3d1JqSWZwZENTZE94a0lJeE5RdlJ1S3JFOGxWSE1wZ3RlTURWZVNOdEotU3JqNEI1QXRrSU5MYms3ejVzc3pqRmk2alpvVWwxaXdVWU5sV1FneG1uSFNHcUp6eVFlbDJBU2dKTV9RN3BKSzlUaldNZmg5MDJNRFlIRWwzazdYYlRzV0hjcldtVGo2QW1rQWxNeW4ySmhWTjA3UTg0VGNvRnhnLUdtaTZKYUpNVXRxR1ZnSHpQY01XNzZWVlhRYjNwU3B6YlJXNXl4dzJF?oc=5"
     },
     "4f933a3d467a3aeebc1a898c0a73214f29818f90": {
       "category": "模型与工具",
@@ -1529,6 +1529,15 @@
       "summary": "GPT-6 Now Capable of De Novo Protein Design: Advanced AI-Powered Protein Engineering Breakthrough 36Kr",
       "title": "GPT-6 Now Capable of De Novo Protein Design: Advanced AI-Powered Protein Engineering Breakthrough",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55NV9TNU5DTlkzb2MteERHNHR6TS1jTWJETWxILUxFT2E0cnpfV1JlTjJXNTlWWElfdU5uSGptMGZUSGtBcVBFUmRYdXZ5T2k2bGlv?oc=5"
+    },
+    "707bf6abcde5d75e82609cabf87e22297776e22b": {
+      "category": "产业动态",
+      "first_seen": "2027-01-01",
+      "published": "2026-12-31",
+      "source": "GIGAZINE",
+      "summary": "Why a researcher who was beaten by AI in protein structure prediction tells mathematicians that 'there's no point in resisting' GIGAZINE",
+      "title": "Why a researcher who was beaten by AI in protein structure prediction tells mathematicians that 'there's no point in resisting'",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16cjNaOG83dFBXRFMxRWdVZW1fRExxeGVYX0RIcEVxcTN6aHMtSGxZSHN1cEliYnN6d2pjLTJrTnljVmxiRERRR0xiMUREX3d0S0VzVFRNQjNNd1o3cXdmcjNUX3o3enVDcnZ6cTJLSVFWRm1hY3lVbEZB?oc=5"
     },
     "70d8b3ec7e1efc1234f905f302f4db3440956787": {
       "category": "产业动态",
@@ -1916,15 +1925,6 @@
       "summary": "This release is about speed! The build is faster, the build_data script is faster, the MSA featurisation is 10x faster, and – most importantly – Jackhmmer search is ~2.5x faster and now nicely scales with --jackhmmer_n_cpu . On a machine w…",
       "title": "alphafold3 · AlphaFold v3.0.5",
       "url": "https://github.com/google-deepmind/alphafold3/releases/tag/v3.0.5"
-    },
-    "8bfe8f800d255fd243c8e4034c6de0b4cbeda1ea": {
-      "category": "产业动态",
-      "first_seen": "2026-09-29",
-      "published": "2026-08-31",
-      "source": "analyticsindiamag.com",
-      "summary": "This 24-Year-Old From Bengaluru Is Betting Against Expensive AI Drug Discovery analyticsindiamag.com",
-      "title": "This 24-Year-Old From Bengaluru Is Betting Against Expensive AI Drug Discovery",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZTl1bkdPaDIxTzdTaVpRRmhjNnpNcDJLVnBrVXEwZ29PUHBfLWh4bW5QOTRQM0x3d2hwUzZoalZ5ZFc2c19EdG9RYmR0Q1FmUXlYcTQyYVdyWlRWXzZnWWd4TkgyZ3ZtdFI0MFNuYVp6UUxsMWpHcE9pTWNDYXdCUjV2V3hvd3Z0UXhIb0doc1djekVOWW5kSXpDRXpWQ0dRX3BSd1NSQUtJMm5GUFVPS0h3Y21JTklBZEh5Yw?oc=5"
     },
     "8c6193db5d8f8e1d2cd16ccf4b12350450ae06ed": {
       "category": "产业动态",
@@ -2353,10 +2353,10 @@
       "category": "产业动态",
       "first_seen": "2026-12-02",
       "published": "2026-12-02",
-      "source": "PR Newswire",
-      "summary": "Talus Bio Adds $14 Million to Scale Structure-Free AI Drug Discovery Across the Entire Human Proteome PR Newswire",
+      "source": "Webull",
+      "summary": "Talus Bio Adds $14 Million to Scale Structure-Free AI Drug Discovery Across the Entire Human Proteome Webull",
       "title": "Talus Bio Adds $14 Million to Scale Structure-Free AI Drug Discovery Across the Entire Human Proteome",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTHVqMGxNQkdQWU9LREpBTXRqSWQyUDZ0ZmQzbTFoaTQwTnhacEg4blNzWUg1cUhzZjRpcExyNXprNE1HYlBjd2o5enhEc0VJTzZOWEZuOUFSN0VWbFBLZmpJNjJfRlhkZnlnb2JIcnV1el9lWGFsNTZXNUU1eTlEUGV0b1kwOHRaRmg3N2taNXgwZkVaTEtVRjBSYTlyUGd2ZEpNMzNVS1RxYTFYMWJFWDQ5NmdIczFodDNHdWF6cmdqWVh1di1jT04yN0xKczBCNnY4TU9XWGxRRVFGRmpwWmNEWDVOY3IxZldyaw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pSUg4cUNiTHVZVk5wNGVZRnYyaTludzhRM0M5QmFjZVNTQk9XdEJtN0dDYnhXVC1zSEczODAtRjFEczNuNFNBZ3pjOHFfLVJlRGhtRzFvclk?oc=5"
     },
     "a662f10d6b1331eb2353335761fdf84582cc4e31": {
       "category": "产业动态",
@@ -2465,15 +2465,6 @@
       "summary": "AlphaFold 3 Structures Can Guide T-Cell Receptor Engineering, With Caveats Bioengineer.org",
       "title": "AlphaFold 3 Structures Can Guide T-Cell Receptor Engineering, With Caveats",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS2xubG5PSHlpbjFNNURiemxOM3FfLThJZ3NuQ1FwSTFkU2t6dl9FcFYwT01QSWJWS3dzT3JwcUdXZkhQRmlKZ3NoTF9PaGVIUl93SHdjNzUyb3RtQkgwZmpTNVd0bHZQSi1NbGFvV2trNnJOSzhwTHBtSzBCTW92UlZZbk0xS1hpcFd2U3JPeExlbEVNMTM5SkF6VC03S3M?oc=5"
-    },
-    "b092fe7c2e42ac7715d49df513e704e07b8d326b": {
-      "category": "产业动态",
-      "first_seen": "2026-09-29",
-      "published": "2026-09-05",
-      "source": "Phys.org",
-      "summary": "Breaking through AlphaFold's limits to predict how proteins change shape Phys.org",
-      "title": "Breaking through AlphaFold's limits to predict how proteins change shape",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85dTBZLS10Wkc0YTlhS2h1OWJ6VERWVWdpMW5uUUpNdUk0UGJSS21SQzlkUXVKNkVEanNCZzF0S0NVYUVVU0xFdm14eUNHVE00X3JGYWxSak5EREpaVEQzbE9Ua2hLcVF6WVRzcQ?oc=5"
     },
     "b0f0d23c4dccb821101bd2c0ed41c592e858e2b7": {
       "category": "产业动态",
@@ -3078,6 +3069,15 @@
       "title": "China's Tushen Zhihe raises hundreds of millions of yuan for AI protein design",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUlKd3IwdEp3UG80WGZPMjJBYV9nYk41WEd0TGFtaGo2Tzc0UkNwUnpGT1ZUVG9NZWU4Z2ZNc01HUDFWU3ctZ0U1bFZZX3Rqc0tSZkE1cFNqWUp1bV9xa0JOVkZxQ0RGU04xMnNnWWw3QndGMjVlUWIzX1BKWnQ2SFA5U3dxdGgzZkF2bkRwOUtzWDlWXy1ROS0yRjRBRDJUckFCcmJHZks1UXZ6SjZUeUJ3?oc=5"
     },
+    "d6428293096eb12424e7104655fcb9ae4d58e063": {
+      "category": "产业动态",
+      "first_seen": "2027-01-01",
+      "published": "2026-12-30",
+      "source": "Dealroom",
+      "summary": "Yunqi leads tens-of-millions round in AI protein startup Foundry Bio Dealroom",
+      "title": "Yunqi leads tens-of-millions round in AI protein startup Foundry Bio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdkpNOThZdUwyQWFzc2psWVcxeFUyUUg3T2Q1aGxHY09LajJPT2w0OXRNRWIxSDlCaUU2QXhlUDZ0YUpBY0JXeldPUkNQYVhUNjI3aFU2OWVfVU5DNzFBMG4xSTNRMDZKRE9XbFM1ZUxtQWQtUmNYYUV6T0tGd29vUTA2cmJXYXNEZ0t2bTE1MU9ETkROb09jT2V4akgtMVZFME5oRA?oc=5"
+    },
     "d6bcd6db7022dc70ebd2978817939f37ef119f1e": {
       "category": "产业动态",
       "first_seen": "2026-10-23",
@@ -3343,8 +3343,8 @@
       "category": "产业动态",
       "first_seen": "2026-12-26",
       "published": "2026-12-25",
-      "source": "36Kr",
-      "summary": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold? 36Kr",
+      "source": "eu.36kr.com",
+      "summary": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold? eu.36kr.com",
       "title": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold?",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81NEk4cHRuMllMdUZfTC1rUG1FMXJILUtLQV9oLXlscEJ1N2pRbkRzTTZ2eVZ2T05meGwyWWdya0pOV2lNa25CZ1dFX0I0Q2hWdWtr?oc=5"
     },
@@ -3601,5 +3601,5 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXdsUE9IOUVHR3pxWm50WFBub2tTTGlSd2pjTjRUUVdCVjNuUHNiX2ZVamlOUUl0WTNIajNxLUJXXzluY3lZekxMbHpWaG1aRzRkSk54c3BaQnU3cEREa0JuYmI2Z2hBNGJkcEFQREMxRk1SYXVaVjJxdm8wTjZDaWhIcnlLd3U1RU5WMThKZzFtZ3Z5YjBTRWhaQzNqQWdSZjUyZFJZNEttYmNzLUpqOTJkWnk3SlE?oc=5"
     }
   },
-  "updated_at": "2026-12-31T06:45:47+00:00"
+  "updated_at": "2027-01-01T07:16:59+00:00"
 }
