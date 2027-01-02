@@ -3407,28 +3407,32 @@
       "url": "https://linkinghub.elsevier.com/retrieve/pii/S1093326326004109"
     },
     "doi:10.1016/j.jmgm.2026.109704": {
-      "abstract": "",
+      "abstract": "Accurate identification of enzyme catalytic residues is important for understanding reaction mechanisms, annotating enzyme function, and guiding enzyme engineering. However, catalytic residues are sparse in enzyme sequences, and their functional roles depend on both sequence context and local 3D structural environments. Here, we present CatRes-GraphPLM, a gated framework integrating sequence and structure information for residue level catalytic site prediction. CatRes-GraphPLM combines ProtT5 and ESM-2 residue embeddings with contact graph convolutional learning, enabling the model to capture protein language model (PLM) semantics and local structural constraints without relying on position-specific scoring matrices (PSSMs) or hidden Markov model (HMM) profiles. A learnable gated fusion module adaptively integrates representations derived from sequence and graph features before residue level classification. On the original SCREEN benchmark, CatRes-GraphPLM achieved the highest mean oracle Best-F1 and outperformed SCREEN on four of the five external test sets. Additionally, ablation experiments showed that gated fusion yielded consistently higher AUPRC than direct feature concatenation across all five test sets. These results indicate that integrating PLM representations with residue contact-graph learning improves catalytic residue prediction. We anticipate that CatRes-GraphPLM could serve as a useful tool for prioritizing candidate catalytic residues for subsequent experimental validation and supporting enzyme function annotation.",
       "authors": [
-        "Taigang Liu",
-        "Xuan Liu",
-        "Chunhua Wang"
+        "Liu T",
+        "Liu X",
+        "Wang C"
       ],
       "doi": "10.1016/j.jmgm.2026.109704",
       "first_seen": "2027-01-01",
-      "published": "2026-12",
+      "published": "2026 Dec 31",
       "reasons": [
         "protein language model",
+        "experimental validation",
+        "ESM",
         "protein",
-        "structure"
+        "enzyme",
+        "sequence"
       ],
-      "source": "Journal of Molecular Graphics and Modelling",
-      "source_id": "10.1016/j.jmgm.2026.109704",
-      "title": "CatRes-GraphPLM: Structure-aware catalytic residue prediction in enzymes by integrating protein language models and contact-graph learning",
+      "source": "PubMed",
+      "source_id": "43265600",
+      "title": "CatRes-GraphPLM: Structure-aware catalytic residue prediction in enzymes by integrating protein language models and contact-graph learning.",
       "topics": [
         "Protein language models",
-        "Enzymes and function"
+        "Enzymes and function",
+        "Experimental validation"
       ],
-      "url": "https://linkinghub.elsevier.com/retrieve/pii/S1093326326004304"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265600/"
     },
     "doi:10.1016/j.jsb.2026.108368": {
       "abstract": "",

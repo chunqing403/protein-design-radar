@@ -7,17 +7,11 @@ Sources: arXiv, bioRxiv, medRxiv, PubMed, and optional Google Scholar via SerpAP
 <!-- PAPER_RADAR:START -->
 ## Latest Recommendations
 
-Updated: **2027-01-01** (`2027-01-01T07:16:58Z`)
+Updated: **2027-01-02** (`2027-01-02T06:43:05Z`)
 
 ### Today's New Papers
 
-| # | Paper | Source | Topics |
-|---|---|---|---|
-| 1 | [Employing Protein Language Models to Predict TCR-Peptide-MHC Binding: A Comprehensive Methods Guide.](https://pubmed.ncbi.nlm.nih.gov/42961736/)<br><sub>Yadav S, Vora DS, Dhanjal JK</sub> | PubMed<br>2027 01 01 | Protein language models, Binders and therapeutics |
-| 2 | [Fine-Tuning a Protein Language Model for Epitope Library Generation and Sequence Filtering.](https://pubmed.ncbi.nlm.nih.gov/42961735/)<br><sub>Flechas Manrique N, Martínez Díez A, López-Martínez E et al.</sub> | PubMed<br>2027 01 01 | Protein language models, Binders and therapeutics, Experimental validation |
-| 3 | [Graph Machine Learning for Physiological Role Prediction in Protein Contact Networks: A Large-Scale Comparative Study on the Human Proteome](https://doi.org/10.64898/2026.04.10.717657)<br><sub>Cervellini, M., Martino, A.</sub> | bioRxiv<br>2026-12-31 | Enzymes and function |
-| 4 | [Structure-informed protein language models for generalizable prediction of protein-protein binding affinity](https://doi.org/10.64898/2026.12.30.777537)<br><sub>Ekambaram, S., Abhilash, A. K., Dokholyan, N. V.</sub> | bioRxiv<br>2026-12-31 | Protein language models, Binders and therapeutics |
-| 5 | [CatRes-GraphPLM: Structure-aware catalytic residue prediction in enzymes by integrating protein language models and contact-graph learning](https://linkinghub.elsevier.com/retrieve/pii/S1093326326004304)<br><sub>Taigang Liu, Xuan Liu, Chunhua Wang</sub> | Journal of Molecular Graphics and Modelling<br>2026-12 | Protein language models, Enzymes and function |
+No newly collected high-confidence papers today. The cumulative library below is still preserved.
 
 ### Paper Directory / 文献目录
 
@@ -231,10 +225,10 @@ Updated: **2027-01-01** (`2027-01-01T07:16:58Z`)
 <a id="paper-category-protein-language-models"></a>
 #### Protein Language Models / 蛋白质语言模型 (163)
 
-- [Employing Protein Language Models to Predict TCR-Peptide-MHC Binding: A Comprehensive Methods Guide.](https://pubmed.ncbi.nlm.nih.gov/42961736/) (PubMed, 2027 01 01; first seen 2027-01-01; Protein language models, Binders and therapeutics)
 - [Fine-Tuning a Protein Language Model for Epitope Library Generation and Sequence Filtering.](https://pubmed.ncbi.nlm.nih.gov/42961735/) (PubMed, 2027 01 01; first seen 2027-01-01; Protein language models, Binders and therapeutics, Experimental validation)
+- [Employing Protein Language Models to Predict TCR-Peptide-MHC Binding: A Comprehensive Methods Guide.](https://pubmed.ncbi.nlm.nih.gov/42961736/) (PubMed, 2027 01 01; first seen 2027-01-01; Protein language models, Binders and therapeutics)
 - [Structure-informed protein language models for generalizable prediction of protein-protein binding affinity](https://doi.org/10.64898/2026.12.30.777537) (bioRxiv, 2026-12-31; first seen 2027-01-01; Protein language models, Binders and therapeutics)
-- [CatRes-GraphPLM: Structure-aware catalytic residue prediction in enzymes by integrating protein language models and contact-graph learning](https://linkinghub.elsevier.com/retrieve/pii/S1093326326004304) (Journal of Molecular Graphics and Modelling, 2026-12; first seen 2027-01-01; Protein language models, Enzymes and function)
+- [CatRes-GraphPLM: Structure-aware catalytic residue prediction in enzymes by integrating protein language models and contact-graph learning.](https://pubmed.ncbi.nlm.nih.gov/43265600/) (PubMed, 2026 Dec 31; first seen 2027-01-01; Protein language models, Enzymes and function, Experimental validation)
 - [CycloLM: A Cyclic Peptide Language Model for Sequence Generation and Optimization](https://doi.org/10.64898/2026.12.20.775403) (bioRxiv, 2026-12-30; first seen 2026-12-31; Protein language models, Binders and therapeutics)
 - [emb2dis: a novel protein disorder prediction tool based on ResNets, dilated convolutions & protein language models](https://doi.org/10.64898/2026.03.30.715414) (bioRxiv, 2026-12-29; first seen 2026-12-31; Protein language models, Experimental validation)
 - [Deep learning assessment of nativeness and pairing likelihood for antibody and nanobody design with AbNatiV2.](https://pubmed.ncbi.nlm.nih.gov/41947016/) (PubMed, 2026 Dec 31; first seen 2026-12-31; Protein language models, Binders and therapeutics)
@@ -608,7 +602,7 @@ Updated: **2027-01-01** (`2027-01-01T07:16:58Z`)
 
 ### Archive
 
-- [Daily report for 2027-01-01](outputs/daily/2027-01-01.md)
+- [Daily report for 2027-01-02](outputs/daily/2027-01-02.md)
 - [Latest report](outputs/latest.md)
 
 <!-- PAPER_RADAR:END -->
